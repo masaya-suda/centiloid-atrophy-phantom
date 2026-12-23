@@ -1,0 +1,873 @@
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+***************************************************
+* The AcquisitionNumber counter does not appear   *
+* to be changing from one volume to another.      *
+* Another possible explanation is that the same   *
+* DICOM slices are used multiple times.           *
+* The conversion is having to guess how slices    *
+* should be arranged into volumes.                *
+***************************************************
+[警告: Writing a .mat file] 
+[> <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('spm_dicom_convert>WriteVolume', '/Applications/spm/spm_dicom_convert.m', 688)" style="font-weight:bold">spm_dicom_convert>WriteVolume</a> (<a href="matlab: opentoline('/Applications/spm/spm_dicom_convert.m',688,0)">行 688</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('spm_dicom_convert>ConvertStandard', '/Applications/spm/spm_dicom_convert.m', 245)" style="font-weight:bold">spm_dicom_convert>ConvertStandard</a> (<a href="matlab: opentoline('/Applications/spm/spm_dicom_convert.m',245,0)">行 245</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('spm_dicom_convert', '/Applications/spm/spm_dicom_convert.m', 71)" style="font-weight:bold">spm_dicom_convert</a> (<a href="matlab: opentoline('/Applications/spm/spm_dicom_convert.m',71,0)">行 71</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('verify_dicom', '<WORKSPACE>/work/verify_dicom.m', 10)" style="font-weight:bold">verify_dicom</a> (<a href="matlab: opentoline('<WORKSPACE>/work/verify_dicom.m',10,0)">行 10</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('run', '/Applications/MATLAB_R2025b.app/toolbox/matlab/lang/run.m', 112)" style="font-weight:bold">run</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2025b.app/toolbox/matlab/lang/run.m',112,0)">行 112</a>) 内] 
+DICOM_VERIFIED AD04
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+***************************************************
+* The AcquisitionNumber counter does not appear   *
+* to be changing from one volume to another.      *
+* Another possible explanation is that the same   *
+* DICOM slices are used multiple times.           *
+* The conversion is having to guess how slices    *
+* should be arranged into volumes.                *
+***************************************************
+[警告: Writing a .mat file] 
+[> <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('spm_dicom_convert>WriteVolume', '/Applications/spm/spm_dicom_convert.m', 688)" style="font-weight:bold">spm_dicom_convert>WriteVolume</a> (<a href="matlab: opentoline('/Applications/spm/spm_dicom_convert.m',688,0)">行 688</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('spm_dicom_convert>ConvertStandard', '/Applications/spm/spm_dicom_convert.m', 245)" style="font-weight:bold">spm_dicom_convert>ConvertStandard</a> (<a href="matlab: opentoline('/Applications/spm/spm_dicom_convert.m',245,0)">行 245</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('spm_dicom_convert', '/Applications/spm/spm_dicom_convert.m', 71)" style="font-weight:bold">spm_dicom_convert</a> (<a href="matlab: opentoline('/Applications/spm/spm_dicom_convert.m',71,0)">行 71</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('verify_dicom', '<WORKSPACE>/work/verify_dicom.m', 10)" style="font-weight:bold">verify_dicom</a> (<a href="matlab: opentoline('<WORKSPACE>/work/verify_dicom.m',10,0)">行 10</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('run', '/Applications/MATLAB_R2025b.app/toolbox/matlab/lang/run.m', 112)" style="font-weight:bold">run</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2025b.app/toolbox/matlab/lang/run.m',112,0)">行 112</a>) 内] 
+DICOM_VERIFIED AD10
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+***************************************************
+* The AcquisitionNumber counter does not appear   *
+* to be changing from one volume to another.      *
+* Another possible explanation is that the same   *
+* DICOM slices are used multiple times.           *
+* The conversion is having to guess how slices    *
+* should be arranged into volumes.                *
+***************************************************
+[警告: Writing a .mat file] 
+[> <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('spm_dicom_convert>WriteVolume', '/Applications/spm/spm_dicom_convert.m', 688)" style="font-weight:bold">spm_dicom_convert>WriteVolume</a> (<a href="matlab: opentoline('/Applications/spm/spm_dicom_convert.m',688,0)">行 688</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('spm_dicom_convert>ConvertStandard', '/Applications/spm/spm_dicom_convert.m', 245)" style="font-weight:bold">spm_dicom_convert>ConvertStandard</a> (<a href="matlab: opentoline('/Applications/spm/spm_dicom_convert.m',245,0)">行 245</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('spm_dicom_convert', '/Applications/spm/spm_dicom_convert.m', 71)" style="font-weight:bold">spm_dicom_convert</a> (<a href="matlab: opentoline('/Applications/spm/spm_dicom_convert.m',71,0)">行 71</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('verify_dicom', '<WORKSPACE>/work/verify_dicom.m', 10)" style="font-weight:bold">verify_dicom</a> (<a href="matlab: opentoline('<WORKSPACE>/work/verify_dicom.m',10,0)">行 10</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('run', '/Applications/MATLAB_R2025b.app/toolbox/matlab/lang/run.m', 112)" style="font-weight:bold">run</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2025b.app/toolbox/matlab/lang/run.m',112,0)">行 112</a>) 内] 
+DICOM_VERIFIED AD23
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+***************************************************
+* The AcquisitionNumber counter does not appear   *
+* to be changing from one volume to another.      *
+* Another possible explanation is that the same   *
+* DICOM slices are used multiple times.           *
+* The conversion is having to guess how slices    *
+* should be arranged into volumes.                *
+***************************************************
+[警告: Writing a .mat file] 
+[> <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('spm_dicom_convert>WriteVolume', '/Applications/spm/spm_dicom_convert.m', 688)" style="font-weight:bold">spm_dicom_convert>WriteVolume</a> (<a href="matlab: opentoline('/Applications/spm/spm_dicom_convert.m',688,0)">行 688</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('spm_dicom_convert>ConvertStandard', '/Applications/spm/spm_dicom_convert.m', 245)" style="font-weight:bold">spm_dicom_convert>ConvertStandard</a> (<a href="matlab: opentoline('/Applications/spm/spm_dicom_convert.m',245,0)">行 245</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('spm_dicom_convert', '/Applications/spm/spm_dicom_convert.m', 71)" style="font-weight:bold">spm_dicom_convert</a> (<a href="matlab: opentoline('/Applications/spm/spm_dicom_convert.m',71,0)">行 71</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('verify_dicom', '<WORKSPACE>/work/verify_dicom.m', 10)" style="font-weight:bold">verify_dicom</a> (<a href="matlab: opentoline('<WORKSPACE>/work/verify_dicom.m',10,0)">行 10</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('run', '/Applications/MATLAB_R2025b.app/toolbox/matlab/lang/run.m', 112)" style="font-weight:bold">run</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2025b.app/toolbox/matlab/lang/run.m',112,0)">行 112</a>) 内] 
+DICOM_VERIFIED AD27
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+***************************************************
+* The AcquisitionNumber counter does not appear   *
+* to be changing from one volume to another.      *
+* Another possible explanation is that the same   *
+* DICOM slices are used multiple times.           *
+* The conversion is having to guess how slices    *
+* should be arranged into volumes.                *
+***************************************************
+[警告: Writing a .mat file] 
+[> <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('spm_dicom_convert>WriteVolume', '/Applications/spm/spm_dicom_convert.m', 688)" style="font-weight:bold">spm_dicom_convert>WriteVolume</a> (<a href="matlab: opentoline('/Applications/spm/spm_dicom_convert.m',688,0)">行 688</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('spm_dicom_convert>ConvertStandard', '/Applications/spm/spm_dicom_convert.m', 245)" style="font-weight:bold">spm_dicom_convert>ConvertStandard</a> (<a href="matlab: opentoline('/Applications/spm/spm_dicom_convert.m',245,0)">行 245</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('spm_dicom_convert', '/Applications/spm/spm_dicom_convert.m', 71)" style="font-weight:bold">spm_dicom_convert</a> (<a href="matlab: opentoline('/Applications/spm/spm_dicom_convert.m',71,0)">行 71</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('verify_dicom', '<WORKSPACE>/work/verify_dicom.m', 10)" style="font-weight:bold">verify_dicom</a> (<a href="matlab: opentoline('<WORKSPACE>/work/verify_dicom.m',10,0)">行 10</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('run', '/Applications/MATLAB_R2025b.app/toolbox/matlab/lang/run.m', 112)" style="font-weight:bold">run</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2025b.app/toolbox/matlab/lang/run.m',112,0)">行 112</a>) 内] 
+DICOM_VERIFIED AD35
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+***************************************************
+* The AcquisitionNumber counter does not appear   *
+* to be changing from one volume to another.      *
+* Another possible explanation is that the same   *
+* DICOM slices are used multiple times.           *
+* The conversion is having to guess how slices    *
+* should be arranged into volumes.                *
+***************************************************
+[警告: Writing a .mat file] 
+[> <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('spm_dicom_convert>WriteVolume', '/Applications/spm/spm_dicom_convert.m', 688)" style="font-weight:bold">spm_dicom_convert>WriteVolume</a> (<a href="matlab: opentoline('/Applications/spm/spm_dicom_convert.m',688,0)">行 688</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('spm_dicom_convert>ConvertStandard', '/Applications/spm/spm_dicom_convert.m', 245)" style="font-weight:bold">spm_dicom_convert>ConvertStandard</a> (<a href="matlab: opentoline('/Applications/spm/spm_dicom_convert.m',245,0)">行 245</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('spm_dicom_convert', '/Applications/spm/spm_dicom_convert.m', 71)" style="font-weight:bold">spm_dicom_convert</a> (<a href="matlab: opentoline('/Applications/spm/spm_dicom_convert.m',71,0)">行 71</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('verify_dicom', '<WORKSPACE>/work/verify_dicom.m', 10)" style="font-weight:bold">verify_dicom</a> (<a href="matlab: opentoline('<WORKSPACE>/work/verify_dicom.m',10,0)">行 10</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('run', '/Applications/MATLAB_R2025b.app/toolbox/matlab/lang/run.m', 112)" style="font-weight:bold">run</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2025b.app/toolbox/matlab/lang/run.m',112,0)">行 112</a>) 内] 
+DICOM_VERIFIED AD37
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+***************************************************
+* The AcquisitionNumber counter does not appear   *
+* to be changing from one volume to another.      *
+* Another possible explanation is that the same   *
+* DICOM slices are used multiple times.           *
+* The conversion is having to guess how slices    *
+* should be arranged into volumes.                *
+***************************************************
+[警告: Writing a .mat file] 
+[> <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('spm_dicom_convert>WriteVolume', '/Applications/spm/spm_dicom_convert.m', 688)" style="font-weight:bold">spm_dicom_convert>WriteVolume</a> (<a href="matlab: opentoline('/Applications/spm/spm_dicom_convert.m',688,0)">行 688</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('spm_dicom_convert>ConvertStandard', '/Applications/spm/spm_dicom_convert.m', 245)" style="font-weight:bold">spm_dicom_convert>ConvertStandard</a> (<a href="matlab: opentoline('/Applications/spm/spm_dicom_convert.m',245,0)">行 245</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('spm_dicom_convert', '/Applications/spm/spm_dicom_convert.m', 71)" style="font-weight:bold">spm_dicom_convert</a> (<a href="matlab: opentoline('/Applications/spm/spm_dicom_convert.m',71,0)">行 71</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('verify_dicom', '<WORKSPACE>/work/verify_dicom.m', 10)" style="font-weight:bold">verify_dicom</a> (<a href="matlab: opentoline('<WORKSPACE>/work/verify_dicom.m',10,0)">行 10</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('run', '/Applications/MATLAB_R2025b.app/toolbox/matlab/lang/run.m', 112)" style="font-weight:bold">run</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2025b.app/toolbox/matlab/lang/run.m',112,0)">行 112</a>) 内] 
+DICOM_VERIFIED AD41
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+Setting SeriesNumber to 1.
+Setting AcquisitionNumber to 1.
+***************************************************
+* The AcquisitionNumber counter does not appear   *
+* to be changing from one volume to another.      *
+* Another possible explanation is that the same   *
+* DICOM slices are used multiple times.           *
+* The conversion is having to guess how slices    *
+* should be arranged into volumes.                *
+***************************************************
+[警告: Writing a .mat file] 
+[> <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('spm_dicom_convert>WriteVolume', '/Applications/spm/spm_dicom_convert.m', 688)" style="font-weight:bold">spm_dicom_convert>WriteVolume</a> (<a href="matlab: opentoline('/Applications/spm/spm_dicom_convert.m',688,0)">行 688</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('spm_dicom_convert>ConvertStandard', '/Applications/spm/spm_dicom_convert.m', 245)" style="font-weight:bold">spm_dicom_convert>ConvertStandard</a> (<a href="matlab: opentoline('/Applications/spm/spm_dicom_convert.m',245,0)">行 245</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('spm_dicom_convert', '/Applications/spm/spm_dicom_convert.m', 71)" style="font-weight:bold">spm_dicom_convert</a> (<a href="matlab: opentoline('/Applications/spm/spm_dicom_convert.m',71,0)">行 71</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('verify_dicom', '<WORKSPACE>/work/verify_dicom.m', 10)" style="font-weight:bold">verify_dicom</a> (<a href="matlab: opentoline('<WORKSPACE>/work/verify_dicom.m',10,0)">行 10</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('run', '/Applications/MATLAB_R2025b.app/toolbox/matlab/lang/run.m', 112)" style="font-weight:bold">run</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2025b.app/toolbox/matlab/lang/run.m',112,0)">行 112</a>) 内] 
+DICOM_VERIFIED AD45
+DICOM_VERIFICATION_DONE

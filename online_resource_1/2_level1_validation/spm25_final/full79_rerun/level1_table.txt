@@ -1,0 +1,6 @@
+===== Centiloid Level-1 (n = 79: AD 45, YC 34) =====
+YC-0 mean SUVR   1.0133  (target 1.009 +/-2%)  PASS
+AD-100 mean SUVR 2.0708  (target 2.076 +/-2%)  PASS
+slope            0.9892  (0.98-1.02)           PASS
+intercept        0.51  (-2 to +2 CL)         PASS
+R^2              0.9966  (> 0.98)              PASS

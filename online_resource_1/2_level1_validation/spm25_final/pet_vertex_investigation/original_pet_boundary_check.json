@@ -1,0 +1,79 @@
+[
+  {
+    "subject": "AD01",
+    "nifti_slices": 63,
+    "source_DICOM_files": 63,
+    "last_original_slice_pixels_above_10percent_p99": 1594,
+    "last_original_slice_max": 11.298747062683105
+  },
+  {
+    "subject": "AD06",
+    "nifti_slices": 63,
+    "source_DICOM_files": 63,
+    "last_original_slice_pixels_above_10percent_p99": 3602,
+    "last_original_slice_max": 10.678443908691406
+  },
+  {
+    "subject": "AD12",
+    "nifti_slices": 63,
+    "source_DICOM_files": 63,
+    "last_original_slice_pixels_above_10percent_p99": 3465,
+    "last_original_slice_max": 16.7620849609375
+  },
+  {
+    "subject": "AD15",
+    "nifti_slices": 63,
+    "source_DICOM_files": 63,
+    "last_original_slice_pixels_above_10percent_p99": 5416,
+    "last_original_slice_max": 17.739791870117188
+  },
+  {
+    "subject": "AD19",
+    "nifti_slices": 63,
+    "source_DICOM_files": 63,
+    "last_original_slice_pixels_above_10percent_p99": 5661,
+    "last_original_slice_max": 13.14889144897461
+  },
+  {
+    "subject": "AD23",
+    "nifti_slices": 47,
+    "source_DICOM_files": 47,
+    "last_original_slice_pixels_above_10percent_p99": 946,
+    "last_original_slice_max": 3.1828525066375732
+  },
+  {
+    "subject": "AD25",
+    "nifti_slices": 63,
+    "source_DICOM_files": 63,
+    "last_original_slice_pixels_above_10percent_p99": 5726,
+    "last_original_slice_max": 14.165596008300781
+  },
+  {
+    "subject": "AD31",
+    "nifti_slices": 63,
+    "source_DICOM_files": 63,
+    "last_original_slice_pixels_above_10percent_p99": 5782,
+    "last_original_slice_max": 12.594419479370117
+  },
+  {
+    "subject": "AD35",
+    "nifti_slices": 47,
+    "source_DICOM_files": 47,
+    "last_original_slice_pixels_above_10percent_p99": 7729,
+    "last_original_slice_max": 11.364523887634277
+  },
+  {
+    "subject": "AD39",
+    "nifti_slices": 63,
+    "source_DICOM_files": 63,
+    "last_original_slice_pixels_above_10percent_p99": 816,
+    "last_original_slice_max": 2.464949607849121
+  },
+  {
+    "subject": "AD44",
+    "nifti_slices": 63,
+    "source_DICOM_files": 63,
+    "last_original_slice_pixels_above_10percent_p99": 4120,
+    "last_original_slice_max": 20.156875610351562
+  }
+]

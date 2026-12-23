@@ -1,0 +1,36 @@
+{
+  "run_status": {
+    "start_jst": "2026-11-04 08:52:48 +0900",
+    "environment": "MATLAB R2025b Update 1 (25.2.0.3042426) + SPM25 (25.01.02)",
+    "status": "COMPLETED",
+    "script": "<WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/centiloid_level1_spm12.m",
+    "end_jst": "2026-11-04 10:06:37 +0900"
+  },
+  "rows": 79,
+  "unique_subjects": 79,
+  "missing_subjects": [],
+  "valid_79_rows": true,
+  "hashes_match": true,
+  "comparison": {
+    "original72": {
+      "n": 72,
+      "max_abs_delta_SUVR": "0.0000",
+      "exact_matches": 72
+    },
+    "repaired7": {
+      "n": 7,
+      "max_abs_delta_SUVR": "0.0000",
+      "exact_matches": 7
+    },
+    "combined79": {
+      "n": 79,
+      "max_abs_delta_SUVR": "0.0000",
+      "exact_matches": 79
+    }
+  },
+  "print_error_count": 79,
+  "psc2_count": 79,
+  "coreg_done_count": 79,
+  "normalise_done_count": 79,
+  "level1_table": "===== Centiloid Level-1 (n = 79: AD 45, YC 34) =====\nYC-0 mean SUVR   1.0133  (target 1.009 +/-2%)  PASS\nAD-100 mean SUVR 2.0708  (target 2.076 +/-2%)  PASS\nslope            0.9892  (0.98-1.02)           PASS\nintercept        0.51  (-2 to +2 CL)         PASS\nR^2              0.9966  (> 0.98)              PASS"
+}

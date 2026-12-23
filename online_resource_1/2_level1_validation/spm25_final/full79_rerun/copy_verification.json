@@ -1,0 +1,54 @@
+{
+  "full79_log.txt": {
+    "source": "15fb54257320f28183e4769b6e2279c2ed8d1279183a174f19163eeb2c5d358d",
+    "copy": "15fb54257320f28183e4769b6e2279c2ed8d1279183a174f19163eeb2c5d358d"
+  },
+  "sha256_before.json": {
+    "source": "feb1267b020a825e0d51d49224f6239eada0cfde3064ebc800511132e80c21bf",
+    "copy": "feb1267b020a825e0d51d49224f6239eada0cfde3064ebc800511132e80c21bf"
+  },
+  "sha256_after.json": {
+    "source": "feb1267b020a825e0d51d49224f6239eada0cfde3064ebc800511132e80c21bf",
+    "copy": "feb1267b020a825e0d51d49224f6239eada0cfde3064ebc800511132e80c21bf"
+  },
+  "sha256_verification.json": {
+    "source": "503fc35fd339b7587415d661332c1001dcfeae604752e7a48cce08302f3493bf",
+    "copy": "503fc35fd339b7587415d661332c1001dcfeae604752e7a48cce08302f3493bf"
+  },
+  "input_verification.json": {
+    "source": "b777df0d0fecc1a0bf471a3f84ef2ad519d7abe869a94de5d96ddb6aa0c08d44",
+    "copy": "b777df0d0fecc1a0bf471a3f84ef2ad519d7abe869a94de5d96ddb6aa0c08d44"
+  },
+  "preflight.json": {
+    "source": "c7d4da62e938d84850de4010293b8bf2bf8f698b2de0ba1b3aa6186878021ced",
+    "copy": "c7d4da62e938d84850de4010293b8bf2bf8f698b2de0ba1b3aa6186878021ced"
+  },
+  "run_status.json": {
+    "source": "c991f76d79dfe3eaabb050083d51a4144924c51d1ad8a085ad169d26248888a0",
+    "copy": "c991f76d79dfe3eaabb050083d51a4144924c51d1ad8a085ad169d26248888a0"
+  },
+  "validation.json": {
+    "source": "9f6a34af9842119f1c346adecbe262895bb83f073a8bfefe5d7b8363c03457f3",
+    "copy": "9f6a34af9842119f1c346adecbe262895bb83f073a8bfefe5d7b8363c03457f3"
+  },
+  "determinism_72.csv": {
+    "source": "379958117c18ec5258ec7c29520b4ddc9078c48009d460157441bd4ee0779700",
+    "copy": "379958117c18ec5258ec7c29520b4ddc9078c48009d460157441bd4ee0779700"
+  },
+  "repaired7_check.csv": {
+    "source": "53c0a0854361ef9a970129802af501ed23a44fd7b1f62c76112088351dd7b8c5",
+    "copy": "53c0a0854361ef9a970129802af501ed23a44fd7b1f62c76112088351dd7b8c5"
+  },
+  "vs_combined79.csv": {
+    "source": "383b1138b566f99b17a657153009d235fd215f0db9ee31781f14cb458d266a7e",
+    "copy": "383b1138b566f99b17a657153009d235fd215f0db9ee31781f14cb458d266a7e"
+  },
+  "full79_results.csv": {
+    "source": "932e73bc5c9be24821589574d5e0ffe553827dc7f386eacfb19ebca32863e240",
+    "copy": "932e73bc5c9be24821589574d5e0ffe553827dc7f386eacfb19ebca32863e240"
+  },
+  "level1_table.txt": {
+    "source": "5098b7929c90ea81bf719c27a60c977035f26a5afa4f93e510e987d02c07e5af",
+    "copy": "5098b7929c90ea81bf719c27a60c977035f26a5afa4f93e510e987d02c07e5af"
+  }
+}

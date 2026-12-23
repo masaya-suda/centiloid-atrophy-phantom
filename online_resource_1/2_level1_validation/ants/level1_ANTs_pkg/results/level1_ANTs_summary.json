@@ -1,0 +1,64 @@
+{
+ "final_brain_masked_rigid": {
+  "n": 79,
+  "YC_mean": 1.0307,
+  "YC_sd": 0.0466,
+  "YC_pct": 2.16,
+  "AD_mean": 1.9299,
+  "AD_sd": 0.3568,
+  "AD_pct": -7.04,
+  "CL_slope": 0.8329,
+  "CL_intercept": 2.59,
+  "CL_R2": 0.7774,
+  "PASS": {
+   "YC": false,
+   "AD": false,
+   "slope": false,
+   "intercept": false,
+   "R2": false
+  },
+  "SUVR_vs_std": {
+   "slope": 0.8332,
+   "intercept": 0.1955
+  },
+  "pipeline_specific_PiB_CL": "CL = 100 x (SUVR - 1.0307) / 0.8992",
+  "own_eq_vs_published": {
+   "slope": 0.9884,
+   "intercept": 0.66,
+   "R2": 0.7774,
+   "YC_CL_sd": 5.18
+  },
+  "max_abs_pct_diff": 75.8
+ },
+ "first_pass_rigid": {
+  "n": 79,
+  "YC_mean": 1.0401,
+  "YC_sd": 0.0592,
+  "YC_pct": 3.09,
+  "AD_mean": 2.013,
+  "AD_sd": 0.2059,
+  "AD_pct": -3.03,
+  "CL_slope": 0.9159,
+  "CL_intercept": 2.68,
+  "CL_R2": 0.9871,
+  "PASS": {
+   "YC": false,
+   "AD": false,
+   "slope": false,
+   "intercept": false,
+   "R2": true
+  },
+  "SUVR_vs_std": {
+   "slope": 0.9162,
+   "intercept": 0.1127
+  },
+  "pipeline_specific_PiB_CL": "CL = 100 x (SUVR - 1.0401) / 0.9729",
+  "own_eq_vs_published": {
+   "slope": 1.0045,
+   "intercept": -0.26,
+   "R2": 0.9871,
+   "YC_CL_sd": 6.08
+  },
+  "max_abs_pct_diff": 19.1
+ }
+}

@@ -1,0 +1,98 @@
+{
+ "flutemetamol|CL0": {
+  "slope_ANTs": -0.483,
+  "R2_ANTs": 0.9987,
+  "slope_native": -0.46,
+  "C20_ANTs": -9.518,
+  "C20_native": -9.287,
+  "F4_ANTs": -3.006
+ },
+ "flutemetamol|CL25": {
+  "slope_ANTs": -0.785,
+  "R2_ANTs": 0.9982,
+  "slope_native": -0.708,
+  "C20_ANTs": -15.704,
+  "C20_native": -14.311,
+  "F4_ANTs": -5.316
+ },
+ "flutemetamol|CL100": {
+  "slope_ANTs": -1.694,
+  "R2_ANTs": 0.9968,
+  "slope_native": -1.454,
+  "C20_ANTs": -34.48,
+  "C20_native": -29.357,
+  "F4_ANTs": -12.489
+ },
+ "PiB|CL0": {
+  "slope_ANTs": -0.386,
+  "R2_ANTs": 0.9986,
+  "slope_native": -0.365,
+  "C20_ANTs": -7.604,
+  "C20_native": -7.379,
+  "F4_ANTs": -2.416
+ },
+ "PiB|CL25": {
+  "slope_ANTs": -0.687,
+  "R2_ANTs": 0.998,
+  "slope_native": -0.614,
+  "C20_ANTs": -13.797,
+  "C20_native": -12.401,
+  "F4_ANTs": -4.734
+ },
+ "PiB|CL100": {
+  "slope_ANTs": -1.599,
+  "R2_ANTs": 0.9964,
+  "slope_native": -1.359,
+  "C20_ANTs": -32.66,
+  "C20_native": -27.437,
+  "F4_ANTs": -12.004
+ },
+ "florbetaben|CL0": {
+  "slope_ANTs": -0.632,
+  "R2_ANTs": 0.9986,
+  "slope_native": -0.599,
+  "C20_ANTs": -12.476,
+  "C20_native": -12.101,
+  "F4_ANTs": -3.966
+ },
+ "florbetaben|CL25": {
+  "slope_ANTs": -0.934,
+  "R2_ANTs": 0.9982,
+  "slope_native": -0.848,
+  "C20_ANTs": -18.66,
+  "C20_native": -17.125,
+  "F4_ANTs": -6.273
+ },
+ "florbetaben|CL100": {
+  "slope_ANTs": -1.842,
+  "R2_ANTs": 0.9971,
+  "slope_native": -1.593,
+  "C20_ANTs": -37.385,
+  "C20_native": -32.176,
+  "F4_ANTs": -13.39
+ },
+ "florbetapir|CL0": {
+  "slope_ANTs": -0.788,
+  "R2_ANTs": 0.9986,
+  "slope_native": -0.739,
+  "C20_ANTs": -15.602,
+  "C20_native": -14.927,
+  "F4_ANTs": -5.031
+ },
+ "florbetapir|CL25": {
+  "slope_ANTs": -1.09,
+  "R2_ANTs": 0.9982,
+  "slope_native": -0.988,
+  "C20_ANTs": -21.79,
+  "C20_native": -19.951,
+  "F4_ANTs": -7.343
+ },
+ "florbetapir|CL100": {
+  "slope_ANTs": -1.998,
+  "R2_ANTs": 0.9972,
+  "slope_native": -1.733,
+  "C20_ANTs": -40.504,
+  "C20_native": -35.004,
+  "F4_ANTs": -14.447
+ }
+}

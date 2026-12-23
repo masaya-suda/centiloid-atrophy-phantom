@@ -1,0 +1,282 @@
+[
+  {
+    "subject": "AD10",
+    "change": "sform restored from DICOM geometry with verified voxel-axis mapping; qform remains unspecified; voxel payload unchanged",
+    "original_file": "<HOME>/Documents/clode/gaain/AD-100_PET_5070/nifti/AD10_PiB_5070.nii",
+    "corrected_copy": "<WORKSPACE>/outputs/rerun_dicom_geometry/gaain/AD-100_PET_5070/nifti/AD10_PiB_5070.nii",
+    "SPM_1based_affine": [
+      [
+        -1.4682796001434326,
+        0.0,
+        0.0,
+        1.4682796001434326
+      ],
+      [
+        0.0,
+        -1.4682797193527222,
+        0.0,
+        1.468292236328125
+      ],
+      [
+        0.0,
+        0.0,
+        3.125,
+        -3.125
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "payload_SHA256": "2e9ca103be211cc012394e2ef6e551abb3717a7bec996777caf488006875ea06",
+    "dicom_validation": {
+      "subject": "AD10",
+      "dicom_to_original_intensity_scale": 999.9638104851406,
+      "pearson_r": 0.9999999989932032,
+      "max_error_relative_to_max_original": 3.617161145390274e-05,
+      "axis_mapping": "DICOM-converted j = 257 - original j; x and z unchanged"
+    }
+  },
+  {
+    "subject": "AD23",
+    "change": "sform restored from DICOM geometry with verified voxel-axis mapping; qform remains unspecified; voxel payload unchanged",
+    "original_file": "<HOME>/Documents/clode/gaain/AD-100_PET_5070/nifti/AD23_PiB_5070.nii",
+    "corrected_copy": "<WORKSPACE>/outputs/rerun_dicom_geometry/gaain/AD-100_PET_5070/nifti/AD23_PiB_5070.nii",
+    "SPM_1based_affine": [
+      [
+        -1.4682796001434326,
+        0.0,
+        0.0,
+        1.4682796001434326
+      ],
+      [
+        0.0,
+        -1.4682797193527222,
+        0.0,
+        1.468292236328125
+      ],
+      [
+        0.0,
+        0.0,
+        3.125,
+        -3.125
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "payload_SHA256": "82eaf146a3bbf7c4c7f51cc35d6affad54d9643f01c547d74f0504e0d60eb38b",
+    "dicom_validation": {
+      "subject": "AD23",
+      "dicom_to_original_intensity_scale": 999.9601452128902,
+      "pearson_r": 0.9999999987497551,
+      "max_error_relative_to_max_original": 3.640428577837986e-05,
+      "axis_mapping": "DICOM-converted j = 257 - original j; x and z unchanged"
+    }
+  },
+  {
+    "subject": "AD27",
+    "change": "sform restored from DICOM geometry with verified voxel-axis mapping; qform remains unspecified; voxel payload unchanged",
+    "original_file": "<HOME>/Documents/clode/gaain/AD-100_PET_5070/nifti/AD27_PiB_5070.nii",
+    "corrected_copy": "<WORKSPACE>/outputs/rerun_dicom_geometry/gaain/AD-100_PET_5070/nifti/AD27_PiB_5070.nii",
+    "SPM_1based_affine": [
+      [
+        -1.4682796001434326,
+        0.0,
+        0.0,
+        1.4682796001434326
+      ],
+      [
+        0.0,
+        -1.4682797193527222,
+        0.0,
+        1.468292236328125
+      ],
+      [
+        0.0,
+        0.0,
+        3.125,
+        -3.125
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "payload_SHA256": "903823e2c28e98554ac6e686d1eceba83ecf8fac6f6ffd692d1e89b5826b8e0c",
+    "dicom_validation": {
+      "subject": "AD27",
+      "dicom_to_original_intensity_scale": 999.9599197891235,
+      "pearson_r": 0.9999999987741437,
+      "max_error_relative_to_max_original": 4.007373892187149e-05,
+      "axis_mapping": "DICOM-converted j = 257 - original j; x and z unchanged"
+    }
+  },
+  {
+    "subject": "AD35",
+    "change": "sform restored from DICOM geometry with verified voxel-axis mapping; qform remains unspecified; voxel payload unchanged",
+    "original_file": "<HOME>/Documents/clode/gaain/AD-100_PET_5070/nifti/AD35_PiB_5070.nii",
+    "corrected_copy": "<WORKSPACE>/outputs/rerun_dicom_geometry/gaain/AD-100_PET_5070/nifti/AD35_PiB_5070.nii",
+    "SPM_1based_affine": [
+      [
+        -1.4682796001434326,
+        0.0,
+        0.0,
+        1.4682796001434326
+      ],
+      [
+        0.0,
+        -1.4682797193527222,
+        0.0,
+        1.468292236328125
+      ],
+      [
+        0.0,
+        0.0,
+        3.125,
+        -3.125
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "payload_SHA256": "951c44c84a2269c6fc9d624d6299099d7755ca99d0c088c03cc474a169f0efa5",
+    "dicom_validation": {
+      "subject": "AD35",
+      "dicom_to_original_intensity_scale": 999.9498807392837,
+      "pearson_r": 0.9999999978153555,
+      "max_error_relative_to_max_original": 5.017571560904299e-05,
+      "axis_mapping": "DICOM-converted j = 257 - original j; x and z unchanged"
+    }
+  },
+  {
+    "subject": "AD37",
+    "change": "sform restored from DICOM geometry with verified voxel-axis mapping; qform remains unspecified; voxel payload unchanged",
+    "original_file": "<HOME>/Documents/clode/gaain/AD-100_PET_5070/nifti/AD37_PiB_5070.nii",
+    "corrected_copy": "<WORKSPACE>/outputs/rerun_dicom_geometry/gaain/AD-100_PET_5070/nifti/AD37_PiB_5070.nii",
+    "SPM_1based_affine": [
+      [
+        -1.4682796001434326,
+        0.0,
+        0.0,
+        1.4682796001434326
+      ],
+      [
+        0.0,
+        -1.4682797193527222,
+        0.0,
+        1.468292236328125
+      ],
+      [
+        0.0,
+        0.0,
+        3.125,
+        -3.125
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "payload_SHA256": "f21c37c2e144296283cadf004eca63a64f9c2a650d5f6f8857950a89e7032d67",
+    "dicom_validation": {
+      "subject": "AD37",
+      "dicom_to_original_intensity_scale": 999.9626618659627,
+      "pearson_r": 0.9999999988891334,
+      "max_error_relative_to_max_original": 3.741759349032523e-05,
+      "axis_mapping": "DICOM-converted j = 257 - original j; x and z unchanged"
+    }
+  },
+  {
+    "subject": "AD41",
+    "change": "sform restored from DICOM geometry with verified voxel-axis mapping; qform remains unspecified; voxel payload unchanged",
+    "original_file": "<HOME>/Documents/clode/gaain/AD-100_PET_5070/nifti/AD41_PiB_5070.nii",
+    "corrected_copy": "<WORKSPACE>/outputs/rerun_dicom_geometry/gaain/AD-100_PET_5070/nifti/AD41_PiB_5070.nii",
+    "SPM_1based_affine": [
+      [
+        -1.4682796001434326,
+        0.0,
+        0.0,
+        1.4682796001434326
+      ],
+      [
+        0.0,
+        -1.4682797193527222,
+        0.0,
+        1.468292236328125
+      ],
+      [
+        0.0,
+        0.0,
+        3.125,
+        -3.125
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "payload_SHA256": "eb3716aae711a1d3dac1d632c2daf347a6431b9da7fb1d5835bedef78e0ed5d9",
+    "dicom_validation": {
+      "subject": "AD41",
+      "dicom_to_original_intensity_scale": 999.9604122622701,
+      "pearson_r": 0.9999999986962081,
+      "max_error_relative_to_max_original": 3.9547747986071884e-05,
+      "axis_mapping": "DICOM-converted j = 257 - original j; x and z unchanged"
+    }
+  },
+  {
+    "subject": "AD45",
+    "change": "sform restored from DICOM geometry with verified voxel-axis mapping; qform remains unspecified; voxel payload unchanged",
+    "original_file": "<HOME>/Documents/clode/gaain/AD-100_PET_5070/nifti/AD45_PiB_5070.nii",
+    "corrected_copy": "<WORKSPACE>/outputs/rerun_dicom_geometry/gaain/AD-100_PET_5070/nifti/AD45_PiB_5070.nii",
+    "SPM_1based_affine": [
+      [
+        -1.4682796001434326,
+        0.0,
+        0.0,
+        1.4682796001434326
+      ],
+      [
+        0.0,
+        -1.4682797193527222,
+        0.0,
+        1.468292236328125
+      ],
+      [
+        0.0,
+        0.0,
+        3.125,
+        -3.125
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "payload_SHA256": "806e979b9c7de88756ec5c6db490395735c34725e20b639642af29669e1acbbf",
+    "dicom_validation": {
+      "subject": "AD45",
+      "dicom_to_original_intensity_scale": 999.9644706905308,
+      "pearson_r": 0.999999998947681,
+      "max_error_relative_to_max_original": 3.5515247128859316e-05,
+      "axis_mapping": "DICOM-converted j = 257 - original j; x and z unchanged"
+    }
+  }
+]

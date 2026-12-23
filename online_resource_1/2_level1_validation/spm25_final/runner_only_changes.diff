@@ -1,0 +1,21 @@
+--- original
++++ selected_case_runner
+@@ -22,7 +22,8 @@
+ pub = readtable(fullfile(here, 'published_WC.csv'), 'TextType', 'string');
+ ids = pub.subject;
+ isAD = startsWith(ids, "AD");
+-sel = [find(isAD, min(nmax, sum(isAD))); find(~isAD, min(nmax, sum(~isAD)))];
++adsel = find(isAD); ycsel = find(~isAD);
++sel = [adsel(1:min(nmax,numel(adsel))); ycsel(1:min(nmax,numel(ycsel)))];
+ ids = ids(sel);
+ 
+ Vctx = spm_vol(fullfile(here, 'masks', 'voi_ctx_2mm.nii'));
+@@ -69,7 +70,7 @@
+     fid = fopen(out, 'a'); fprintf(fid, '%s,%.4f,%.3f,%.2f,%.1f\n', id, s, pub.SUVR_WC_published(k), cl, pub.CL_published(k)); fclose(fid);
+     fprintf('%s  SUVR %.3f (published %.3f)  %.0f s\n', id, s, pub.SUVR_WC_published(k), toc(t0));
+ end
+-level1_summary(out);
++fprintf('Selected-case repair finished. No subset Level-1 assessment.\n');
+ end
+ 
+ function copy3d(src, dst)

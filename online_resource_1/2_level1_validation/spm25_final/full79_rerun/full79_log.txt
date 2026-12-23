@@ -1,0 +1,1907 @@
+FULL79_START_JST 2026-11-04 08:52:48 +0900
+ENVIRONMENT MATLAB R2025b Update 1 (25.2.0.3042426) + SPM25 (25.01.02)
+SCRIPT <WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/centiloid_level1_spm12.m
+
+
+------------------------------------------------------------------------
+04-Nov-2026 08:53:00 - Running job #1
+------------------------------------------------------------------------
+04-Nov-2026 08:53:00 - Running 'Coregister: Estimate'
+
+SPM25: spm_coreg                                   08:53:00 - 04/11/2026
+========================================================================
+Print error: nothing has been printed.
+次を使用中のエラー: matlab.graphics.internal.mlprintjob/getOutputDevice
+無効なデバイス オプション 'psc2' が指定されました。
+Completed                               :          08:53:24 - 04/11/2026
+04-Nov-2026 08:53:24 - Done    'Coregister: Estimate'
+04-Nov-2026 08:53:24 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             08:53:24 - 04/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/AD01/mr.nii,1');"><WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/AD01/mr.nii,1</a>
+Completed                               :          08:54:03 - 04/11/2026
+04-Nov-2026 08:54:03 - Done    'Normalise: Estimate & Write'
+04-Nov-2026 08:54:03 - Done
+
+AD01  SUVR 2.120 (published 2.100)  65 s
+
+
+------------------------------------------------------------------------
+04-Nov-2026 08:54:06 - Running job #1
+------------------------------------------------------------------------
+04-Nov-2026 08:54:06 - Running 'Coregister: Estimate'
+
+SPM25: spm_coreg                                   08:54:06 - 04/11/2026
+========================================================================
+Print error: nothing has been printed.
+次を使用中のエラー: matlab.graphics.internal.mlprintjob/getOutputDevice
+無効なデバイス オプション 'psc2' が指定されました。
+Completed                               :          08:54:21 - 04/11/2026
+04-Nov-2026 08:54:21 - Done    'Coregister: Estimate'
+04-Nov-2026 08:54:21 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             08:54:21 - 04/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/AD02/mr.nii,1');"><WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/AD02/mr.nii,1</a>
+Completed                               :          08:55:10 - 04/11/2026
+04-Nov-2026 08:55:11 - Done    'Normalise: Estimate & Write'
+04-Nov-2026 08:55:11 - Done
+
+AD02  SUVR 2.166 (published 2.102)  68 s
+
+
+------------------------------------------------------------------------
+04-Nov-2026 08:55:12 - Running job #1
+------------------------------------------------------------------------
+04-Nov-2026 08:55:12 - Running 'Coregister: Estimate'
+
+SPM25: spm_coreg                                   08:55:12 - 04/11/2026
+========================================================================
+Print error: nothing has been printed.
+次を使用中のエラー: matlab.graphics.internal.mlprintjob/getOutputDevice
+無効なデバイス オプション 'psc2' が指定されました。
+Completed                               :          08:55:35 - 04/11/2026
+04-Nov-2026 08:55:35 - Done    'Coregister: Estimate'
+04-Nov-2026 08:55:35 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             08:55:35 - 04/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/AD03/mr.nii,1');"><WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/AD03/mr.nii,1</a>
+Completed                               :          08:56:10 - 04/11/2026
+04-Nov-2026 08:56:11 - Done    'Normalise: Estimate & Write'
+04-Nov-2026 08:56:11 - Done
+
+AD03  SUVR 2.421 (published 2.416)  60 s
+
+
+------------------------------------------------------------------------
+04-Nov-2026 08:56:12 - Running job #1
+------------------------------------------------------------------------
+04-Nov-2026 08:56:12 - Running 'Coregister: Estimate'
+
+SPM25: spm_coreg                                   08:56:12 - 04/11/2026
+========================================================================
+Print error: nothing has been printed.
+次を使用中のエラー: matlab.graphics.internal.mlprintjob/getOutputDevice
+無効なデバイス オプション 'psc2' が指定されました。
+Completed                               :          08:56:29 - 04/11/2026
+04-Nov-2026 08:56:29 - Done    'Coregister: Estimate'
+04-Nov-2026 08:56:29 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             08:56:30 - 04/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/AD04/mr.nii,1');"><WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/AD04/mr.nii,1</a>
+Completed                               :          08:57:09 - 04/11/2026
+04-Nov-2026 08:57:10 - Done    'Normalise: Estimate & Write'
+04-Nov-2026 08:57:10 - Done
+
+AD04  SUVR 2.301 (published 2.288)  59 s
+
+
+------------------------------------------------------------------------
+04-Nov-2026 08:57:11 - Running job #1
+------------------------------------------------------------------------
+04-Nov-2026 08:57:11 - Running 'Coregister: Estimate'
+
+SPM25: spm_coreg                                   08:57:11 - 04/11/2026
+========================================================================
+Print error: nothing has been printed.
+次を使用中のエラー: matlab.graphics.internal.mlprintjob/getOutputDevice
+無効なデバイス オプション 'psc2' が指定されました。
+Completed                               :          08:57:28 - 04/11/2026
+04-Nov-2026 08:57:28 - Done    'Coregister: Estimate'
+04-Nov-2026 08:57:28 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             08:57:28 - 04/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/AD05/mr.nii,1');"><WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/AD05/mr.nii,1</a>
+Completed                               :          08:58:04 - 04/11/2026
+04-Nov-2026 08:58:05 - Done    'Normalise: Estimate & Write'
+04-Nov-2026 08:58:05 - Done
+
+AD05  SUVR 2.170 (published 2.138)  55 s
+
+
+------------------------------------------------------------------------
+04-Nov-2026 08:58:06 - Running job #1
+------------------------------------------------------------------------
+04-Nov-2026 08:58:06 - Running 'Coregister: Estimate'
+
+SPM25: spm_coreg                                   08:58:06 - 04/11/2026
+========================================================================
+Print error: nothing has been printed.
+次を使用中のエラー: matlab.graphics.internal.mlprintjob/getOutputDevice
+無効なデバイス オプション 'psc2' が指定されました。
+Completed                               :          08:58:28 - 04/11/2026
+04-Nov-2026 08:58:28 - Done    'Coregister: Estimate'
+04-Nov-2026 08:58:28 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             08:58:28 - 04/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/AD06/mr.nii,1');"><WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/AD06/mr.nii,1</a>
+Completed                               :          08:59:02 - 04/11/2026
+04-Nov-2026 08:59:02 - Done    'Normalise: Estimate & Write'
+04-Nov-2026 08:59:02 - Done
+
+AD06  SUVR 2.182 (published 2.143)  57 s
+
+
+------------------------------------------------------------------------
+04-Nov-2026 08:59:03 - Running job #1
+------------------------------------------------------------------------
+04-Nov-2026 08:59:03 - Running 'Coregister: Estimate'
+
+SPM25: spm_coreg                                   08:59:03 - 04/11/2026
+========================================================================
+Print error: nothing has been printed.
+次を使用中のエラー: matlab.graphics.internal.mlprintjob/getOutputDevice
+無効なデバイス オプション 'psc2' が指定されました。
+Completed                               :          08:59:26 - 04/11/2026
+04-Nov-2026 08:59:26 - Done    'Coregister: Estimate'
+04-Nov-2026 08:59:26 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             08:59:26 - 04/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/AD07/mr.nii,1');"><WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/AD07/mr.nii,1</a>
+Completed                               :          08:59:58 - 04/11/2026
+04-Nov-2026 08:59:59 - Done    'Normalise: Estimate & Write'
+04-Nov-2026 08:59:59 - Done
+
+AD07  SUVR 2.225 (published 2.195)  56 s
+
+
+------------------------------------------------------------------------
+04-Nov-2026 09:00:00 - Running job #1
+------------------------------------------------------------------------
+04-Nov-2026 09:00:00 - Running 'Coregister: Estimate'
+
+SPM25: spm_coreg                                   09:00:00 - 04/11/2026
+========================================================================
+Print error: nothing has been printed.
+次を使用中のエラー: matlab.graphics.internal.mlprintjob/getOutputDevice
+無効なデバイス オプション 'psc2' が指定されました。
+Completed                               :          09:00:16 - 04/11/2026
+04-Nov-2026 09:00:16 - Done    'Coregister: Estimate'
+04-Nov-2026 09:00:16 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             09:00:16 - 04/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/AD08/mr.nii,1');"><WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/AD08/mr.nii,1</a>
+Completed                               :          09:00:56 - 04/11/2026
+04-Nov-2026 09:00:57 - Done    'Normalise: Estimate & Write'
+04-Nov-2026 09:00:57 - Done
+
+AD08  SUVR 2.008 (published 2.022)  58 s
+
+
+------------------------------------------------------------------------
+04-Nov-2026 09:00:58 - Running job #1
+------------------------------------------------------------------------
+04-Nov-2026 09:00:58 - Running 'Coregister: Estimate'
+
+SPM25: spm_coreg                                   09:00:58 - 04/11/2026
+========================================================================
+Print error: nothing has been printed.
+次を使用中のエラー: matlab.graphics.internal.mlprintjob/getOutputDevice
+無効なデバイス オプション 'psc2' が指定されました。
+Completed                               :          09:01:15 - 04/11/2026
+04-Nov-2026 09:01:15 - Done    'Coregister: Estimate'
+04-Nov-2026 09:01:15 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             09:01:15 - 04/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/AD09/mr.nii,1');"><WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/AD09/mr.nii,1</a>
+Completed                               :          09:02:03 - 04/11/2026
+04-Nov-2026 09:02:04 - Done    'Normalise: Estimate & Write'
+04-Nov-2026 09:02:04 - Done
+
+AD09  SUVR 2.025 (published 2.000)  67 s
+
+
+------------------------------------------------------------------------
+04-Nov-2026 09:02:05 - Running job #1
+------------------------------------------------------------------------
+04-Nov-2026 09:02:05 - Running 'Coregister: Estimate'
+
+SPM25: spm_coreg                                   09:02:05 - 04/11/2026
+========================================================================
+Print error: nothing has been printed.
+次を使用中のエラー: matlab.graphics.internal.mlprintjob/getOutputDevice
+無効なデバイス オプション 'psc2' が指定されました。
+Completed                               :          09:02:31 - 04/11/2026
+04-Nov-2026 09:02:31 - Done    'Coregister: Estimate'
+04-Nov-2026 09:02:31 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             09:02:31 - 04/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/AD10/mr.nii,1');"><WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/AD10/mr.nii,1</a>
+Completed                               :          09:03:09 - 04/11/2026
+04-Nov-2026 09:03:10 - Done    'Normalise: Estimate & Write'
+04-Nov-2026 09:03:10 - Done
+
+AD10  SUVR 2.183 (published 2.266)  66 s
+
+
+------------------------------------------------------------------------
+04-Nov-2026 09:03:11 - Running job #1
+------------------------------------------------------------------------
+04-Nov-2026 09:03:11 - Running 'Coregister: Estimate'
+
+SPM25: spm_coreg                                   09:03:11 - 04/11/2026
+========================================================================
+Print error: nothing has been printed.
+次を使用中のエラー: matlab.graphics.internal.mlprintjob/getOutputDevice
+無効なデバイス オプション 'psc2' が指定されました。
+Completed                               :          09:03:27 - 04/11/2026
+04-Nov-2026 09:03:27 - Done    'Coregister: Estimate'
+04-Nov-2026 09:03:27 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             09:03:27 - 04/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/AD11/mr.nii,1');"><WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/AD11/mr.nii,1</a>
+Completed                               :          09:04:00 - 04/11/2026
+04-Nov-2026 09:04:00 - Done    'Normalise: Estimate & Write'
+04-Nov-2026 09:04:00 - Done
+
+AD11  SUVR 2.176 (published 2.121)  51 s
+
+
+------------------------------------------------------------------------
+04-Nov-2026 09:04:01 - Running job #1
+------------------------------------------------------------------------
+04-Nov-2026 09:04:01 - Running 'Coregister: Estimate'
+
+SPM25: spm_coreg                                   09:04:01 - 04/11/2026
+========================================================================
+Print error: nothing has been printed.
+次を使用中のエラー: matlab.graphics.internal.mlprintjob/getOutputDevice
+無効なデバイス オプション 'psc2' が指定されました。
+Completed                               :          09:04:19 - 04/11/2026
+04-Nov-2026 09:04:19 - Done    'Coregister: Estimate'
+04-Nov-2026 09:04:19 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             09:04:19 - 04/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/AD12/mr.nii,1');"><WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/AD12/mr.nii,1</a>
+Completed                               :          09:04:50 - 04/11/2026
+04-Nov-2026 09:04:51 - Done    'Normalise: Estimate & Write'
+04-Nov-2026 09:04:51 - Done
+
+AD12  SUVR 2.065 (published 2.050)  50 s
+
+
+------------------------------------------------------------------------
+04-Nov-2026 09:04:52 - Running job #1
+------------------------------------------------------------------------
+04-Nov-2026 09:04:52 - Running 'Coregister: Estimate'
+
+SPM25: spm_coreg                                   09:04:52 - 04/11/2026
+========================================================================
+Print error: nothing has been printed.
+次を使用中のエラー: matlab.graphics.internal.mlprintjob/getOutputDevice
+無効なデバイス オプション 'psc2' が指定されました。
+Completed                               :          09:05:21 - 04/11/2026
+04-Nov-2026 09:05:21 - Done    'Coregister: Estimate'
+04-Nov-2026 09:05:21 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             09:05:21 - 04/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/AD13/mr.nii,1');"><WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/AD13/mr.nii,1</a>
+Completed                               :          09:05:54 - 04/11/2026
+04-Nov-2026 09:05:54 - Done    'Normalise: Estimate & Write'
+04-Nov-2026 09:05:54 - Done
+
+AD13  SUVR 2.058 (published 2.112)  64 s
+
+
+------------------------------------------------------------------------
+04-Nov-2026 09:05:55 - Running job #1
+------------------------------------------------------------------------
+04-Nov-2026 09:05:55 - Running 'Coregister: Estimate'
+
+SPM25: spm_coreg                                   09:05:55 - 04/11/2026
+========================================================================
+Print error: nothing has been printed.
+次を使用中のエラー: matlab.graphics.internal.mlprintjob/getOutputDevice
+無効なデバイス オプション 'psc2' が指定されました。
+Completed                               :          09:06:15 - 04/11/2026
+04-Nov-2026 09:06:15 - Done    'Coregister: Estimate'
+04-Nov-2026 09:06:15 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             09:06:15 - 04/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/AD14/mr.nii,1');"><WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/AD14/mr.nii,1</a>
+Completed                               :          09:07:00 - 04/11/2026
+04-Nov-2026 09:07:00 - Done    'Normalise: Estimate & Write'
+04-Nov-2026 09:07:00 - Done
+
+AD14  SUVR 1.986 (published 2.023)  66 s
+
+
+------------------------------------------------------------------------
+04-Nov-2026 09:07:02 - Running job #1
+------------------------------------------------------------------------
+04-Nov-2026 09:07:02 - Running 'Coregister: Estimate'
+
+SPM25: spm_coreg                                   09:07:02 - 04/11/2026
+========================================================================
+Print error: nothing has been printed.
+次を使用中のエラー: matlab.graphics.internal.mlprintjob/getOutputDevice
+無効なデバイス オプション 'psc2' が指定されました。
+Completed                               :          09:07:21 - 04/11/2026
+04-Nov-2026 09:07:21 - Done    'Coregister: Estimate'
+04-Nov-2026 09:07:21 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             09:07:21 - 04/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/AD15/mr.nii,1');"><WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/AD15/mr.nii,1</a>
+Completed                               :          09:07:54 - 04/11/2026
+04-Nov-2026 09:07:54 - Done    'Normalise: Estimate & Write'
+04-Nov-2026 09:07:54 - Done
+
+AD15  SUVR 1.630 (published 1.653)  54 s
+
+
+------------------------------------------------------------------------
+04-Nov-2026 09:07:55 - Running job #1
+------------------------------------------------------------------------
+04-Nov-2026 09:07:55 - Running 'Coregister: Estimate'
+
+SPM25: spm_coreg                                   09:07:55 - 04/11/2026
+========================================================================
+Print error: nothing has been printed.
+次を使用中のエラー: matlab.graphics.internal.mlprintjob/getOutputDevice
+無効なデバイス オプション 'psc2' が指定されました。
+Completed                               :          09:08:12 - 04/11/2026
+04-Nov-2026 09:08:12 - Done    'Coregister: Estimate'
+04-Nov-2026 09:08:12 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             09:08:12 - 04/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/AD16/mr.nii,1');"><WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/AD16/mr.nii,1</a>
+Completed                               :          09:08:47 - 04/11/2026
+04-Nov-2026 09:08:47 - Done    'Normalise: Estimate & Write'
+04-Nov-2026 09:08:47 - Done
+
+AD16  SUVR 1.659 (published 1.626)  53 s
+
+
+------------------------------------------------------------------------
+04-Nov-2026 09:08:50 - Running job #1
+------------------------------------------------------------------------
+04-Nov-2026 09:08:50 - Running 'Coregister: Estimate'
+
+SPM25: spm_coreg                                   09:08:50 - 04/11/2026
+========================================================================
+Print error: nothing has been printed.
+次を使用中のエラー: matlab.graphics.internal.mlprintjob/getOutputDevice
+無効なデバイス オプション 'psc2' が指定されました。
+Completed                               :          09:09:08 - 04/11/2026
+04-Nov-2026 09:09:08 - Done    'Coregister: Estimate'
+04-Nov-2026 09:09:08 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             09:09:08 - 04/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/AD17/mr.nii,1');"><WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/AD17/mr.nii,1</a>
+Completed                               :          09:09:54 - 04/11/2026
+04-Nov-2026 09:09:55 - Done    'Normalise: Estimate & Write'
+04-Nov-2026 09:09:55 - Done
+
+AD17  SUVR 1.846 (published 1.813)  67 s
+
+
+------------------------------------------------------------------------
+04-Nov-2026 09:09:56 - Running job #1
+------------------------------------------------------------------------
+04-Nov-2026 09:09:56 - Running 'Coregister: Estimate'
+
+SPM25: spm_coreg                                   09:09:56 - 04/11/2026
+========================================================================
+Print error: nothing has been printed.
+次を使用中のエラー: matlab.graphics.internal.mlprintjob/getOutputDevice
+無効なデバイス オプション 'psc2' が指定されました。
+Completed                               :          09:10:15 - 04/11/2026
+04-Nov-2026 09:10:15 - Done    'Coregister: Estimate'
+04-Nov-2026 09:10:15 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             09:10:15 - 04/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/AD18/mr.nii,1');"><WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/AD18/mr.nii,1</a>
+Completed                               :          09:10:45 - 04/11/2026
+04-Nov-2026 09:10:45 - Done    'Normalise: Estimate & Write'
+04-Nov-2026 09:10:45 - Done
+
+AD18  SUVR 2.046 (published 2.072)  51 s
+
+
+------------------------------------------------------------------------
+04-Nov-2026 09:10:46 - Running job #1
+------------------------------------------------------------------------
+04-Nov-2026 09:10:46 - Running 'Coregister: Estimate'
+
+SPM25: spm_coreg                                   09:10:46 - 04/11/2026
+========================================================================
+Print error: nothing has been printed.
+次を使用中のエラー: matlab.graphics.internal.mlprintjob/getOutputDevice
+無効なデバイス オプション 'psc2' が指定されました。
+Completed                               :          09:11:06 - 04/11/2026
+04-Nov-2026 09:11:06 - Done    'Coregister: Estimate'
+04-Nov-2026 09:11:06 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             09:11:06 - 04/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/AD19/mr.nii,1');"><WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/AD19/mr.nii,1</a>
+Completed                               :          09:11:39 - 04/11/2026
+04-Nov-2026 09:11:40 - Done    'Normalise: Estimate & Write'
+04-Nov-2026 09:11:40 - Done
+
+AD19  SUVR 2.247 (published 2.179)  54 s
+
+
+------------------------------------------------------------------------
+04-Nov-2026 09:11:40 - Running job #1
+------------------------------------------------------------------------
+04-Nov-2026 09:11:40 - Running 'Coregister: Estimate'
+
+SPM25: spm_coreg                                   09:11:40 - 04/11/2026
+========================================================================
+Print error: nothing has been printed.
+次を使用中のエラー: matlab.graphics.internal.mlprintjob/getOutputDevice
+無効なデバイス オプション 'psc2' が指定されました。
+Completed                               :          09:11:56 - 04/11/2026
+04-Nov-2026 09:11:56 - Done    'Coregister: Estimate'
+04-Nov-2026 09:11:56 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             09:11:56 - 04/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/AD20/mr.nii,1');"><WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/AD20/mr.nii,1</a>
+Completed                               :          09:12:29 - 04/11/2026
+04-Nov-2026 09:12:29 - Done    'Normalise: Estimate & Write'
+04-Nov-2026 09:12:29 - Done
+
+AD20  SUVR 2.169 (published 2.155)  49 s
+
+
+------------------------------------------------------------------------
+04-Nov-2026 09:12:30 - Running job #1
+------------------------------------------------------------------------
+04-Nov-2026 09:12:30 - Running 'Coregister: Estimate'
+
+SPM25: spm_coreg                                   09:12:30 - 04/11/2026
+========================================================================
+Print error: nothing has been printed.
+次を使用中のエラー: matlab.graphics.internal.mlprintjob/getOutputDevice
+無効なデバイス オプション 'psc2' が指定されました。
+Completed                               :          09:12:55 - 04/11/2026
+04-Nov-2026 09:12:55 - Done    'Coregister: Estimate'
+04-Nov-2026 09:12:55 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             09:12:55 - 04/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/AD21/mr.nii,1');"><WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/AD21/mr.nii,1</a>
+Completed                               :          09:13:27 - 04/11/2026
+04-Nov-2026 09:13:28 - Done    'Normalise: Estimate & Write'
+04-Nov-2026 09:13:28 - Done
+
+AD21  SUVR 2.442 (published 2.390)  59 s
+
+
+------------------------------------------------------------------------
+04-Nov-2026 09:13:29 - Running job #1
+------------------------------------------------------------------------
+04-Nov-2026 09:13:29 - Running 'Coregister: Estimate'
+
+SPM25: spm_coreg                                   09:13:29 - 04/11/2026
+========================================================================
+Print error: nothing has been printed.
+次を使用中のエラー: matlab.graphics.internal.mlprintjob/getOutputDevice
+無効なデバイス オプション 'psc2' が指定されました。
+Completed                               :          09:13:46 - 04/11/2026
+04-Nov-2026 09:13:46 - Done    'Coregister: Estimate'
+04-Nov-2026 09:13:46 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             09:13:46 - 04/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/AD22/mr.nii,1');"><WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/AD22/mr.nii,1</a>
+Completed                               :          09:14:27 - 04/11/2026
+04-Nov-2026 09:14:28 - Done    'Normalise: Estimate & Write'
+04-Nov-2026 09:14:28 - Done
+
+AD22  SUVR 2.287 (published 2.347)  60 s
+
+
+------------------------------------------------------------------------
+04-Nov-2026 09:14:29 - Running job #1
+------------------------------------------------------------------------
+04-Nov-2026 09:14:29 - Running 'Coregister: Estimate'
+
+SPM25: spm_coreg                                   09:14:29 - 04/11/2026
+========================================================================
+Print error: nothing has been printed.
+次を使用中のエラー: matlab.graphics.internal.mlprintjob/getOutputDevice
+無効なデバイス オプション 'psc2' が指定されました。
+Completed                               :          09:14:45 - 04/11/2026
+04-Nov-2026 09:14:45 - Done    'Coregister: Estimate'
+04-Nov-2026 09:14:45 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             09:14:45 - 04/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/AD23/mr.nii,1');"><WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/AD23/mr.nii,1</a>
+Completed                               :          09:15:22 - 04/11/2026
+04-Nov-2026 09:15:23 - Done    'Normalise: Estimate & Write'
+04-Nov-2026 09:15:23 - Done
+
+AD23  SUVR 2.039 (published 2.105)  55 s
+
+
+------------------------------------------------------------------------
+04-Nov-2026 09:15:25 - Running job #1
+------------------------------------------------------------------------
+04-Nov-2026 09:15:25 - Running 'Coregister: Estimate'
+
+SPM25: spm_coreg                                   09:15:25 - 04/11/2026
+========================================================================
+Print error: nothing has been printed.
+次を使用中のエラー: matlab.graphics.internal.mlprintjob/getOutputDevice
+無効なデバイス オプション 'psc2' が指定されました。
+Completed                               :          09:15:40 - 04/11/2026
+04-Nov-2026 09:15:40 - Done    'Coregister: Estimate'
+04-Nov-2026 09:15:40 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             09:15:40 - 04/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/AD24/mr.nii,1');"><WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/AD24/mr.nii,1</a>
+Completed                               :          09:16:45 - 04/11/2026
+04-Nov-2026 09:16:45 - Done    'Normalise: Estimate & Write'
+04-Nov-2026 09:16:45 - Done
+
+AD24  SUVR 2.068 (published 2.175)  82 s
+
+
+------------------------------------------------------------------------
+04-Nov-2026 09:16:46 - Running job #1
+------------------------------------------------------------------------
+04-Nov-2026 09:16:46 - Running 'Coregister: Estimate'
+
+SPM25: spm_coreg                                   09:16:46 - 04/11/2026
+========================================================================
+Print error: nothing has been printed.
+次を使用中のエラー: matlab.graphics.internal.mlprintjob/getOutputDevice
+無効なデバイス オプション 'psc2' が指定されました。
+Completed                               :          09:17:04 - 04/11/2026
+04-Nov-2026 09:17:04 - Done    'Coregister: Estimate'
+04-Nov-2026 09:17:04 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             09:17:04 - 04/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/AD25/mr.nii,1');"><WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/AD25/mr.nii,1</a>
+Completed                               :          09:17:35 - 04/11/2026
+04-Nov-2026 09:17:36 - Done    'Normalise: Estimate & Write'
+04-Nov-2026 09:17:36 - Done
+
+AD25  SUVR 1.665 (published 1.668)  50 s
+
+
+------------------------------------------------------------------------
+04-Nov-2026 09:17:37 - Running job #1
+------------------------------------------------------------------------
+04-Nov-2026 09:17:37 - Running 'Coregister: Estimate'
+
+SPM25: spm_coreg                                   09:17:37 - 04/11/2026
+========================================================================
+Print error: nothing has been printed.
+次を使用中のエラー: matlab.graphics.internal.mlprintjob/getOutputDevice
+無効なデバイス オプション 'psc2' が指定されました。
+Completed                               :          09:17:52 - 04/11/2026
+04-Nov-2026 09:17:52 - Done    'Coregister: Estimate'
+04-Nov-2026 09:17:52 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             09:17:52 - 04/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/AD26/mr.nii,1');"><WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/AD26/mr.nii,1</a>
+Completed                               :          09:18:31 - 04/11/2026
+04-Nov-2026 09:18:31 - Done    'Normalise: Estimate & Write'
+04-Nov-2026 09:18:31 - Done
+
+AD26  SUVR 2.060 (published 2.113)  56 s
+
+
+------------------------------------------------------------------------
+04-Nov-2026 09:18:33 - Running job #1
+------------------------------------------------------------------------
+04-Nov-2026 09:18:33 - Running 'Coregister: Estimate'
+
+SPM25: spm_coreg                                   09:18:33 - 04/11/2026
+========================================================================
+Print error: nothing has been printed.
+次を使用中のエラー: matlab.graphics.internal.mlprintjob/getOutputDevice
+無効なデバイス オプション 'psc2' が指定されました。
+Completed                               :          09:18:50 - 04/11/2026
+04-Nov-2026 09:18:50 - Done    'Coregister: Estimate'
+04-Nov-2026 09:18:50 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             09:18:50 - 04/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/AD27/mr.nii,1');"><WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/AD27/mr.nii,1</a>
+Completed                               :          09:19:29 - 04/11/2026
+04-Nov-2026 09:19:29 - Done    'Normalise: Estimate & Write'
+04-Nov-2026 09:19:29 - Done
+
+AD27  SUVR 2.243 (published 2.315)  58 s
+
+
+------------------------------------------------------------------------
+04-Nov-2026 09:19:30 - Running job #1
+------------------------------------------------------------------------
+04-Nov-2026 09:19:30 - Running 'Coregister: Estimate'
+
+SPM25: spm_coreg                                   09:19:30 - 04/11/2026
+========================================================================
+Print error: nothing has been printed.
+次を使用中のエラー: matlab.graphics.internal.mlprintjob/getOutputDevice
+無効なデバイス オプション 'psc2' が指定されました。
+Completed                               :          09:19:45 - 04/11/2026
+04-Nov-2026 09:19:45 - Done    'Coregister: Estimate'
+04-Nov-2026 09:19:45 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             09:19:45 - 04/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/AD28/mr.nii,1');"><WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/AD28/mr.nii,1</a>
+Completed                               :          09:20:21 - 04/11/2026
+04-Nov-2026 09:20:21 - Done    'Normalise: Estimate & Write'
+04-Nov-2026 09:20:21 - Done
+
+AD28  SUVR 2.175 (published 2.200)  52 s
+
+
+------------------------------------------------------------------------
+04-Nov-2026 09:20:22 - Running job #1
+------------------------------------------------------------------------
+04-Nov-2026 09:20:22 - Running 'Coregister: Estimate'
+
+SPM25: spm_coreg                                   09:20:22 - 04/11/2026
+========================================================================
+Print error: nothing has been printed.
+次を使用中のエラー: matlab.graphics.internal.mlprintjob/getOutputDevice
+無効なデバイス オプション 'psc2' が指定されました。
+Completed                               :          09:20:45 - 04/11/2026
+04-Nov-2026 09:20:45 - Done    'Coregister: Estimate'
+04-Nov-2026 09:20:45 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             09:20:45 - 04/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/AD29/mr.nii,1');"><WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/AD29/mr.nii,1</a>
+Completed                               :          09:21:24 - 04/11/2026
+04-Nov-2026 09:21:24 - Done    'Normalise: Estimate & Write'
+04-Nov-2026 09:21:24 - Done
+
+AD29  SUVR 2.014 (published 1.984)  63 s
+
+
+------------------------------------------------------------------------
+04-Nov-2026 09:21:25 - Running job #1
+------------------------------------------------------------------------
+04-Nov-2026 09:21:25 - Running 'Coregister: Estimate'
+
+SPM25: spm_coreg                                   09:21:25 - 04/11/2026
+========================================================================
+Print error: nothing has been printed.
+次を使用中のエラー: matlab.graphics.internal.mlprintjob/getOutputDevice
+無効なデバイス オプション 'psc2' が指定されました。
+Completed                               :          09:21:48 - 04/11/2026
+04-Nov-2026 09:21:48 - Done    'Coregister: Estimate'
+04-Nov-2026 09:21:48 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             09:21:48 - 04/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/AD30/mr.nii,1');"><WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/AD30/mr.nii,1</a>
+Completed                               :          09:22:20 - 04/11/2026
+04-Nov-2026 09:22:21 - Done    'Normalise: Estimate & Write'
+04-Nov-2026 09:22:21 - Done
+
+AD30  SUVR 2.263 (published 2.270)  56 s
+
+
+------------------------------------------------------------------------
+04-Nov-2026 09:22:22 - Running job #1
+------------------------------------------------------------------------
+04-Nov-2026 09:22:22 - Running 'Coregister: Estimate'
+
+SPM25: spm_coreg                                   09:22:22 - 04/11/2026
+========================================================================
+Print error: nothing has been printed.
+次を使用中のエラー: matlab.graphics.internal.mlprintjob/getOutputDevice
+無効なデバイス オプション 'psc2' が指定されました。
+Completed                               :          09:22:45 - 04/11/2026
+04-Nov-2026 09:22:45 - Done    'Coregister: Estimate'
+04-Nov-2026 09:22:45 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             09:22:45 - 04/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/AD31/mr.nii,1');"><WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/AD31/mr.nii,1</a>
+Completed                               :          09:23:20 - 04/11/2026
+04-Nov-2026 09:23:21 - Done    'Normalise: Estimate & Write'
+04-Nov-2026 09:23:21 - Done
+
+AD31  SUVR 1.859 (published 1.826)  60 s
+
+
+------------------------------------------------------------------------
+04-Nov-2026 09:23:22 - Running job #1
+------------------------------------------------------------------------
+04-Nov-2026 09:23:22 - Running 'Coregister: Estimate'
+
+SPM25: spm_coreg                                   09:23:22 - 04/11/2026
+========================================================================
+Print error: nothing has been printed.
+次を使用中のエラー: matlab.graphics.internal.mlprintjob/getOutputDevice
+無効なデバイス オプション 'psc2' が指定されました。
+Completed                               :          09:23:37 - 04/11/2026
+04-Nov-2026 09:23:37 - Done    'Coregister: Estimate'
+04-Nov-2026 09:23:37 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             09:23:37 - 04/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/AD32/mr.nii,1');"><WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/AD32/mr.nii,1</a>
+Completed                               :          09:24:10 - 04/11/2026
+04-Nov-2026 09:24:11 - Done    'Normalise: Estimate & Write'
+04-Nov-2026 09:24:11 - Done
+
+AD32  SUVR 1.900 (published 1.938)  50 s
+
+
+------------------------------------------------------------------------
+04-Nov-2026 09:24:12 - Running job #1
+------------------------------------------------------------------------
+04-Nov-2026 09:24:12 - Running 'Coregister: Estimate'
+
+SPM25: spm_coreg                                   09:24:12 - 04/11/2026
+========================================================================
+Print error: nothing has been printed.
+次を使用中のエラー: matlab.graphics.internal.mlprintjob/getOutputDevice
+無効なデバイス オプション 'psc2' が指定されました。
+Completed                               :          09:24:32 - 04/11/2026
+04-Nov-2026 09:24:32 - Done    'Coregister: Estimate'
+04-Nov-2026 09:24:33 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             09:24:33 - 04/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/AD33/mr.nii,1');"><WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/AD33/mr.nii,1</a>
+Completed                               :          09:25:05 - 04/11/2026
+04-Nov-2026 09:25:06 - Done    'Normalise: Estimate & Write'
+04-Nov-2026 09:25:06 - Done
+
+AD33  SUVR 1.903 (published 1.896)  55 s
+
+
+------------------------------------------------------------------------
+04-Nov-2026 09:25:07 - Running job #1
+------------------------------------------------------------------------
+04-Nov-2026 09:25:07 - Running 'Coregister: Estimate'
+
+SPM25: spm_coreg                                   09:25:07 - 04/11/2026
+========================================================================
+Print error: nothing has been printed.
+次を使用中のエラー: matlab.graphics.internal.mlprintjob/getOutputDevice
+無効なデバイス オプション 'psc2' が指定されました。
+Completed                               :          09:25:22 - 04/11/2026
+04-Nov-2026 09:25:22 - Done    'Coregister: Estimate'
+04-Nov-2026 09:25:22 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             09:25:22 - 04/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/AD34/mr.nii,1');"><WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/AD34/mr.nii,1</a>
+Completed                               :          09:26:00 - 04/11/2026
+04-Nov-2026 09:26:01 - Done    'Normalise: Estimate & Write'
+04-Nov-2026 09:26:01 - Done
+
+AD34  SUVR 2.042 (published 2.040)  55 s
+
+
+------------------------------------------------------------------------
+04-Nov-2026 09:26:02 - Running job #1
+------------------------------------------------------------------------
+04-Nov-2026 09:26:02 - Running 'Coregister: Estimate'
+
+SPM25: spm_coreg                                   09:26:02 - 04/11/2026
+========================================================================
+Print error: nothing has been printed.
+次を使用中のエラー: matlab.graphics.internal.mlprintjob/getOutputDevice
+無効なデバイス オプション 'psc2' が指定されました。
+Completed                               :          09:26:21 - 04/11/2026
+04-Nov-2026 09:26:21 - Done    'Coregister: Estimate'
+04-Nov-2026 09:26:21 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             09:26:21 - 04/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/AD35/mr.nii,1');"><WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/AD35/mr.nii,1</a>
+Completed                               :          09:27:00 - 04/11/2026
+04-Nov-2026 09:27:00 - Done    'Normalise: Estimate & Write'
+04-Nov-2026 09:27:00 - Done
+
+AD35  SUVR 1.923 (published 1.874)  59 s
+
+
+------------------------------------------------------------------------
+04-Nov-2026 09:27:01 - Running job #1
+------------------------------------------------------------------------
+04-Nov-2026 09:27:01 - Running 'Coregister: Estimate'
+
+SPM25: spm_coreg                                   09:27:01 - 04/11/2026
+========================================================================
+Print error: nothing has been printed.
+次を使用中のエラー: matlab.graphics.internal.mlprintjob/getOutputDevice
+無効なデバイス オプション 'psc2' が指定されました。
+Completed                               :          09:27:26 - 04/11/2026
+04-Nov-2026 09:27:26 - Done    'Coregister: Estimate'
+04-Nov-2026 09:27:26 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             09:27:26 - 04/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/AD36/mr.nii,1');"><WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/AD36/mr.nii,1</a>
+Completed                               :          09:28:00 - 04/11/2026
+04-Nov-2026 09:28:00 - Done    'Normalise: Estimate & Write'
+04-Nov-2026 09:28:00 - Done
+
+AD36  SUVR 2.167 (published 2.183)  60 s
+
+
+------------------------------------------------------------------------
+04-Nov-2026 09:28:01 - Running job #1
+------------------------------------------------------------------------
+04-Nov-2026 09:28:01 - Running 'Coregister: Estimate'
+
+SPM25: spm_coreg                                   09:28:01 - 04/11/2026
+========================================================================
+Print error: nothing has been printed.
+次を使用中のエラー: matlab.graphics.internal.mlprintjob/getOutputDevice
+無効なデバイス オプション 'psc2' が指定されました。
+Completed                               :          09:28:18 - 04/11/2026
+04-Nov-2026 09:28:18 - Done    'Coregister: Estimate'
+04-Nov-2026 09:28:18 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             09:28:18 - 04/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/AD37/mr.nii,1');"><WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/AD37/mr.nii,1</a>
+Completed                               :          09:29:00 - 04/11/2026
+04-Nov-2026 09:29:01 - Done    'Normalise: Estimate & Write'
+04-Nov-2026 09:29:01 - Done
+
+AD37  SUVR 1.969 (published 2.007)  61 s
+
+
+------------------------------------------------------------------------
+04-Nov-2026 09:29:02 - Running job #1
+------------------------------------------------------------------------
+04-Nov-2026 09:29:02 - Running 'Coregister: Estimate'
+
+SPM25: spm_coreg                                   09:29:02 - 04/11/2026
+========================================================================
+Print error: nothing has been printed.
+次を使用中のエラー: matlab.graphics.internal.mlprintjob/getOutputDevice
+無効なデバイス オプション 'psc2' が指定されました。
+Completed                               :          09:29:17 - 04/11/2026
+04-Nov-2026 09:29:17 - Done    'Coregister: Estimate'
+04-Nov-2026 09:29:17 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             09:29:17 - 04/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/AD38/mr.nii,1');"><WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/AD38/mr.nii,1</a>
+Completed                               :          09:29:55 - 04/11/2026
+04-Nov-2026 09:29:55 - Done    'Normalise: Estimate & Write'
+04-Nov-2026 09:29:55 - Done
+
+AD38  SUVR 2.245 (published 2.233)  55 s
+
+
+------------------------------------------------------------------------
+04-Nov-2026 09:29:56 - Running job #1
+------------------------------------------------------------------------
+04-Nov-2026 09:29:56 - Running 'Coregister: Estimate'
+
+SPM25: spm_coreg                                   09:29:56 - 04/11/2026
+========================================================================
+Print error: nothing has been printed.
+次を使用中のエラー: matlab.graphics.internal.mlprintjob/getOutputDevice
+無効なデバイス オプション 'psc2' が指定されました。
+Completed                               :          09:30:10 - 04/11/2026
+04-Nov-2026 09:30:10 - Done    'Coregister: Estimate'
+04-Nov-2026 09:30:10 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             09:30:10 - 04/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/AD39/mr.nii,1');"><WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/AD39/mr.nii,1</a>
+Completed                               :          09:30:42 - 04/11/2026
+04-Nov-2026 09:30:42 - Done    'Normalise: Estimate & Write'
+04-Nov-2026 09:30:42 - Done
+
+AD39  SUVR 1.863 (published 1.888)  47 s
+
+
+------------------------------------------------------------------------
+04-Nov-2026 09:30:43 - Running job #1
+------------------------------------------------------------------------
+04-Nov-2026 09:30:43 - Running 'Coregister: Estimate'
+
+SPM25: spm_coreg                                   09:30:43 - 04/11/2026
+========================================================================
+Print error: nothing has been printed.
+次を使用中のエラー: matlab.graphics.internal.mlprintjob/getOutputDevice
+無効なデバイス オプション 'psc2' が指定されました。
+Completed                               :          09:30:59 - 04/11/2026
+04-Nov-2026 09:30:59 - Done    'Coregister: Estimate'
+04-Nov-2026 09:30:59 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             09:30:59 - 04/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/AD40/mr.nii,1');"><WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/AD40/mr.nii,1</a>
+Completed                               :          09:31:31 - 04/11/2026
+04-Nov-2026 09:31:31 - Done    'Normalise: Estimate & Write'
+04-Nov-2026 09:31:31 - Done
+
+AD40  SUVR 2.137 (published 2.183)  49 s
+
+
+------------------------------------------------------------------------
+04-Nov-2026 09:31:32 - Running job #1
+------------------------------------------------------------------------
+04-Nov-2026 09:31:32 - Running 'Coregister: Estimate'
+
+SPM25: spm_coreg                                   09:31:32 - 04/11/2026
+========================================================================
+Print error: nothing has been printed.
+次を使用中のエラー: matlab.graphics.internal.mlprintjob/getOutputDevice
+無効なデバイス オプション 'psc2' が指定されました。
+Completed                               :          09:31:52 - 04/11/2026
+04-Nov-2026 09:31:53 - Done    'Coregister: Estimate'
+04-Nov-2026 09:31:53 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             09:31:53 - 04/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/AD41/mr.nii,1');"><WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/AD41/mr.nii,1</a>
+Completed                               :          09:32:29 - 04/11/2026
+04-Nov-2026 09:32:29 - Done    'Normalise: Estimate & Write'
+04-Nov-2026 09:32:29 - Done
+
+AD41  SUVR 1.627 (published 1.635)  58 s
+
+
+------------------------------------------------------------------------
+04-Nov-2026 09:32:30 - Running job #1
+------------------------------------------------------------------------
+04-Nov-2026 09:32:30 - Running 'Coregister: Estimate'
+
+SPM25: spm_coreg                                   09:32:30 - 04/11/2026
+========================================================================
+Print error: nothing has been printed.
+次を使用中のエラー: matlab.graphics.internal.mlprintjob/getOutputDevice
+無効なデバイス オプション 'psc2' が指定されました。
+Completed                               :          09:32:45 - 04/11/2026
+04-Nov-2026 09:32:45 - Done    'Coregister: Estimate'
+04-Nov-2026 09:32:45 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             09:32:45 - 04/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/AD42/mr.nii,1');"><WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/AD42/mr.nii,1</a>
+Completed                               :          09:33:20 - 04/11/2026
+04-Nov-2026 09:33:21 - Done    'Normalise: Estimate & Write'
+04-Nov-2026 09:33:21 - Done
+
+AD42  SUVR 2.364 (published 2.405)  52 s
+
+
+------------------------------------------------------------------------
+04-Nov-2026 09:33:22 - Running job #1
+------------------------------------------------------------------------
+04-Nov-2026 09:33:22 - Running 'Coregister: Estimate'
+
+SPM25: spm_coreg                                   09:33:22 - 04/11/2026
+========================================================================
+Print error: nothing has been printed.
+次を使用中のエラー: matlab.graphics.internal.mlprintjob/getOutputDevice
+無効なデバイス オプション 'psc2' が指定されました。
+Completed                               :          09:33:39 - 04/11/2026
+04-Nov-2026 09:33:39 - Done    'Coregister: Estimate'
+04-Nov-2026 09:33:39 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             09:33:39 - 04/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/AD43/mr.nii,1');"><WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/AD43/mr.nii,1</a>
+Completed                               :          09:34:11 - 04/11/2026
+04-Nov-2026 09:34:11 - Done    'Normalise: Estimate & Write'
+04-Nov-2026 09:34:11 - Done
+
+AD43  SUVR 2.273 (published 2.259)  50 s
+
+
+------------------------------------------------------------------------
+04-Nov-2026 09:34:12 - Running job #1
+------------------------------------------------------------------------
+04-Nov-2026 09:34:12 - Running 'Coregister: Estimate'
+
+SPM25: spm_coreg                                   09:34:12 - 04/11/2026
+========================================================================
+Print error: nothing has been printed.
+次を使用中のエラー: matlab.graphics.internal.mlprintjob/getOutputDevice
+無効なデバイス オプション 'psc2' が指定されました。
+Completed                               :          09:34:28 - 04/11/2026
+04-Nov-2026 09:34:28 - Done    'Coregister: Estimate'
+04-Nov-2026 09:34:28 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             09:34:29 - 04/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/AD44/mr.nii,1');"><WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/AD44/mr.nii,1</a>
+Completed                               :          09:35:00 - 04/11/2026
+04-Nov-2026 09:35:01 - Done    'Normalise: Estimate & Write'
+04-Nov-2026 09:35:01 - Done
+
+AD44  SUVR 1.898 (published 1.907)  50 s
+
+
+------------------------------------------------------------------------
+04-Nov-2026 09:35:02 - Running job #1
+------------------------------------------------------------------------
+04-Nov-2026 09:35:02 - Running 'Coregister: Estimate'
+
+SPM25: spm_coreg                                   09:35:02 - 04/11/2026
+========================================================================
+Print error: nothing has been printed.
+次を使用中のエラー: matlab.graphics.internal.mlprintjob/getOutputDevice
+無効なデバイス オプション 'psc2' が指定されました。
+Completed                               :          09:35:21 - 04/11/2026
+04-Nov-2026 09:35:21 - Done    'Coregister: Estimate'
+04-Nov-2026 09:35:21 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             09:35:21 - 04/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/AD45/mr.nii,1');"><WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/AD45/mr.nii,1</a>
+Completed                               :          09:36:01 - 04/11/2026
+04-Nov-2026 09:36:01 - Done    'Normalise: Estimate & Write'
+04-Nov-2026 09:36:01 - Done
+
+AD45  SUVR 2.079 (published 2.110)  61 s
+
+
+------------------------------------------------------------------------
+04-Nov-2026 09:36:02 - Running job #1
+------------------------------------------------------------------------
+04-Nov-2026 09:36:02 - Running 'Coregister: Estimate'
+
+SPM25: spm_coreg                                   09:36:02 - 04/11/2026
+========================================================================
+Print error: nothing has been printed.
+次を使用中のエラー: matlab.graphics.internal.mlprintjob/getOutputDevice
+無効なデバイス オプション 'psc2' が指定されました。
+Completed                               :          09:36:21 - 04/11/2026
+04-Nov-2026 09:36:21 - Done    'Coregister: Estimate'
+04-Nov-2026 09:36:21 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             09:36:21 - 04/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/YC101/mr.nii,1');"><WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/YC101/mr.nii,1</a>
+Completed                               :          09:37:02 - 04/11/2026
+04-Nov-2026 09:37:03 - Done    'Normalise: Estimate & Write'
+04-Nov-2026 09:37:03 - Done
+
+YC101  SUVR 0.957 (published 0.964)  61 s
+
+
+------------------------------------------------------------------------
+04-Nov-2026 09:37:04 - Running job #1
+------------------------------------------------------------------------
+04-Nov-2026 09:37:04 - Running 'Coregister: Estimate'
+
+SPM25: spm_coreg                                   09:37:04 - 04/11/2026
+========================================================================
+Print error: nothing has been printed.
+次を使用中のエラー: matlab.graphics.internal.mlprintjob/getOutputDevice
+無効なデバイス オプション 'psc2' が指定されました。
+Completed                               :          09:37:17 - 04/11/2026
+04-Nov-2026 09:37:17 - Done    'Coregister: Estimate'
+04-Nov-2026 09:37:17 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             09:37:17 - 04/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/YC102/mr.nii,1');"><WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/YC102/mr.nii,1</a>
+Completed                               :          09:37:56 - 04/11/2026
+04-Nov-2026 09:37:56 - Done    'Normalise: Estimate & Write'
+04-Nov-2026 09:37:56 - Done
+
+YC102  SUVR 1.033 (published 1.008)  53 s
+
+
+------------------------------------------------------------------------
+04-Nov-2026 09:37:58 - Running job #1
+------------------------------------------------------------------------
+04-Nov-2026 09:37:58 - Running 'Coregister: Estimate'
+
+SPM25: spm_coreg                                   09:37:58 - 04/11/2026
+========================================================================
+Print error: nothing has been printed.
+次を使用中のエラー: matlab.graphics.internal.mlprintjob/getOutputDevice
+無効なデバイス オプション 'psc2' が指定されました。
+Completed                               :          09:38:10 - 04/11/2026
+04-Nov-2026 09:38:10 - Done    'Coregister: Estimate'
+04-Nov-2026 09:38:10 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             09:38:10 - 04/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/YC103/mr.nii,1');"><WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/YC103/mr.nii,1</a>
+Completed                               :          09:38:42 - 04/11/2026
+04-Nov-2026 09:38:43 - Done    'Normalise: Estimate & Write'
+04-Nov-2026 09:38:43 - Done
+
+YC103  SUVR 0.978 (published 0.947)  47 s
+
+
+------------------------------------------------------------------------
+04-Nov-2026 09:38:44 - Running job #1
+------------------------------------------------------------------------
+04-Nov-2026 09:38:44 - Running 'Coregister: Estimate'
+
+SPM25: spm_coreg                                   09:38:44 - 04/11/2026
+========================================================================
+Print error: nothing has been printed.
+次を使用中のエラー: matlab.graphics.internal.mlprintjob/getOutputDevice
+無効なデバイス オプション 'psc2' が指定されました。
+Completed                               :          09:39:01 - 04/11/2026
+04-Nov-2026 09:39:01 - Done    'Coregister: Estimate'
+04-Nov-2026 09:39:01 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             09:39:01 - 04/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/YC104/mr.nii,1');"><WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/YC104/mr.nii,1</a>
+Completed                               :          09:39:36 - 04/11/2026
+04-Nov-2026 09:39:37 - Done    'Normalise: Estimate & Write'
+04-Nov-2026 09:39:37 - Done
+
+YC104  SUVR 1.073 (published 1.048)  54 s
+
+
+------------------------------------------------------------------------
+04-Nov-2026 09:39:38 - Running job #1
+------------------------------------------------------------------------
+04-Nov-2026 09:39:38 - Running 'Coregister: Estimate'
+
+SPM25: spm_coreg                                   09:39:38 - 04/11/2026
+========================================================================
+Print error: nothing has been printed.
+次を使用中のエラー: matlab.graphics.internal.mlprintjob/getOutputDevice
+無効なデバイス オプション 'psc2' が指定されました。
+Completed                               :          09:39:52 - 04/11/2026
+04-Nov-2026 09:39:52 - Done    'Coregister: Estimate'
+04-Nov-2026 09:39:52 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             09:39:52 - 04/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/YC105/mr.nii,1');"><WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/YC105/mr.nii,1</a>
+Completed                               :          09:40:25 - 04/11/2026
+04-Nov-2026 09:40:25 - Done    'Normalise: Estimate & Write'
+04-Nov-2026 09:40:25 - Done
+
+YC105  SUVR 1.060 (published 1.057)  49 s
+
+
+------------------------------------------------------------------------
+04-Nov-2026 09:40:26 - Running job #1
+------------------------------------------------------------------------
+04-Nov-2026 09:40:26 - Running 'Coregister: Estimate'
+
+SPM25: spm_coreg                                   09:40:26 - 04/11/2026
+========================================================================
+Print error: nothing has been printed.
+次を使用中のエラー: matlab.graphics.internal.mlprintjob/getOutputDevice
+無効なデバイス オプション 'psc2' が指定されました。
+Completed                               :          09:40:39 - 04/11/2026
+04-Nov-2026 09:40:39 - Done    'Coregister: Estimate'
+04-Nov-2026 09:40:39 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             09:40:39 - 04/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/YC106/mr.nii,1');"><WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/YC106/mr.nii,1</a>
+Completed                               :          09:41:12 - 04/11/2026
+04-Nov-2026 09:41:13 - Done    'Normalise: Estimate & Write'
+04-Nov-2026 09:41:13 - Done
+
+YC106  SUVR 1.081 (published 1.080)  48 s
+
+
+------------------------------------------------------------------------
+04-Nov-2026 09:41:14 - Running job #1
+------------------------------------------------------------------------
+04-Nov-2026 09:41:14 - Running 'Coregister: Estimate'
+
+SPM25: spm_coreg                                   09:41:14 - 04/11/2026
+========================================================================
+Print error: nothing has been printed.
+次を使用中のエラー: matlab.graphics.internal.mlprintjob/getOutputDevice
+無効なデバイス オプション 'psc2' が指定されました。
+Completed                               :          09:41:29 - 04/11/2026
+04-Nov-2026 09:41:29 - Done    'Coregister: Estimate'
+04-Nov-2026 09:41:29 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             09:41:29 - 04/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/YC107/mr.nii,1');"><WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/YC107/mr.nii,1</a>
+Completed                               :          09:42:03 - 04/11/2026
+04-Nov-2026 09:42:03 - Done    'Normalise: Estimate & Write'
+04-Nov-2026 09:42:03 - Done
+
+YC107  SUVR 1.118 (published 1.116)  51 s
+
+
+------------------------------------------------------------------------
+04-Nov-2026 09:42:04 - Running job #1
+------------------------------------------------------------------------
+04-Nov-2026 09:42:04 - Running 'Coregister: Estimate'
+
+SPM25: spm_coreg                                   09:42:04 - 04/11/2026
+========================================================================
+Print error: nothing has been printed.
+次を使用中のエラー: matlab.graphics.internal.mlprintjob/getOutputDevice
+無効なデバイス オプション 'psc2' が指定されました。
+Completed                               :          09:42:26 - 04/11/2026
+04-Nov-2026 09:42:26 - Done    'Coregister: Estimate'
+04-Nov-2026 09:42:26 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             09:42:26 - 04/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/YC108/mr.nii,1');"><WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/YC108/mr.nii,1</a>
+Completed                               :          09:43:02 - 04/11/2026
+04-Nov-2026 09:43:02 - Done    'Normalise: Estimate & Write'
+04-Nov-2026 09:43:02 - Done
+
+YC108  SUVR 1.068 (published 1.048)  59 s
+
+
+------------------------------------------------------------------------
+04-Nov-2026 09:43:03 - Running job #1
+------------------------------------------------------------------------
+04-Nov-2026 09:43:03 - Running 'Coregister: Estimate'
+
+SPM25: spm_coreg                                   09:43:03 - 04/11/2026
+========================================================================
+Print error: nothing has been printed.
+次を使用中のエラー: matlab.graphics.internal.mlprintjob/getOutputDevice
+無効なデバイス オプション 'psc2' が指定されました。
+Completed                               :          09:43:18 - 04/11/2026
+04-Nov-2026 09:43:18 - Done    'Coregister: Estimate'
+04-Nov-2026 09:43:18 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             09:43:18 - 04/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/YC109/mr.nii,1');"><WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/YC109/mr.nii,1</a>
+Completed                               :          09:43:51 - 04/11/2026
+04-Nov-2026 09:43:52 - Done    'Normalise: Estimate & Write'
+04-Nov-2026 09:43:52 - Done
+
+YC109  SUVR 0.991 (published 0.997)  49 s
+
+
+------------------------------------------------------------------------
+04-Nov-2026 09:43:53 - Running job #1
+------------------------------------------------------------------------
+04-Nov-2026 09:43:53 - Running 'Coregister: Estimate'
+
+SPM25: spm_coreg                                   09:43:53 - 04/11/2026
+========================================================================
+Print error: nothing has been printed.
+次を使用中のエラー: matlab.graphics.internal.mlprintjob/getOutputDevice
+無効なデバイス オプション 'psc2' が指定されました。
+Completed                               :          09:44:08 - 04/11/2026
+04-Nov-2026 09:44:08 - Done    'Coregister: Estimate'
+04-Nov-2026 09:44:08 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             09:44:08 - 04/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/YC110/mr.nii,1');"><WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/YC110/mr.nii,1</a>
+Completed                               :          09:44:43 - 04/11/2026
+04-Nov-2026 09:44:44 - Done    'Normalise: Estimate & Write'
+04-Nov-2026 09:44:44 - Done
+
+YC110  SUVR 1.023 (published 1.023)  52 s
+
+
+------------------------------------------------------------------------
+04-Nov-2026 09:44:45 - Running job #1
+------------------------------------------------------------------------
+04-Nov-2026 09:44:45 - Running 'Coregister: Estimate'
+
+SPM25: spm_coreg                                   09:44:45 - 04/11/2026
+========================================================================
+Print error: nothing has been printed.
+次を使用中のエラー: matlab.graphics.internal.mlprintjob/getOutputDevice
+無効なデバイス オプション 'psc2' が指定されました。
+Completed                               :          09:45:01 - 04/11/2026
+04-Nov-2026 09:45:01 - Done    'Coregister: Estimate'
+04-Nov-2026 09:45:02 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             09:45:02 - 04/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/YC111/mr.nii,1');"><WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/YC111/mr.nii,1</a>
+Completed                               :          09:45:38 - 04/11/2026
+04-Nov-2026 09:45:38 - Done    'Normalise: Estimate & Write'
+04-Nov-2026 09:45:38 - Done
+
+YC111  SUVR 1.029 (published 1.026)  54 s
+
+
+------------------------------------------------------------------------
+04-Nov-2026 09:45:39 - Running job #1
+------------------------------------------------------------------------
+04-Nov-2026 09:45:39 - Running 'Coregister: Estimate'
+
+SPM25: spm_coreg                                   09:45:39 - 04/11/2026
+========================================================================
+Print error: nothing has been printed.
+次を使用中のエラー: matlab.graphics.internal.mlprintjob/getOutputDevice
+無効なデバイス オプション 'psc2' が指定されました。
+Completed                               :          09:45:55 - 04/11/2026
+04-Nov-2026 09:45:55 - Done    'Coregister: Estimate'
+04-Nov-2026 09:45:55 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             09:45:55 - 04/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/YC112/mr.nii,1');"><WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/YC112/mr.nii,1</a>
+Completed                               :          09:46:39 - 04/11/2026
+04-Nov-2026 09:46:40 - Done    'Normalise: Estimate & Write'
+04-Nov-2026 09:46:40 - Done
+
+YC112  SUVR 1.092 (published 1.093)  62 s
+
+
+------------------------------------------------------------------------
+04-Nov-2026 09:46:41 - Running job #1
+------------------------------------------------------------------------
+04-Nov-2026 09:46:41 - Running 'Coregister: Estimate'
+
+SPM25: spm_coreg                                   09:46:41 - 04/11/2026
+========================================================================
+Print error: nothing has been printed.
+次を使用中のエラー: matlab.graphics.internal.mlprintjob/getOutputDevice
+無効なデバイス オプション 'psc2' が指定されました。
+Completed                               :          09:46:56 - 04/11/2026
+04-Nov-2026 09:46:56 - Done    'Coregister: Estimate'
+04-Nov-2026 09:46:56 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             09:46:56 - 04/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/YC113/mr.nii,1');"><WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/YC113/mr.nii,1</a>
+Completed                               :          09:47:28 - 04/11/2026
+04-Nov-2026 09:47:28 - Done    'Normalise: Estimate & Write'
+04-Nov-2026 09:47:28 - Done
+
+YC113  SUVR 0.977 (published 0.977)  48 s
+
+
+------------------------------------------------------------------------
+04-Nov-2026 09:47:30 - Running job #1
+------------------------------------------------------------------------
+04-Nov-2026 09:47:30 - Running 'Coregister: Estimate'
+
+SPM25: spm_coreg                                   09:47:30 - 04/11/2026
+========================================================================
+Print error: nothing has been printed.
+次を使用中のエラー: matlab.graphics.internal.mlprintjob/getOutputDevice
+無効なデバイス オプション 'psc2' が指定されました。
+Completed                               :          09:47:44 - 04/11/2026
+04-Nov-2026 09:47:44 - Done    'Coregister: Estimate'
+04-Nov-2026 09:47:44 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             09:47:44 - 04/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/YC114/mr.nii,1');"><WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/YC114/mr.nii,1</a>
+Completed                               :          09:48:23 - 04/11/2026
+04-Nov-2026 09:48:23 - Done    'Normalise: Estimate & Write'
+04-Nov-2026 09:48:23 - Done
+
+YC114  SUVR 1.032 (published 1.026)  55 s
+
+
+------------------------------------------------------------------------
+04-Nov-2026 09:48:25 - Running job #1
+------------------------------------------------------------------------
+04-Nov-2026 09:48:25 - Running 'Coregister: Estimate'
+
+SPM25: spm_coreg                                   09:48:25 - 04/11/2026
+========================================================================
+Print error: nothing has been printed.
+次を使用中のエラー: matlab.graphics.internal.mlprintjob/getOutputDevice
+無効なデバイス オプション 'psc2' が指定されました。
+Completed                               :          09:48:42 - 04/11/2026
+04-Nov-2026 09:48:42 - Done    'Coregister: Estimate'
+04-Nov-2026 09:48:42 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             09:48:42 - 04/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/YC115/mr.nii,1');"><WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/YC115/mr.nii,1</a>
+Completed                               :          09:49:20 - 04/11/2026
+04-Nov-2026 09:49:21 - Done    'Normalise: Estimate & Write'
+04-Nov-2026 09:49:21 - Done
+
+YC115  SUVR 0.964 (published 0.964)  57 s
+
+
+------------------------------------------------------------------------
+04-Nov-2026 09:49:22 - Running job #1
+------------------------------------------------------------------------
+04-Nov-2026 09:49:22 - Running 'Coregister: Estimate'
+
+SPM25: spm_coreg                                   09:49:22 - 04/11/2026
+========================================================================
+Print error: nothing has been printed.
+次を使用中のエラー: matlab.graphics.internal.mlprintjob/getOutputDevice
+無効なデバイス オプション 'psc2' が指定されました。
+Completed                               :          09:49:41 - 04/11/2026
+04-Nov-2026 09:49:41 - Done    'Coregister: Estimate'
+04-Nov-2026 09:49:41 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             09:49:41 - 04/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/YC116/mr.nii,1');"><WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/YC116/mr.nii,1</a>
+Completed                               :          09:50:17 - 04/11/2026
+04-Nov-2026 09:50:18 - Done    'Normalise: Estimate & Write'
+04-Nov-2026 09:50:18 - Done
+
+YC116  SUVR 0.974 (published 0.974)  57 s
+
+
+------------------------------------------------------------------------
+04-Nov-2026 09:50:19 - Running job #1
+------------------------------------------------------------------------
+04-Nov-2026 09:50:19 - Running 'Coregister: Estimate'
+
+SPM25: spm_coreg                                   09:50:19 - 04/11/2026
+========================================================================
+Print error: nothing has been printed.
+次を使用中のエラー: matlab.graphics.internal.mlprintjob/getOutputDevice
+無効なデバイス オプション 'psc2' が指定されました。
+Completed                               :          09:50:37 - 04/11/2026
+04-Nov-2026 09:50:37 - Done    'Coregister: Estimate'
+04-Nov-2026 09:50:37 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             09:50:37 - 04/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/YC117/mr.nii,1');"><WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/YC117/mr.nii,1</a>
+Completed                               :          09:51:16 - 04/11/2026
+04-Nov-2026 09:51:17 - Done    'Normalise: Estimate & Write'
+04-Nov-2026 09:51:17 - Done
+
+YC117  SUVR 0.974 (published 0.963)  59 s
+
+
+------------------------------------------------------------------------
+04-Nov-2026 09:51:18 - Running job #1
+------------------------------------------------------------------------
+04-Nov-2026 09:51:18 - Running 'Coregister: Estimate'
+
+SPM25: spm_coreg                                   09:51:18 - 04/11/2026
+========================================================================
+Print error: nothing has been printed.
+次を使用中のエラー: matlab.graphics.internal.mlprintjob/getOutputDevice
+無効なデバイス オプション 'psc2' が指定されました。
+Completed                               :          09:51:35 - 04/11/2026
+04-Nov-2026 09:51:35 - Done    'Coregister: Estimate'
+04-Nov-2026 09:51:35 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             09:51:35 - 04/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/YC118/mr.nii,1');"><WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/YC118/mr.nii,1</a>
+Completed                               :          09:52:10 - 04/11/2026
+04-Nov-2026 09:52:11 - Done    'Normalise: Estimate & Write'
+04-Nov-2026 09:52:11 - Done
+
+YC118  SUVR 0.983 (published 0.975)  54 s
+
+
+------------------------------------------------------------------------
+04-Nov-2026 09:52:12 - Running job #1
+------------------------------------------------------------------------
+04-Nov-2026 09:52:12 - Running 'Coregister: Estimate'
+
+SPM25: spm_coreg                                   09:52:12 - 04/11/2026
+========================================================================
+Print error: nothing has been printed.
+次を使用中のエラー: matlab.graphics.internal.mlprintjob/getOutputDevice
+無効なデバイス オプション 'psc2' が指定されました。
+Completed                               :          09:52:30 - 04/11/2026
+04-Nov-2026 09:52:30 - Done    'Coregister: Estimate'
+04-Nov-2026 09:52:30 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             09:52:30 - 04/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/YC119/mr.nii,1');"><WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/YC119/mr.nii,1</a>
+Completed                               :          09:53:06 - 04/11/2026
+04-Nov-2026 09:53:06 - Done    'Normalise: Estimate & Write'
+04-Nov-2026 09:53:06 - Done
+
+YC119  SUVR 1.016 (published 1.024)  56 s
+
+
+------------------------------------------------------------------------
+04-Nov-2026 09:53:08 - Running job #1
+------------------------------------------------------------------------
+04-Nov-2026 09:53:08 - Running 'Coregister: Estimate'
+
+SPM25: spm_coreg                                   09:53:08 - 04/11/2026
+========================================================================
+Print error: nothing has been printed.
+次を使用中のエラー: matlab.graphics.internal.mlprintjob/getOutputDevice
+無効なデバイス オプション 'psc2' が指定されました。
+Completed                               :          09:53:23 - 04/11/2026
+04-Nov-2026 09:53:23 - Done    'Coregister: Estimate'
+04-Nov-2026 09:53:23 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             09:53:23 - 04/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/YC120/mr.nii,1');"><WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/YC120/mr.nii,1</a>
+Completed                               :          09:54:00 - 04/11/2026
+04-Nov-2026 09:54:00 - Done    'Normalise: Estimate & Write'
+04-Nov-2026 09:54:00 - Done
+
+YC120  SUVR 1.005 (published 1.013)  54 s
+
+
+------------------------------------------------------------------------
+04-Nov-2026 09:54:02 - Running job #1
+------------------------------------------------------------------------
+04-Nov-2026 09:54:02 - Running 'Coregister: Estimate'
+
+SPM25: spm_coreg                                   09:54:02 - 04/11/2026
+========================================================================
+Print error: nothing has been printed.
+次を使用中のエラー: matlab.graphics.internal.mlprintjob/getOutputDevice
+無効なデバイス オプション 'psc2' が指定されました。
+Completed                               :          09:54:16 - 04/11/2026
+04-Nov-2026 09:54:16 - Done    'Coregister: Estimate'
+04-Nov-2026 09:54:16 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             09:54:16 - 04/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/YC121/mr.nii,1');"><WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/YC121/mr.nii,1</a>
+Completed                               :          09:54:52 - 04/11/2026
+04-Nov-2026 09:54:53 - Done    'Normalise: Estimate & Write'
+04-Nov-2026 09:54:53 - Done
+
+YC121  SUVR 0.991 (published 0.984)  52 s
+
+
+------------------------------------------------------------------------
+04-Nov-2026 09:54:54 - Running job #1
+------------------------------------------------------------------------
+04-Nov-2026 09:54:54 - Running 'Coregister: Estimate'
+
+SPM25: spm_coreg                                   09:54:54 - 04/11/2026
+========================================================================
+Print error: nothing has been printed.
+次を使用中のエラー: matlab.graphics.internal.mlprintjob/getOutputDevice
+無効なデバイス オプション 'psc2' が指定されました。
+Completed                               :          09:55:17 - 04/11/2026
+04-Nov-2026 09:55:17 - Done    'Coregister: Estimate'
+04-Nov-2026 09:55:17 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             09:55:17 - 04/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/YC122/mr.nii,1');"><WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/YC122/mr.nii,1</a>
+Completed                               :          09:55:55 - 04/11/2026
+04-Nov-2026 09:55:56 - Done    'Normalise: Estimate & Write'
+04-Nov-2026 09:55:56 - Done
+
+YC122  SUVR 0.967 (published 0.973)  63 s
+
+
+------------------------------------------------------------------------
+04-Nov-2026 09:55:58 - Running job #1
+------------------------------------------------------------------------
+04-Nov-2026 09:55:58 - Running 'Coregister: Estimate'
+
+SPM25: spm_coreg                                   09:55:58 - 04/11/2026
+========================================================================
+Print error: nothing has been printed.
+次を使用中のエラー: matlab.graphics.internal.mlprintjob/getOutputDevice
+無効なデバイス オプション 'psc2' が指定されました。
+Completed                               :          09:56:14 - 04/11/2026
+04-Nov-2026 09:56:14 - Done    'Coregister: Estimate'
+04-Nov-2026 09:56:14 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             09:56:14 - 04/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/YC123/mr.nii,1');"><WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/YC123/mr.nii,1</a>
+Completed                               :          09:56:55 - 04/11/2026
+04-Nov-2026 09:56:56 - Done    'Normalise: Estimate & Write'
+04-Nov-2026 09:56:56 - Done
+
+YC123  SUVR 0.968 (published 0.951)  60 s
+
+
+------------------------------------------------------------------------
+04-Nov-2026 09:56:57 - Running job #1
+------------------------------------------------------------------------
+04-Nov-2026 09:56:57 - Running 'Coregister: Estimate'
+
+SPM25: spm_coreg                                   09:56:57 - 04/11/2026
+========================================================================
+Print error: nothing has been printed.
+次を使用中のエラー: matlab.graphics.internal.mlprintjob/getOutputDevice
+無効なデバイス オプション 'psc2' が指定されました。
+Completed                               :          09:57:10 - 04/11/2026
+04-Nov-2026 09:57:10 - Done    'Coregister: Estimate'
+04-Nov-2026 09:57:10 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             09:57:10 - 04/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/YC124/mr.nii,1');"><WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/YC124/mr.nii,1</a>
+Completed                               :          09:57:42 - 04/11/2026
+04-Nov-2026 09:57:43 - Done    'Normalise: Estimate & Write'
+04-Nov-2026 09:57:43 - Done
+
+YC124  SUVR 0.974 (published 0.974)  47 s
+
+
+------------------------------------------------------------------------
+04-Nov-2026 09:57:44 - Running job #1
+------------------------------------------------------------------------
+04-Nov-2026 09:57:44 - Running 'Coregister: Estimate'
+
+SPM25: spm_coreg                                   09:57:44 - 04/11/2026
+========================================================================
+Print error: nothing has been printed.
+次を使用中のエラー: matlab.graphics.internal.mlprintjob/getOutputDevice
+無効なデバイス オプション 'psc2' が指定されました。
+Completed                               :          09:58:02 - 04/11/2026
+04-Nov-2026 09:58:02 - Done    'Coregister: Estimate'
+04-Nov-2026 09:58:02 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             09:58:02 - 04/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/YC125/mr.nii,1');"><WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/YC125/mr.nii,1</a>
+Completed                               :          09:58:37 - 04/11/2026
+04-Nov-2026 09:58:38 - Done    'Normalise: Estimate & Write'
+04-Nov-2026 09:58:38 - Done
+
+YC125  SUVR 1.048 (published 1.047)  56 s
+
+
+------------------------------------------------------------------------
+04-Nov-2026 09:58:40 - Running job #1
+------------------------------------------------------------------------
+04-Nov-2026 09:58:40 - Running 'Coregister: Estimate'
+
+SPM25: spm_coreg                                   09:58:40 - 04/11/2026
+========================================================================
+Print error: nothing has been printed.
+次を使用中のエラー: matlab.graphics.internal.mlprintjob/getOutputDevice
+無効なデバイス オプション 'psc2' が指定されました。
+Completed                               :          09:58:53 - 04/11/2026
+04-Nov-2026 09:58:53 - Done    'Coregister: Estimate'
+04-Nov-2026 09:58:53 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             09:58:53 - 04/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/YC126/mr.nii,1');"><WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/YC126/mr.nii,1</a>
+Completed                               :          09:59:26 - 04/11/2026
+04-Nov-2026 09:59:26 - Done    'Normalise: Estimate & Write'
+04-Nov-2026 09:59:26 - Done
+
+YC126  SUVR 0.955 (published 0.959)  48 s
+
+
+------------------------------------------------------------------------
+04-Nov-2026 09:59:27 - Running job #1
+------------------------------------------------------------------------
+04-Nov-2026 09:59:27 - Running 'Coregister: Estimate'
+
+SPM25: spm_coreg                                   09:59:27 - 04/11/2026
+========================================================================
+Print error: nothing has been printed.
+次を使用中のエラー: matlab.graphics.internal.mlprintjob/getOutputDevice
+無効なデバイス オプション 'psc2' が指定されました。
+Completed                               :          09:59:41 - 04/11/2026
+04-Nov-2026 09:59:41 - Done    'Coregister: Estimate'
+04-Nov-2026 09:59:41 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             09:59:41 - 04/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/YC127/mr.nii,1');"><WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/YC127/mr.nii,1</a>
+Completed                               :          10:00:18 - 04/11/2026
+04-Nov-2026 10:00:18 - Done    'Normalise: Estimate & Write'
+04-Nov-2026 10:00:18 - Done
+
+YC127  SUVR 1.041 (published 1.032)  52 s
+
+
+------------------------------------------------------------------------
+04-Nov-2026 10:00:20 - Running job #1
+------------------------------------------------------------------------
+04-Nov-2026 10:00:20 - Running 'Coregister: Estimate'
+
+SPM25: spm_coreg                                   10:00:20 - 04/11/2026
+========================================================================
+Print error: nothing has been printed.
+次を使用中のエラー: matlab.graphics.internal.mlprintjob/getOutputDevice
+無効なデバイス オプション 'psc2' が指定されました。
+Completed                               :          10:00:35 - 04/11/2026
+04-Nov-2026 10:00:35 - Done    'Coregister: Estimate'
+04-Nov-2026 10:00:35 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             10:00:35 - 04/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/YC128/mr.nii,1');"><WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/YC128/mr.nii,1</a>
+Completed                               :          10:01:10 - 04/11/2026
+04-Nov-2026 10:01:11 - Done    'Normalise: Estimate & Write'
+04-Nov-2026 10:01:11 - Done
+
+YC128  SUVR 0.932 (published 0.937)  53 s
+
+
+------------------------------------------------------------------------
+04-Nov-2026 10:01:12 - Running job #1
+------------------------------------------------------------------------
+04-Nov-2026 10:01:12 - Running 'Coregister: Estimate'
+
+SPM25: spm_coreg                                   10:01:12 - 04/11/2026
+========================================================================
+Print error: nothing has been printed.
+次を使用中のエラー: matlab.graphics.internal.mlprintjob/getOutputDevice
+無効なデバイス オプション 'psc2' が指定されました。
+Completed                               :          10:01:32 - 04/11/2026
+04-Nov-2026 10:01:32 - Done    'Coregister: Estimate'
+04-Nov-2026 10:01:32 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             10:01:32 - 04/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/YC129/mr.nii,1');"><WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/YC129/mr.nii,1</a>
+Completed                               :          10:02:15 - 04/11/2026
+04-Nov-2026 10:02:15 - Done    'Normalise: Estimate & Write'
+04-Nov-2026 10:02:15 - Done
+
+YC129  SUVR 1.005 (published 1.002)  64 s
+
+
+------------------------------------------------------------------------
+04-Nov-2026 10:02:17 - Running job #1
+------------------------------------------------------------------------
+04-Nov-2026 10:02:17 - Running 'Coregister: Estimate'
+
+SPM25: spm_coreg                                   10:02:17 - 04/11/2026
+========================================================================
+Print error: nothing has been printed.
+次を使用中のエラー: matlab.graphics.internal.mlprintjob/getOutputDevice
+無効なデバイス オプション 'psc2' が指定されました。
+Completed                               :          10:02:31 - 04/11/2026
+04-Nov-2026 10:02:31 - Done    'Coregister: Estimate'
+04-Nov-2026 10:02:31 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             10:02:31 - 04/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/YC130/mr.nii,1');"><WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/YC130/mr.nii,1</a>
+Completed                               :          10:03:06 - 04/11/2026
+04-Nov-2026 10:03:07 - Done    'Normalise: Estimate & Write'
+04-Nov-2026 10:03:07 - Done
+
+YC130  SUVR 0.951 (published 0.976)  51 s
+
+
+------------------------------------------------------------------------
+04-Nov-2026 10:03:08 - Running job #1
+------------------------------------------------------------------------
+04-Nov-2026 10:03:08 - Running 'Coregister: Estimate'
+
+SPM25: spm_coreg                                   10:03:08 - 04/11/2026
+========================================================================
+Print error: nothing has been printed.
+次を使用中のエラー: matlab.graphics.internal.mlprintjob/getOutputDevice
+無効なデバイス オプション 'psc2' が指定されました。
+Completed                               :          10:03:20 - 04/11/2026
+04-Nov-2026 10:03:20 - Done    'Coregister: Estimate'
+04-Nov-2026 10:03:20 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             10:03:20 - 04/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/YC131/mr.nii,1');"><WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/YC131/mr.nii,1</a>
+Completed                               :          10:03:54 - 04/11/2026
+04-Nov-2026 10:03:54 - Done    'Normalise: Estimate & Write'
+04-Nov-2026 10:03:54 - Done
+
+YC131  SUVR 1.078 (published 1.039)  48 s
+
+
+------------------------------------------------------------------------
+04-Nov-2026 10:03:59 - Running job #1
+------------------------------------------------------------------------
+04-Nov-2026 10:03:59 - Running 'Coregister: Estimate'
+
+SPM25: spm_coreg                                   10:03:59 - 04/11/2026
+========================================================================
+Print error: nothing has been printed.
+次を使用中のエラー: matlab.graphics.internal.mlprintjob/getOutputDevice
+無効なデバイス オプション 'psc2' が指定されました。
+Completed                               :          10:04:10 - 04/11/2026
+04-Nov-2026 10:04:10 - Done    'Coregister: Estimate'
+04-Nov-2026 10:04:10 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             10:04:10 - 04/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/YC132/mr.nii,1');"><WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/YC132/mr.nii,1</a>
+Completed                               :          10:04:48 - 04/11/2026
+04-Nov-2026 10:04:48 - Done    'Normalise: Estimate & Write'
+04-Nov-2026 10:04:48 - Done
+
+YC132  SUVR 1.102 (published 1.093)  54 s
+
+
+------------------------------------------------------------------------
+04-Nov-2026 10:04:49 - Running job #1
+------------------------------------------------------------------------
+04-Nov-2026 10:04:49 - Running 'Coregister: Estimate'
+
+SPM25: spm_coreg                                   10:04:49 - 04/11/2026
+========================================================================
+Print error: nothing has been printed.
+次を使用中のエラー: matlab.graphics.internal.mlprintjob/getOutputDevice
+無効なデバイス オプション 'psc2' が指定されました。
+Completed                               :          10:05:14 - 04/11/2026
+04-Nov-2026 10:05:14 - Done    'Coregister: Estimate'
+04-Nov-2026 10:05:14 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             10:05:14 - 04/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/YC133/mr.nii,1');"><WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/YC133/mr.nii,1</a>
+Completed                               :          10:05:48 - 04/11/2026
+04-Nov-2026 10:05:48 - Done    'Normalise: Estimate & Write'
+04-Nov-2026 10:05:48 - Done
+
+YC133  SUVR 0.995 (published 0.988)  60 s
+
+
+------------------------------------------------------------------------
+04-Nov-2026 10:05:52 - Running job #1
+------------------------------------------------------------------------
+04-Nov-2026 10:05:52 - Running 'Coregister: Estimate'
+
+SPM25: spm_coreg                                   10:05:52 - 04/11/2026
+========================================================================
+Print error: nothing has been printed.
+次を使用中のエラー: matlab.graphics.internal.mlprintjob/getOutputDevice
+無効なデバイス オプション 'psc2' が指定されました。
+Completed                               :          10:06:07 - 04/11/2026
+04-Nov-2026 10:06:07 - Done    'Coregister: Estimate'
+04-Nov-2026 10:06:07 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             10:06:07 - 04/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/YC134/mr.nii,1');"><WORKSPACE>/outputs/full79_repaired_rerun/level1_spm/work/YC134/mr.nii,1</a>
+Completed                               :          10:06:36 - 04/11/2026
+04-Nov-2026 10:06:36 - Done    'Normalise: Estimate & Write'
+04-Nov-2026 10:06:36 - Done
+
+YC134  SUVR 1.017 (published 1.045)  48 s
+
+===== Centiloid Level-1 (n = 79: AD 45, YC 34) =====
+YC-0 mean SUVR   1.0133  (target 1.009 +/-2%)  PASS
+AD-100 mean SUVR 2.0708  (target 2.076 +/-2%)  PASS
+slope            0.9892  (0.98-1.02)           PASS
+intercept        0.51  (-2 to +2 CL)         PASS
+R^2              0.9966  (> 0.98)              PASS
+FULL79_END_JST 2026-11-04 10:06:37 +0900 STATUS COMPLETED

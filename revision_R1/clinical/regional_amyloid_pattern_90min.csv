@@ -1,0 +1,11 @@
+region,specific_rel_CTX,ci_lo,ci_hi,specific_rel_CTX_withinCTX,weight_vs_PCu_PCC
+precuneus_PCC,0.8865,0.8225,0.9488,1.0852,1.0
+frontal,0.8223,0.775,0.8661,1.06,0.9276
+parietal,0.7413,0.6775,0.7996,0.926,0.8362
+lateral_temporal,0.6896,0.6337,0.7458,0.9091,0.778
+insula,0.7003,0.6324,0.7643,0.9301,0.7899
+middle_cingulate,0.703,0.6163,0.7833,0.9112,0.7931
+sensorimotor,0.4678,0.3932,0.53,0.7946,0.5277
+fusiform,0.4406,0.3591,0.5191,0.7026,0.497
+occipital,0.3686,0.304,0.428,0.803,0.4158
+medial_temporal,0.2081,0.139,0.2801,,0.2348

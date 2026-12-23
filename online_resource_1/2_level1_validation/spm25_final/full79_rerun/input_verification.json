@@ -1,0 +1,1592 @@
+[
+  {
+    "subject": "AD01",
+    "modality": "MR",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/AD-100_MR/nifti/AD01_MR.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/AD-100_MR/nifti/AD01_MR.nii",
+    "sha256": "c3a979482ecc1e5be3224282e4d890639421a77fa54efd4aac05fbf38dbac8d1",
+    "original_sha256": "c3a979482ecc1e5be3224282e4d890639421a77fa54efd4aac05fbf38dbac8d1",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "AD01",
+    "modality": "PET",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/AD-100_PET_5070/nifti/AD01_PiB_5070.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/AD-100_PET_5070/nifti/AD01_PiB_5070.nii",
+    "sha256": "60657a2e4c0d4fbbe5e0b71f610c02adb786f9e075f43f6f4097e9c460a52a26",
+    "original_sha256": "60657a2e4c0d4fbbe5e0b71f610c02adb786f9e075f43f6f4097e9c460a52a26",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "AD02",
+    "modality": "MR",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/AD-100_MR/nifti/AD02_MR.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/AD-100_MR/nifti/AD02_MR.nii",
+    "sha256": "802d7fa2701b7e287c6967845cdebfde11857adbecd49623b85cc3c9fbce2081",
+    "original_sha256": "802d7fa2701b7e287c6967845cdebfde11857adbecd49623b85cc3c9fbce2081",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "AD02",
+    "modality": "PET",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/AD-100_PET_5070/nifti/AD02_PiB_5070.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/AD-100_PET_5070/nifti/AD02_PiB_5070.nii",
+    "sha256": "36786f00a79759f85af79e3a2a3779970242663542341413f139283e862f0d05",
+    "original_sha256": "36786f00a79759f85af79e3a2a3779970242663542341413f139283e862f0d05",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "AD03",
+    "modality": "MR",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/AD-100_MR/nifti/AD03_MR.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/AD-100_MR/nifti/AD03_MR.nii",
+    "sha256": "e660a2ff8cd1610710f3b4e9f49edbfcb5f13165fa6e4af70d824c99db8ab0b8",
+    "original_sha256": "e660a2ff8cd1610710f3b4e9f49edbfcb5f13165fa6e4af70d824c99db8ab0b8",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "AD03",
+    "modality": "PET",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/AD-100_PET_5070/nifti/AD03_PiB_5070.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/AD-100_PET_5070/nifti/AD03_PiB_5070.nii",
+    "sha256": "ba764dafa811a75b671f9d8de0245b20bf9e56ae668e52780d215c4d3beae95c",
+    "original_sha256": "ba764dafa811a75b671f9d8de0245b20bf9e56ae668e52780d215c4d3beae95c",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "AD04",
+    "modality": "MR",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/AD-100_MR/nifti/AD04_MR.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/AD-100_MR/nifti/AD04_MR.nii",
+    "sha256": "c54149ebeba0d0aa11647ef9d0de7c02722a5cdbf8795d06d181e3e90595006d",
+    "original_sha256": "c54149ebeba0d0aa11647ef9d0de7c02722a5cdbf8795d06d181e3e90595006d",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "AD04",
+    "modality": "PET",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/AD-100_PET_5070/nifti/AD04_PiB_5070.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/AD-100_PET_5070/nifti/AD04_PiB_5070.nii",
+    "sha256": "4f2a42af5c52d3305d696ffd1f90470d8d06bf28527669e2083511accb8d3120",
+    "original_sha256": "4f2a42af5c52d3305d696ffd1f90470d8d06bf28527669e2083511accb8d3120",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "AD05",
+    "modality": "MR",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/AD-100_MR/nifti/AD05_MR.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/AD-100_MR/nifti/AD05_MR.nii",
+    "sha256": "6803f3014cad6f932e360f0e546770c4e20d2fa41ee366c2ea240cf2944e6438",
+    "original_sha256": "6803f3014cad6f932e360f0e546770c4e20d2fa41ee366c2ea240cf2944e6438",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "AD05",
+    "modality": "PET",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/AD-100_PET_5070/nifti/AD05_PiB_5070.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/AD-100_PET_5070/nifti/AD05_PiB_5070.nii",
+    "sha256": "5c008b5de2a9309d76abf2049ab96b2255ba041063f52c631a5d6e9ed493d88f",
+    "original_sha256": "5c008b5de2a9309d76abf2049ab96b2255ba041063f52c631a5d6e9ed493d88f",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "AD06",
+    "modality": "MR",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/AD-100_MR/nifti/AD06_MR.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/AD-100_MR/nifti/AD06_MR.nii",
+    "sha256": "1ee63494366d54f388c0fb4a64a8568eba144351cf9fd96ec2c34bffaca23c42",
+    "original_sha256": "1ee63494366d54f388c0fb4a64a8568eba144351cf9fd96ec2c34bffaca23c42",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "AD06",
+    "modality": "PET",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/AD-100_PET_5070/nifti/AD06_PiB_5070.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/AD-100_PET_5070/nifti/AD06_PiB_5070.nii",
+    "sha256": "618603a8a75d9e1987cbb270e5c7e4b52a2676335da5e16f9c13c74a5a1ac956",
+    "original_sha256": "618603a8a75d9e1987cbb270e5c7e4b52a2676335da5e16f9c13c74a5a1ac956",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "AD07",
+    "modality": "MR",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/AD-100_MR/nifti/AD07_MR.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/AD-100_MR/nifti/AD07_MR.nii",
+    "sha256": "4d1105bb55022a809b8eb62626e7c25594337782971bdb2d8d8ccd6b8a58fb9f",
+    "original_sha256": "4d1105bb55022a809b8eb62626e7c25594337782971bdb2d8d8ccd6b8a58fb9f",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "AD07",
+    "modality": "PET",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/AD-100_PET_5070/nifti/AD07_PiB_5070.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/AD-100_PET_5070/nifti/AD07_PiB_5070.nii",
+    "sha256": "fbda803ba9e8715db0b37c6bf4e03d91b943e7ad4f6c4588fa130f342464a84e",
+    "original_sha256": "fbda803ba9e8715db0b37c6bf4e03d91b943e7ad4f6c4588fa130f342464a84e",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "AD08",
+    "modality": "MR",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/AD-100_MR/nifti/AD08_MR.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/AD-100_MR/nifti/AD08_MR.nii",
+    "sha256": "d020efa8f98a4215b78f2a7e00745100505b43e4cdd4819c00eacc9c786bb9cb",
+    "original_sha256": "d020efa8f98a4215b78f2a7e00745100505b43e4cdd4819c00eacc9c786bb9cb",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "AD08",
+    "modality": "PET",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/AD-100_PET_5070/nifti/AD08_PiB_5070.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/AD-100_PET_5070/nifti/AD08_PiB_5070.nii",
+    "sha256": "6dbaf80d4643896865ed626d9bf1fa5a0d740dedda994d30d62ff4c3108ab137",
+    "original_sha256": "6dbaf80d4643896865ed626d9bf1fa5a0d740dedda994d30d62ff4c3108ab137",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "AD09",
+    "modality": "MR",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/AD-100_MR/nifti/AD09_MR.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/AD-100_MR/nifti/AD09_MR.nii",
+    "sha256": "433245a594af98d06a39cf381aee88ecfd6149c2259aed3812b68ead06d29644",
+    "original_sha256": "433245a594af98d06a39cf381aee88ecfd6149c2259aed3812b68ead06d29644",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "AD09",
+    "modality": "PET",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/AD-100_PET_5070/nifti/AD09_PiB_5070.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/AD-100_PET_5070/nifti/AD09_PiB_5070.nii",
+    "sha256": "3b00ef788825db5de4b9ae40029a16d3eccea36f51aebca6ee58a16ec950925c",
+    "original_sha256": "3b00ef788825db5de4b9ae40029a16d3eccea36f51aebca6ee58a16ec950925c",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "AD10",
+    "modality": "MR",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/AD-100_MR/nifti/AD10_MR.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/AD-100_MR/nifti/AD10_MR.nii",
+    "sha256": "0f848f1c6188f505ad6ac326c0ed6f232a54f234ff97e77b8783b22745ae65fd",
+    "original_sha256": "0f848f1c6188f505ad6ac326c0ed6f232a54f234ff97e77b8783b22745ae65fd",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "AD10",
+    "modality": "PET",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/AD-100_PET_5070/nifti/AD10_PiB_5070.nii",
+    "resolved_path": "<WORKSPACE>/outputs/rerun_dicom_geometry/gaain/AD-100_PET_5070/nifti/AD10_PiB_5070.nii",
+    "sha256": "8a9ac95cbb9c01d5ad0f72ab060e8d6612f99fce87f3d2eb414ef7a848f1237e",
+    "original_sha256": "2750107a89d2297db892d2087df07a17aa1e8ccad069be87ff2d398bb1209792",
+    "sform_code": 1,
+    "qform_code": 0,
+    "SPM_1based_affine": [
+      [
+        -1.4682796001434326,
+        0.0,
+        0.0,
+        1.4682796001434326
+      ],
+      [
+        0.0,
+        -1.4682797193527222,
+        0.0,
+        1.468292236328125
+      ],
+      [
+        0.0,
+        0.0,
+        3.125,
+        -3.125
+      ]
+    ],
+    "max_affine_delta": 0.0,
+    "payload_sha256": "2e9ca103be211cc012394e2ef6e551abb3717a7bec996777caf488006875ea06",
+    "verification": "repaired_sform_and_unchanged_payload"
+  },
+  {
+    "subject": "AD11",
+    "modality": "MR",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/AD-100_MR/nifti/AD11_MR.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/AD-100_MR/nifti/AD11_MR.nii",
+    "sha256": "0c9a3a2f5129a97e3c9e084ff78bcf90fd618f2631b052b8a2f2e863516fbaec",
+    "original_sha256": "0c9a3a2f5129a97e3c9e084ff78bcf90fd618f2631b052b8a2f2e863516fbaec",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "AD11",
+    "modality": "PET",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/AD-100_PET_5070/nifti/AD11_PiB_5070.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/AD-100_PET_5070/nifti/AD11_PiB_5070.nii",
+    "sha256": "e0261c5bd1479b4e154e4ebf3f4f2b8ed340a1786fec9bc523878c876e93cab0",
+    "original_sha256": "e0261c5bd1479b4e154e4ebf3f4f2b8ed340a1786fec9bc523878c876e93cab0",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "AD12",
+    "modality": "MR",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/AD-100_MR/nifti/AD12_MR.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/AD-100_MR/nifti/AD12_MR.nii",
+    "sha256": "2a65f8343c95818213748fe0d376f75e781fb967ba7859de3e5c8249ade71113",
+    "original_sha256": "2a65f8343c95818213748fe0d376f75e781fb967ba7859de3e5c8249ade71113",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "AD12",
+    "modality": "PET",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/AD-100_PET_5070/nifti/AD12_PiB_5070.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/AD-100_PET_5070/nifti/AD12_PiB_5070.nii",
+    "sha256": "3a216fe47f2fad7a300a4edb38509bc25af68b6a3393c6b649375dd646ddb3f7",
+    "original_sha256": "3a216fe47f2fad7a300a4edb38509bc25af68b6a3393c6b649375dd646ddb3f7",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "AD13",
+    "modality": "MR",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/AD-100_MR/nifti/AD13_MR.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/AD-100_MR/nifti/AD13_MR.nii",
+    "sha256": "1a58ea34d8774bc50e824df8d3c339e1b15362c159caa0df7096887fb6f77e2a",
+    "original_sha256": "1a58ea34d8774bc50e824df8d3c339e1b15362c159caa0df7096887fb6f77e2a",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "AD13",
+    "modality": "PET",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/AD-100_PET_5070/nifti/AD13_PiB_5070.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/AD-100_PET_5070/nifti/AD13_PiB_5070.nii",
+    "sha256": "71da13d26ad81678c084b0950da578998e6fc6c1367c117a5051ca6392358b34",
+    "original_sha256": "71da13d26ad81678c084b0950da578998e6fc6c1367c117a5051ca6392358b34",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "AD14",
+    "modality": "MR",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/AD-100_MR/nifti/AD14_MR.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/AD-100_MR/nifti/AD14_MR.nii",
+    "sha256": "6811e154db2bcb72075eee93bb9367582b4457961f3c9e5d3ee2482b5d5864b5",
+    "original_sha256": "6811e154db2bcb72075eee93bb9367582b4457961f3c9e5d3ee2482b5d5864b5",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "AD14",
+    "modality": "PET",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/AD-100_PET_5070/nifti/AD14_PiB_5070.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/AD-100_PET_5070/nifti/AD14_PiB_5070.nii",
+    "sha256": "7e96a1db265a8d7080f6e90aa0d5b727fdf39bdc41bce063f635a2c675eb189e",
+    "original_sha256": "7e96a1db265a8d7080f6e90aa0d5b727fdf39bdc41bce063f635a2c675eb189e",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "AD15",
+    "modality": "MR",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/AD-100_MR/nifti/AD15_MR.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/AD-100_MR/nifti/AD15_MR.nii",
+    "sha256": "f67f5bcea09f7efade588c5de03d49bd6320d7d3682655cbcce861d680eb12fe",
+    "original_sha256": "f67f5bcea09f7efade588c5de03d49bd6320d7d3682655cbcce861d680eb12fe",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "AD15",
+    "modality": "PET",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/AD-100_PET_5070/nifti/AD15_PiB_5070.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/AD-100_PET_5070/nifti/AD15_PiB_5070.nii",
+    "sha256": "b0ecf62f37c5540905c9dee721ad20fef4b750fd44786366ecd53fcbad4b02f0",
+    "original_sha256": "b0ecf62f37c5540905c9dee721ad20fef4b750fd44786366ecd53fcbad4b02f0",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "AD16",
+    "modality": "MR",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/AD-100_MR/nifti/AD16_MR.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/AD-100_MR/nifti/AD16_MR.nii",
+    "sha256": "9703fb1633bdf717cbf146a10f0c99083efe2eb66b886bfb9d975bb5b373e5d2",
+    "original_sha256": "9703fb1633bdf717cbf146a10f0c99083efe2eb66b886bfb9d975bb5b373e5d2",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "AD16",
+    "modality": "PET",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/AD-100_PET_5070/nifti/AD16_PiB_5070.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/AD-100_PET_5070/nifti/AD16_PiB_5070.nii",
+    "sha256": "7435f4cae0b4af4b0cab69f7e4ca1431725199829614a6ddfaa48136e66988d0",
+    "original_sha256": "7435f4cae0b4af4b0cab69f7e4ca1431725199829614a6ddfaa48136e66988d0",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "AD17",
+    "modality": "MR",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/AD-100_MR/nifti/AD17_MR.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/AD-100_MR/nifti/AD17_MR.nii",
+    "sha256": "31df77b8cc86c006df47ef141b347f19dd3f09da2e4c5ed320f17a04a212a03c",
+    "original_sha256": "31df77b8cc86c006df47ef141b347f19dd3f09da2e4c5ed320f17a04a212a03c",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "AD17",
+    "modality": "PET",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/AD-100_PET_5070/nifti/AD17_PiB_5070.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/AD-100_PET_5070/nifti/AD17_PiB_5070.nii",
+    "sha256": "f5746f644fad7cfb6bb10743d66cdf3b7ac91e67ab217a93ddb2a0b5865b593b",
+    "original_sha256": "f5746f644fad7cfb6bb10743d66cdf3b7ac91e67ab217a93ddb2a0b5865b593b",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "AD18",
+    "modality": "MR",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/AD-100_MR/nifti/AD18_MR.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/AD-100_MR/nifti/AD18_MR.nii",
+    "sha256": "ff48f56f55bdb707f1a34bf56dc058272e0036760b50c975f2f0caef18151bf5",
+    "original_sha256": "ff48f56f55bdb707f1a34bf56dc058272e0036760b50c975f2f0caef18151bf5",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "AD18",
+    "modality": "PET",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/AD-100_PET_5070/nifti/AD18_PiB_5070.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/AD-100_PET_5070/nifti/AD18_PiB_5070.nii",
+    "sha256": "083a0ef1948fc707b29d61d3ca4beb74ce904cad059bbf13d31f0e7474796212",
+    "original_sha256": "083a0ef1948fc707b29d61d3ca4beb74ce904cad059bbf13d31f0e7474796212",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "AD19",
+    "modality": "MR",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/AD-100_MR/nifti/AD19_MR.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/AD-100_MR/nifti/AD19_MR.nii",
+    "sha256": "75d06585172c950cad3b81d3a9937fd7d07b7ee7b69c8dee9a86037de8c81700",
+    "original_sha256": "75d06585172c950cad3b81d3a9937fd7d07b7ee7b69c8dee9a86037de8c81700",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "AD19",
+    "modality": "PET",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/AD-100_PET_5070/nifti/AD19_PiB_5070.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/AD-100_PET_5070/nifti/AD19_PiB_5070.nii",
+    "sha256": "53a8e1c656996d03158eb92156939c0625a353b2a1713d1b957bed64fbf8bd9d",
+    "original_sha256": "53a8e1c656996d03158eb92156939c0625a353b2a1713d1b957bed64fbf8bd9d",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "AD20",
+    "modality": "MR",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/AD-100_MR/nifti/AD20_MR.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/AD-100_MR/nifti/AD20_MR.nii",
+    "sha256": "f5ec664bc98432458ce7a0daddb832406961b33eb70c13ba1f66479a74324059",
+    "original_sha256": "f5ec664bc98432458ce7a0daddb832406961b33eb70c13ba1f66479a74324059",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "AD20",
+    "modality": "PET",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/AD-100_PET_5070/nifti/AD20_PiB_5070.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/AD-100_PET_5070/nifti/AD20_PiB_5070.nii",
+    "sha256": "d028f6a0a1031631c7a43e400f06bdeffdd9ace3eada4051f64adb8b541642ca",
+    "original_sha256": "d028f6a0a1031631c7a43e400f06bdeffdd9ace3eada4051f64adb8b541642ca",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "AD21",
+    "modality": "MR",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/AD-100_MR/nifti/AD21_MR.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/AD-100_MR/nifti/AD21_MR.nii",
+    "sha256": "25f1882b8b267369932240ad5c2a926734616e1fc63bffd27e63d39d7202624d",
+    "original_sha256": "25f1882b8b267369932240ad5c2a926734616e1fc63bffd27e63d39d7202624d",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "AD21",
+    "modality": "PET",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/AD-100_PET_5070/nifti/AD21_PiB_5070.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/AD-100_PET_5070/nifti/AD21_PiB_5070.nii",
+    "sha256": "2ae0cd9371040a6bceeef6df189f410c89f4323a8ad942c2f2acacd574413628",
+    "original_sha256": "2ae0cd9371040a6bceeef6df189f410c89f4323a8ad942c2f2acacd574413628",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "AD22",
+    "modality": "MR",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/AD-100_MR/nifti/AD22_MR.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/AD-100_MR/nifti/AD22_MR.nii",
+    "sha256": "82e1b742d46cbd9f75a20a737708e68904e07f1c2f99900810ea1aeb4094c4e2",
+    "original_sha256": "82e1b742d46cbd9f75a20a737708e68904e07f1c2f99900810ea1aeb4094c4e2",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "AD22",
+    "modality": "PET",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/AD-100_PET_5070/nifti/AD22_PiB_5070.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/AD-100_PET_5070/nifti/AD22_PiB_5070.nii",
+    "sha256": "f096a88ba3082b7700b41adbd1e873a7c9144d83111b95ee8491eb45b53afec5",
+    "original_sha256": "f096a88ba3082b7700b41adbd1e873a7c9144d83111b95ee8491eb45b53afec5",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "AD23",
+    "modality": "MR",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/AD-100_MR/nifti/AD23_MR.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/AD-100_MR/nifti/AD23_MR.nii",
+    "sha256": "35fb250ed812195d3f20f1012cffee8056d1a6e9a23e820b6812b933656f3449",
+    "original_sha256": "35fb250ed812195d3f20f1012cffee8056d1a6e9a23e820b6812b933656f3449",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "AD23",
+    "modality": "PET",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/AD-100_PET_5070/nifti/AD23_PiB_5070.nii",
+    "resolved_path": "<WORKSPACE>/outputs/rerun_dicom_geometry/gaain/AD-100_PET_5070/nifti/AD23_PiB_5070.nii",
+    "sha256": "f81120cb004351d9f21239cc4e568d2cea00dfd97289f59f6860bf6ef3aece07",
+    "original_sha256": "30c9a0305d9e6dc53ef6be4ab416616a7888de528aed8d87d10177720bc065fa",
+    "sform_code": 1,
+    "qform_code": 0,
+    "SPM_1based_affine": [
+      [
+        -1.4682796001434326,
+        0.0,
+        0.0,
+        1.4682796001434326
+      ],
+      [
+        0.0,
+        -1.4682797193527222,
+        0.0,
+        1.468292236328125
+      ],
+      [
+        0.0,
+        0.0,
+        3.125,
+        -3.125
+      ]
+    ],
+    "max_affine_delta": 0.0,
+    "payload_sha256": "82eaf146a3bbf7c4c7f51cc35d6affad54d9643f01c547d74f0504e0d60eb38b",
+    "verification": "repaired_sform_and_unchanged_payload"
+  },
+  {
+    "subject": "AD24",
+    "modality": "MR",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/AD-100_MR/nifti/AD24_MR.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/AD-100_MR/nifti/AD24_MR.nii",
+    "sha256": "502e62b1a140efb2587c5bd5e3215452bd26a1917a5c316e23d5f68ed934a6e9",
+    "original_sha256": "502e62b1a140efb2587c5bd5e3215452bd26a1917a5c316e23d5f68ed934a6e9",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "AD24",
+    "modality": "PET",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/AD-100_PET_5070/nifti/AD24_PiB_5070.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/AD-100_PET_5070/nifti/AD24_PiB_5070.nii",
+    "sha256": "46a4790847da7a4a89aa7c1a339e7a44ccf771e695a698702e5acf77e25bad64",
+    "original_sha256": "46a4790847da7a4a89aa7c1a339e7a44ccf771e695a698702e5acf77e25bad64",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "AD25",
+    "modality": "MR",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/AD-100_MR/nifti/AD25_MR.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/AD-100_MR/nifti/AD25_MR.nii",
+    "sha256": "9ab15b52ed8eeae676fb3a2a0aa236cd378d589bbe158b58c3a919b825a3fc8a",
+    "original_sha256": "9ab15b52ed8eeae676fb3a2a0aa236cd378d589bbe158b58c3a919b825a3fc8a",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "AD25",
+    "modality": "PET",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/AD-100_PET_5070/nifti/AD25_PiB_5070.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/AD-100_PET_5070/nifti/AD25_PiB_5070.nii",
+    "sha256": "bc930d885cd462d588effd4bb29bde67ce99eca366f8c0d0375e9248a829b2dc",
+    "original_sha256": "bc930d885cd462d588effd4bb29bde67ce99eca366f8c0d0375e9248a829b2dc",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "AD26",
+    "modality": "MR",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/AD-100_MR/nifti/AD26_MR.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/AD-100_MR/nifti/AD26_MR.nii",
+    "sha256": "b8bd89852211503b54abaf8e020f024930c8ca4e49ef1f51a9b94d02405115a7",
+    "original_sha256": "b8bd89852211503b54abaf8e020f024930c8ca4e49ef1f51a9b94d02405115a7",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "AD26",
+    "modality": "PET",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/AD-100_PET_5070/nifti/AD26_PiB_5070.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/AD-100_PET_5070/nifti/AD26_PiB_5070.nii",
+    "sha256": "0d8a58e61c5d4a139d4bc5b10b7983ac03cebf20abf11d08cb242ae560f1d085",
+    "original_sha256": "0d8a58e61c5d4a139d4bc5b10b7983ac03cebf20abf11d08cb242ae560f1d085",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "AD27",
+    "modality": "MR",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/AD-100_MR/nifti/AD27_MR.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/AD-100_MR/nifti/AD27_MR.nii",
+    "sha256": "b95d9c02475c521d463212ea2aa26cbc0c1772e945917c3469a28ac6e52df9bb",
+    "original_sha256": "b95d9c02475c521d463212ea2aa26cbc0c1772e945917c3469a28ac6e52df9bb",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "AD27",
+    "modality": "PET",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/AD-100_PET_5070/nifti/AD27_PiB_5070.nii",
+    "resolved_path": "<WORKSPACE>/outputs/rerun_dicom_geometry/gaain/AD-100_PET_5070/nifti/AD27_PiB_5070.nii",
+    "sha256": "945339f4b37c8c2c488614c677176c309e0796ba9109a654037d25aba86c481c",
+    "original_sha256": "3eed0465fe14ad6d09af4a8e77318baaaed41a5a0b5c9be9ded44dae933abc32",
+    "sform_code": 1,
+    "qform_code": 0,
+    "SPM_1based_affine": [
+      [
+        -1.4682796001434326,
+        0.0,
+        0.0,
+        1.4682796001434326
+      ],
+      [
+        0.0,
+        -1.4682797193527222,
+        0.0,
+        1.468292236328125
+      ],
+      [
+        0.0,
+        0.0,
+        3.125,
+        -3.125
+      ]
+    ],
+    "max_affine_delta": 0.0,
+    "payload_sha256": "903823e2c28e98554ac6e686d1eceba83ecf8fac6f6ffd692d1e89b5826b8e0c",
+    "verification": "repaired_sform_and_unchanged_payload"
+  },
+  {
+    "subject": "AD28",
+    "modality": "MR",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/AD-100_MR/nifti/AD28_MR.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/AD-100_MR/nifti/AD28_MR.nii",
+    "sha256": "2ddab96c67db3107aa866d442786e8ff81ac70b2c1b1e808626de39e9efb2f6c",
+    "original_sha256": "2ddab96c67db3107aa866d442786e8ff81ac70b2c1b1e808626de39e9efb2f6c",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "AD28",
+    "modality": "PET",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/AD-100_PET_5070/nifti/AD28_PiB_5070.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/AD-100_PET_5070/nifti/AD28_PiB_5070.nii",
+    "sha256": "a4644374fe8730813ed6f4d068625f9de0f55e24b8fd37c8e984c79baefb2247",
+    "original_sha256": "a4644374fe8730813ed6f4d068625f9de0f55e24b8fd37c8e984c79baefb2247",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "AD29",
+    "modality": "MR",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/AD-100_MR/nifti/AD29_MR.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/AD-100_MR/nifti/AD29_MR.nii",
+    "sha256": "5380aa10974f07d8e0c8e41b22941e639615cad7d219102675a77754971e9da2",
+    "original_sha256": "5380aa10974f07d8e0c8e41b22941e639615cad7d219102675a77754971e9da2",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "AD29",
+    "modality": "PET",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/AD-100_PET_5070/nifti/AD29_PiB_5070.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/AD-100_PET_5070/nifti/AD29_PiB_5070.nii",
+    "sha256": "b6d13ba1770eda4a6e721a7edc3b14a5fadf26341dfb846dfcbf82daf1dfdf45",
+    "original_sha256": "b6d13ba1770eda4a6e721a7edc3b14a5fadf26341dfb846dfcbf82daf1dfdf45",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "AD30",
+    "modality": "MR",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/AD-100_MR/nifti/AD30_MR.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/AD-100_MR/nifti/AD30_MR.nii",
+    "sha256": "106431aa1746f12843146a42ce3db429c2678838cd23ae2179b5d9a392955bfa",
+    "original_sha256": "106431aa1746f12843146a42ce3db429c2678838cd23ae2179b5d9a392955bfa",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "AD30",
+    "modality": "PET",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/AD-100_PET_5070/nifti/AD30_PiB_5070.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/AD-100_PET_5070/nifti/AD30_PiB_5070.nii",
+    "sha256": "e30a62c85b472fdde30c35324377d50bd202eaa70217cfff39a5901472f643bf",
+    "original_sha256": "e30a62c85b472fdde30c35324377d50bd202eaa70217cfff39a5901472f643bf",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "AD31",
+    "modality": "MR",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/AD-100_MR/nifti/AD31_MR.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/AD-100_MR/nifti/AD31_MR.nii",
+    "sha256": "0ed5f53ca39c552a4a153cea0c5bcf642322135b0b764bca6c7b8e5c64e9471c",
+    "original_sha256": "0ed5f53ca39c552a4a153cea0c5bcf642322135b0b764bca6c7b8e5c64e9471c",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "AD31",
+    "modality": "PET",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/AD-100_PET_5070/nifti/AD31_PiB_5070.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/AD-100_PET_5070/nifti/AD31_PiB_5070.nii",
+    "sha256": "00ed91ae825fbebbd5dba238e299c731e8caa8ce153ab05691fecf8521f7646a",
+    "original_sha256": "00ed91ae825fbebbd5dba238e299c731e8caa8ce153ab05691fecf8521f7646a",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "AD32",
+    "modality": "MR",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/AD-100_MR/nifti/AD32_MR.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/AD-100_MR/nifti/AD32_MR.nii",
+    "sha256": "0b54c75882226ad34f7602fb5a67fcf39212ad32da6fe44537d12f57efeb6cb0",
+    "original_sha256": "0b54c75882226ad34f7602fb5a67fcf39212ad32da6fe44537d12f57efeb6cb0",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "AD32",
+    "modality": "PET",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/AD-100_PET_5070/nifti/AD32_PiB_5070.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/AD-100_PET_5070/nifti/AD32_PiB_5070.nii",
+    "sha256": "f153f7e490a6c7b0310411fbe137adea20e2da4cb49f08c958908c8ca82feeb7",
+    "original_sha256": "f153f7e490a6c7b0310411fbe137adea20e2da4cb49f08c958908c8ca82feeb7",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "AD33",
+    "modality": "MR",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/AD-100_MR/nifti/AD33_MR.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/AD-100_MR/nifti/AD33_MR.nii",
+    "sha256": "2afa6300e9f0ed9bdf36be7ccf235702d466ff14acbd74a4a4b68f26248b137a",
+    "original_sha256": "2afa6300e9f0ed9bdf36be7ccf235702d466ff14acbd74a4a4b68f26248b137a",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "AD33",
+    "modality": "PET",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/AD-100_PET_5070/nifti/AD33_PiB_5070.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/AD-100_PET_5070/nifti/AD33_PiB_5070.nii",
+    "sha256": "6227807afb2a78b3e795626a27cb0705ba18cb11ddd71864e2e77f8acf44b7fa",
+    "original_sha256": "6227807afb2a78b3e795626a27cb0705ba18cb11ddd71864e2e77f8acf44b7fa",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "AD34",
+    "modality": "MR",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/AD-100_MR/nifti/AD34_MR.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/AD-100_MR/nifti/AD34_MR.nii",
+    "sha256": "82fb4430ec5563d5b62ef4f9666ff17bb517d31c56896a5bf4b8367737dd5921",
+    "original_sha256": "82fb4430ec5563d5b62ef4f9666ff17bb517d31c56896a5bf4b8367737dd5921",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "AD34",
+    "modality": "PET",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/AD-100_PET_5070/nifti/AD34_PiB_5070.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/AD-100_PET_5070/nifti/AD34_PiB_5070.nii",
+    "sha256": "91e37e1e2a1dae20a8d12649bae6e7d72cd3443df2ae2d77fd73efd8964d094a",
+    "original_sha256": "91e37e1e2a1dae20a8d12649bae6e7d72cd3443df2ae2d77fd73efd8964d094a",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "AD35",
+    "modality": "MR",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/AD-100_MR/nifti/AD35_MR.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/AD-100_MR/nifti/AD35_MR.nii",
+    "sha256": "8ddba3597746883db774b4e445c0efdfa24327a6b6b173fc12e4741d2047ace9",
+    "original_sha256": "8ddba3597746883db774b4e445c0efdfa24327a6b6b173fc12e4741d2047ace9",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "AD35",
+    "modality": "PET",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/AD-100_PET_5070/nifti/AD35_PiB_5070.nii",
+    "resolved_path": "<WORKSPACE>/outputs/rerun_dicom_geometry/gaain/AD-100_PET_5070/nifti/AD35_PiB_5070.nii",
+    "sha256": "9a28c54cccc9e62441e4588cb4b63eb82ba9fc6e95c99ab2d18a1efcfabad32b",
+    "original_sha256": "967e77362a7e93bc9c56ed2df0e746b4ad79042afaa2a8b2f787c2e3dd1c4a86",
+    "sform_code": 1,
+    "qform_code": 0,
+    "SPM_1based_affine": [
+      [
+        -1.4682796001434326,
+        0.0,
+        0.0,
+        1.4682796001434326
+      ],
+      [
+        0.0,
+        -1.4682797193527222,
+        0.0,
+        1.468292236328125
+      ],
+      [
+        0.0,
+        0.0,
+        3.125,
+        -3.125
+      ]
+    ],
+    "max_affine_delta": 0.0,
+    "payload_sha256": "951c44c84a2269c6fc9d624d6299099d7755ca99d0c088c03cc474a169f0efa5",
+    "verification": "repaired_sform_and_unchanged_payload"
+  },
+  {
+    "subject": "AD36",
+    "modality": "MR",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/AD-100_MR/nifti/AD36_MR.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/AD-100_MR/nifti/AD36_MR.nii",
+    "sha256": "554082853eebda14f0e29648d7fed3f0ca9785aaacc811766161a68363ace3d5",
+    "original_sha256": "554082853eebda14f0e29648d7fed3f0ca9785aaacc811766161a68363ace3d5",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "AD36",
+    "modality": "PET",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/AD-100_PET_5070/nifti/AD36_PiB_5070.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/AD-100_PET_5070/nifti/AD36_PiB_5070.nii",
+    "sha256": "fe60e1fe51520f1614e3b77db35849980baf3d794945ceafa9f2fe64956f2172",
+    "original_sha256": "fe60e1fe51520f1614e3b77db35849980baf3d794945ceafa9f2fe64956f2172",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "AD37",
+    "modality": "MR",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/AD-100_MR/nifti/AD37_MR.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/AD-100_MR/nifti/AD37_MR.nii",
+    "sha256": "f03f2a234c490bb7240199c2c4ce31fe4f4f992a45be3235ffce3031c47d7ef8",
+    "original_sha256": "f03f2a234c490bb7240199c2c4ce31fe4f4f992a45be3235ffce3031c47d7ef8",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "AD37",
+    "modality": "PET",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/AD-100_PET_5070/nifti/AD37_PiB_5070.nii",
+    "resolved_path": "<WORKSPACE>/outputs/rerun_dicom_geometry/gaain/AD-100_PET_5070/nifti/AD37_PiB_5070.nii",
+    "sha256": "93fe0af228dd4418e7b4d38a72427a8d495d50de4e8c430346a9c27995b3154a",
+    "original_sha256": "500372418458681fa9d5291eba58583e131da863fe89278024743fc5ffb60513",
+    "sform_code": 1,
+    "qform_code": 0,
+    "SPM_1based_affine": [
+      [
+        -1.4682796001434326,
+        0.0,
+        0.0,
+        1.4682796001434326
+      ],
+      [
+        0.0,
+        -1.4682797193527222,
+        0.0,
+        1.468292236328125
+      ],
+      [
+        0.0,
+        0.0,
+        3.125,
+        -3.125
+      ]
+    ],
+    "max_affine_delta": 0.0,
+    "payload_sha256": "f21c37c2e144296283cadf004eca63a64f9c2a650d5f6f8857950a89e7032d67",
+    "verification": "repaired_sform_and_unchanged_payload"
+  },
+  {
+    "subject": "AD38",
+    "modality": "MR",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/AD-100_MR/nifti/AD38_MR.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/AD-100_MR/nifti/AD38_MR.nii",
+    "sha256": "d7083f0f1eb70b795c321f2342e3f35b818872802bcd235e742a1716235d2f67",
+    "original_sha256": "d7083f0f1eb70b795c321f2342e3f35b818872802bcd235e742a1716235d2f67",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "AD38",
+    "modality": "PET",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/AD-100_PET_5070/nifti/AD38_PiB_5070.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/AD-100_PET_5070/nifti/AD38_PiB_5070.nii",
+    "sha256": "1d006af5248bef2151c4fbb757abfea7681c11b9743598c53f6f75270afb69b7",
+    "original_sha256": "1d006af5248bef2151c4fbb757abfea7681c11b9743598c53f6f75270afb69b7",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "AD39",
+    "modality": "MR",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/AD-100_MR/nifti/AD39_MR.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/AD-100_MR/nifti/AD39_MR.nii",
+    "sha256": "2d9e481131ab175041e5f38dfca433e8be1001157a3af9d230d9216599168766",
+    "original_sha256": "2d9e481131ab175041e5f38dfca433e8be1001157a3af9d230d9216599168766",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "AD39",
+    "modality": "PET",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/AD-100_PET_5070/nifti/AD39_PiB_5070.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/AD-100_PET_5070/nifti/AD39_PiB_5070.nii",
+    "sha256": "b8acf9f773ff6ab0a82831232e1667938adaec7d4ea0ecde23106e74511d60d6",
+    "original_sha256": "b8acf9f773ff6ab0a82831232e1667938adaec7d4ea0ecde23106e74511d60d6",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "AD40",
+    "modality": "MR",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/AD-100_MR/nifti/AD40_MR.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/AD-100_MR/nifti/AD40_MR.nii",
+    "sha256": "023065374379719f0348d6cdec8b84d1db82e41add856e2c128247d21edfd321",
+    "original_sha256": "023065374379719f0348d6cdec8b84d1db82e41add856e2c128247d21edfd321",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "AD40",
+    "modality": "PET",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/AD-100_PET_5070/nifti/AD40_PiB_5070.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/AD-100_PET_5070/nifti/AD40_PiB_5070.nii",
+    "sha256": "35b20672416fe37e3ec7b623571e5bdd0554075d9782f72ee2cf0295b57826ab",
+    "original_sha256": "35b20672416fe37e3ec7b623571e5bdd0554075d9782f72ee2cf0295b57826ab",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "AD41",
+    "modality": "MR",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/AD-100_MR/nifti/AD41_MR.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/AD-100_MR/nifti/AD41_MR.nii",
+    "sha256": "cf6f8565a4d9bc48d1f54a153eb5977b4d6ff454aa20f3ea8ac16618eff0bcaa",
+    "original_sha256": "cf6f8565a4d9bc48d1f54a153eb5977b4d6ff454aa20f3ea8ac16618eff0bcaa",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "AD41",
+    "modality": "PET",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/AD-100_PET_5070/nifti/AD41_PiB_5070.nii",
+    "resolved_path": "<WORKSPACE>/outputs/rerun_dicom_geometry/gaain/AD-100_PET_5070/nifti/AD41_PiB_5070.nii",
+    "sha256": "67c60fa9e76084b8642657f3333bb8382bda810a6893069131d4aae76c68dcea",
+    "original_sha256": "027e0410f5799aaccac366dcee64604d2e2437470b1d0cac4e6113083e48b313",
+    "sform_code": 1,
+    "qform_code": 0,
+    "SPM_1based_affine": [
+      [
+        -1.4682796001434326,
+        0.0,
+        0.0,
+        1.4682796001434326
+      ],
+      [
+        0.0,
+        -1.4682797193527222,
+        0.0,
+        1.468292236328125
+      ],
+      [
+        0.0,
+        0.0,
+        3.125,
+        -3.125
+      ]
+    ],
+    "max_affine_delta": 0.0,
+    "payload_sha256": "eb3716aae711a1d3dac1d632c2daf347a6431b9da7fb1d5835bedef78e0ed5d9",
+    "verification": "repaired_sform_and_unchanged_payload"
+  },
+  {
+    "subject": "AD42",
+    "modality": "MR",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/AD-100_MR/nifti/AD42_MR.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/AD-100_MR/nifti/AD42_MR.nii",
+    "sha256": "6deb9bfcace79838fd45028b185066105055bd0cc4c2653b6ebddb5acd737505",
+    "original_sha256": "6deb9bfcace79838fd45028b185066105055bd0cc4c2653b6ebddb5acd737505",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "AD42",
+    "modality": "PET",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/AD-100_PET_5070/nifti/AD42_PiB_5070.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/AD-100_PET_5070/nifti/AD42_PiB_5070.nii",
+    "sha256": "0919cc70f6c0a53bcf6c89f4716c7bf1bed50edede40f97d739348166a86c749",
+    "original_sha256": "0919cc70f6c0a53bcf6c89f4716c7bf1bed50edede40f97d739348166a86c749",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "AD43",
+    "modality": "MR",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/AD-100_MR/nifti/AD43_MR.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/AD-100_MR/nifti/AD43_MR.nii",
+    "sha256": "786b8ca6911e3fafdcde2312f0dc00a7ccd21901dd3c97fad06e12a00378cece",
+    "original_sha256": "786b8ca6911e3fafdcde2312f0dc00a7ccd21901dd3c97fad06e12a00378cece",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "AD43",
+    "modality": "PET",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/AD-100_PET_5070/nifti/AD43_PiB_5070.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/AD-100_PET_5070/nifti/AD43_PiB_5070.nii",
+    "sha256": "47609231c55fa48674460ec484b1ac6367bb0d380b6ac5dcc38a7678f064491c",
+    "original_sha256": "47609231c55fa48674460ec484b1ac6367bb0d380b6ac5dcc38a7678f064491c",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "AD44",
+    "modality": "MR",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/AD-100_MR/nifti/AD44_MR.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/AD-100_MR/nifti/AD44_MR.nii",
+    "sha256": "120d67310cc07eb1f39f22c6aec441818de250e799f09e1d0435048639b99591",
+    "original_sha256": "120d67310cc07eb1f39f22c6aec441818de250e799f09e1d0435048639b99591",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "AD44",
+    "modality": "PET",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/AD-100_PET_5070/nifti/AD44_PiB_5070.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/AD-100_PET_5070/nifti/AD44_PiB_5070.nii",
+    "sha256": "eff198bb3047ce25a41643a65a2badb4aa10df0e9450b5454cceef88aedd3e1b",
+    "original_sha256": "eff198bb3047ce25a41643a65a2badb4aa10df0e9450b5454cceef88aedd3e1b",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "AD45",
+    "modality": "MR",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/AD-100_MR/nifti/AD45_MR.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/AD-100_MR/nifti/AD45_MR.nii",
+    "sha256": "f26df23998d8be9e62c2e4e0adcbc6f35c9750d6c844e5da455ccd94d1ce964d",
+    "original_sha256": "f26df23998d8be9e62c2e4e0adcbc6f35c9750d6c844e5da455ccd94d1ce964d",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "AD45",
+    "modality": "PET",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/AD-100_PET_5070/nifti/AD45_PiB_5070.nii",
+    "resolved_path": "<WORKSPACE>/outputs/rerun_dicom_geometry/gaain/AD-100_PET_5070/nifti/AD45_PiB_5070.nii",
+    "sha256": "7995616151efb241dcd3814f2a0a3e783336af94aa05f0febc5827a0d422bada",
+    "original_sha256": "0e285cd0b5d81daefc7725d8ea1430e5305e75a1a4dcb5b730e1c4b40658b6bd",
+    "sform_code": 1,
+    "qform_code": 0,
+    "SPM_1based_affine": [
+      [
+        -1.4682796001434326,
+        0.0,
+        0.0,
+        1.4682796001434326
+      ],
+      [
+        0.0,
+        -1.4682797193527222,
+        0.0,
+        1.468292236328125
+      ],
+      [
+        0.0,
+        0.0,
+        3.125,
+        -3.125
+      ]
+    ],
+    "max_affine_delta": 0.0,
+    "payload_sha256": "806e979b9c7de88756ec5c6db490395735c34725e20b639642af29669e1acbbf",
+    "verification": "repaired_sform_and_unchanged_payload"
+  },
+  {
+    "subject": "YC101",
+    "modality": "MR",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/YC-0_MR/nifti/YC101_MR.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/YC-0_MR/nifti/YC101_MR.nii",
+    "sha256": "5bd6718993d0b5e6ba563b3f9f01c4cc80f577f158b72d2113a12c593a98942f",
+    "original_sha256": "5bd6718993d0b5e6ba563b3f9f01c4cc80f577f158b72d2113a12c593a98942f",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "YC101",
+    "modality": "PET",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/YC-0_PET_5070/nifti/YC101_PiB_5070.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/YC-0_PET_5070/nifti/YC101_PiB_5070.nii",
+    "sha256": "1fa9fa1212bf55922cc610c40728123d843abec082e5614d32f4802dd000e816",
+    "original_sha256": "1fa9fa1212bf55922cc610c40728123d843abec082e5614d32f4802dd000e816",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "YC102",
+    "modality": "MR",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/YC-0_MR/nifti/YC102_MR.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/YC-0_MR/nifti/YC102_MR.nii",
+    "sha256": "a00071f36e1639749f7713f21938a6d52d191608ce927a33fa6e767635990571",
+    "original_sha256": "a00071f36e1639749f7713f21938a6d52d191608ce927a33fa6e767635990571",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "YC102",
+    "modality": "PET",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/YC-0_PET_5070/nifti/YC102_PiB_5070.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/YC-0_PET_5070/nifti/YC102_PiB_5070.nii",
+    "sha256": "ddae79b3b19759fa5fb0aa77cc526831643e747f5f2e4e1af69ab82ef9678be6",
+    "original_sha256": "ddae79b3b19759fa5fb0aa77cc526831643e747f5f2e4e1af69ab82ef9678be6",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "YC103",
+    "modality": "MR",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/YC-0_MR/nifti/YC103_MR.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/YC-0_MR/nifti/YC103_MR.nii",
+    "sha256": "72b891be1a2c7da83b4490526552bbbbe5dcf15391aa2ba5003b4b785de9d90c",
+    "original_sha256": "72b891be1a2c7da83b4490526552bbbbe5dcf15391aa2ba5003b4b785de9d90c",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "YC103",
+    "modality": "PET",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/YC-0_PET_5070/nifti/YC103_PiB_5070.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/YC-0_PET_5070/nifti/YC103_PiB_5070.nii",
+    "sha256": "9fc951992bfc55dc04a7b6bfbe6e8812d22a3a7f7663410545cca0c708b048af",
+    "original_sha256": "9fc951992bfc55dc04a7b6bfbe6e8812d22a3a7f7663410545cca0c708b048af",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "YC104",
+    "modality": "MR",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/YC-0_MR/nifti/YC104_MR.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/YC-0_MR/nifti/YC104_MR.nii",
+    "sha256": "7e4a8ca8b42e4d078b407c608eb343755896027f19f5f5902be5f3c490e46217",
+    "original_sha256": "7e4a8ca8b42e4d078b407c608eb343755896027f19f5f5902be5f3c490e46217",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "YC104",
+    "modality": "PET",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/YC-0_PET_5070/nifti/YC104_PiB_5070.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/YC-0_PET_5070/nifti/YC104_PiB_5070.nii",
+    "sha256": "dcfcbbf2ee0a3926d1364d1e997c877f8d84b021fc3282bde0419a59966afadc",
+    "original_sha256": "dcfcbbf2ee0a3926d1364d1e997c877f8d84b021fc3282bde0419a59966afadc",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "YC105",
+    "modality": "MR",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/YC-0_MR/nifti/YC105_MR.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/YC-0_MR/nifti/YC105_MR.nii",
+    "sha256": "0e71f552c2a8c953cf9c771a81918121203321df3d3a41260600fd74e8b7d44b",
+    "original_sha256": "0e71f552c2a8c953cf9c771a81918121203321df3d3a41260600fd74e8b7d44b",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "YC105",
+    "modality": "PET",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/YC-0_PET_5070/nifti/YC105_PiB_5070.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/YC-0_PET_5070/nifti/YC105_PiB_5070.nii",
+    "sha256": "b8f5f3da023c6591567f77caba91e1a599086e8733e3f1da4c73741e04a374fd",
+    "original_sha256": "b8f5f3da023c6591567f77caba91e1a599086e8733e3f1da4c73741e04a374fd",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "YC106",
+    "modality": "MR",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/YC-0_MR/nifti/YC106_MR.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/YC-0_MR/nifti/YC106_MR.nii",
+    "sha256": "9bafc5ea9cccf887eed692a646cedaf02868eb5e949b014d74a1e27c720f8b38",
+    "original_sha256": "9bafc5ea9cccf887eed692a646cedaf02868eb5e949b014d74a1e27c720f8b38",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "YC106",
+    "modality": "PET",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/YC-0_PET_5070/nifti/YC106_PiB_5070.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/YC-0_PET_5070/nifti/YC106_PiB_5070.nii",
+    "sha256": "da7dd1809bd5bf11bb0fdbb1c431b53b28ca72551e7fd618a01ed06533b30c40",
+    "original_sha256": "da7dd1809bd5bf11bb0fdbb1c431b53b28ca72551e7fd618a01ed06533b30c40",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "YC107",
+    "modality": "MR",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/YC-0_MR/nifti/YC107_MR.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/YC-0_MR/nifti/YC107_MR.nii",
+    "sha256": "1c6ad4ba7c6868bd91d264b22bdfa07533c860cd0fa1f78efcea1735a06cc5c5",
+    "original_sha256": "1c6ad4ba7c6868bd91d264b22bdfa07533c860cd0fa1f78efcea1735a06cc5c5",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "YC107",
+    "modality": "PET",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/YC-0_PET_5070/nifti/YC107_PiB_5070.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/YC-0_PET_5070/nifti/YC107_PiB_5070.nii",
+    "sha256": "74a8c5dbf7cb335f32ab340c7ec3d5b67bcc35e53e0fa83178c59b73bc0eeed6",
+    "original_sha256": "74a8c5dbf7cb335f32ab340c7ec3d5b67bcc35e53e0fa83178c59b73bc0eeed6",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "YC108",
+    "modality": "MR",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/YC-0_MR/nifti/YC108_MR.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/YC-0_MR/nifti/YC108_MR.nii",
+    "sha256": "f44f5ad9ec93f950014b402e8a70f1fc865c534a756cf54526132e494983a817",
+    "original_sha256": "f44f5ad9ec93f950014b402e8a70f1fc865c534a756cf54526132e494983a817",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "YC108",
+    "modality": "PET",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/YC-0_PET_5070/nifti/YC108_PiB_5070.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/YC-0_PET_5070/nifti/YC108_PiB_5070.nii",
+    "sha256": "4f80d590196b094dd0920a809e3b729a12bdc8e85e74b5089402e9defc3adaba",
+    "original_sha256": "4f80d590196b094dd0920a809e3b729a12bdc8e85e74b5089402e9defc3adaba",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "YC109",
+    "modality": "MR",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/YC-0_MR/nifti/YC109_MR.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/YC-0_MR/nifti/YC109_MR.nii",
+    "sha256": "6fc20c6c62e7e1e079ddd2e58ecb781323f417c9e906f29aa4f24a624d355515",
+    "original_sha256": "6fc20c6c62e7e1e079ddd2e58ecb781323f417c9e906f29aa4f24a624d355515",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "YC109",
+    "modality": "PET",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/YC-0_PET_5070/nifti/YC109_PiB_5070.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/YC-0_PET_5070/nifti/YC109_PiB_5070.nii",
+    "sha256": "59530c982115cfea9daf1ed709a45e305b07c998844b5aa814ad49f8b6ee4217",
+    "original_sha256": "59530c982115cfea9daf1ed709a45e305b07c998844b5aa814ad49f8b6ee4217",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "YC110",
+    "modality": "MR",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/YC-0_MR/nifti/YC110_MR.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/YC-0_MR/nifti/YC110_MR.nii",
+    "sha256": "74dd53ad8f54e0596cc5de55e794586e9765036f4f6bbc1f2f574dd9f5ac5ffa",
+    "original_sha256": "74dd53ad8f54e0596cc5de55e794586e9765036f4f6bbc1f2f574dd9f5ac5ffa",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "YC110",
+    "modality": "PET",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/YC-0_PET_5070/nifti/YC110_PiB_5070.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/YC-0_PET_5070/nifti/YC110_PiB_5070.nii",
+    "sha256": "b230532b498f314f5af9a7c5557b16c52a5002fbf174f055a309ea5fb52052db",
+    "original_sha256": "b230532b498f314f5af9a7c5557b16c52a5002fbf174f055a309ea5fb52052db",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "YC111",
+    "modality": "MR",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/YC-0_MR/nifti/YC111_MR.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/YC-0_MR/nifti/YC111_MR.nii",
+    "sha256": "c69aa1eee338ae5f1201d698c821632588a7993c49a529b7a984804437063678",
+    "original_sha256": "c69aa1eee338ae5f1201d698c821632588a7993c49a529b7a984804437063678",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "YC111",
+    "modality": "PET",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/YC-0_PET_5070/nifti/YC111_PiB_5070.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/YC-0_PET_5070/nifti/YC111_PiB_5070.nii",
+    "sha256": "2d4cbb579e36e9cafff18d3f36ded9106643565322153f0c685f225196018c4d",
+    "original_sha256": "2d4cbb579e36e9cafff18d3f36ded9106643565322153f0c685f225196018c4d",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "YC112",
+    "modality": "MR",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/YC-0_MR/nifti/YC112_MR.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/YC-0_MR/nifti/YC112_MR.nii",
+    "sha256": "8cdaa73bfbca3e01d98f4f1c33cf36ca7286459b653f6cbb7bbdea4a437f05de",
+    "original_sha256": "8cdaa73bfbca3e01d98f4f1c33cf36ca7286459b653f6cbb7bbdea4a437f05de",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "YC112",
+    "modality": "PET",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/YC-0_PET_5070/nifti/YC112_PiB_5070.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/YC-0_PET_5070/nifti/YC112_PiB_5070.nii",
+    "sha256": "ed74057c201f31e70746ce87ec3788854e1f557b6fccfa29b68c964b354b5be0",
+    "original_sha256": "ed74057c201f31e70746ce87ec3788854e1f557b6fccfa29b68c964b354b5be0",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "YC113",
+    "modality": "MR",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/YC-0_MR/nifti/YC113_MR.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/YC-0_MR/nifti/YC113_MR.nii",
+    "sha256": "4192522327733466e9c49a3a15c421b42e643624003af4f87bfae501f84ccdce",
+    "original_sha256": "4192522327733466e9c49a3a15c421b42e643624003af4f87bfae501f84ccdce",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "YC113",
+    "modality": "PET",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/YC-0_PET_5070/nifti/YC113_PiB_5070.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/YC-0_PET_5070/nifti/YC113_PiB_5070.nii",
+    "sha256": "5c2cfc1bf816e68db920ef8f82de8f9520f89820ab3bb8a75f5def89d9c46879",
+    "original_sha256": "5c2cfc1bf816e68db920ef8f82de8f9520f89820ab3bb8a75f5def89d9c46879",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "YC114",
+    "modality": "MR",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/YC-0_MR/nifti/YC114_MR.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/YC-0_MR/nifti/YC114_MR.nii",
+    "sha256": "eb9500f0d880b7ee065b092f18c15905967f09cb85de30ad3b91282a4533dfc7",
+    "original_sha256": "eb9500f0d880b7ee065b092f18c15905967f09cb85de30ad3b91282a4533dfc7",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "YC114",
+    "modality": "PET",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/YC-0_PET_5070/nifti/YC114_PiB_5070.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/YC-0_PET_5070/nifti/YC114_PiB_5070.nii",
+    "sha256": "0780370110ce6f13d5c67986416f744ac76a99fae068a9ef048b738386565f61",
+    "original_sha256": "0780370110ce6f13d5c67986416f744ac76a99fae068a9ef048b738386565f61",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "YC115",
+    "modality": "MR",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/YC-0_MR/nifti/YC115_MR.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/YC-0_MR/nifti/YC115_MR.nii",
+    "sha256": "aee2faf15cb3d6cf8e97afeb51589290ee6d39531d047fa90564606dcbe74b3f",
+    "original_sha256": "aee2faf15cb3d6cf8e97afeb51589290ee6d39531d047fa90564606dcbe74b3f",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "YC115",
+    "modality": "PET",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/YC-0_PET_5070/nifti/YC115_PiB_5070.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/YC-0_PET_5070/nifti/YC115_PiB_5070.nii",
+    "sha256": "6d234176f6eb65c328d6ac69f4e704bb713841757aa9bf06306cb24adf176cf9",
+    "original_sha256": "6d234176f6eb65c328d6ac69f4e704bb713841757aa9bf06306cb24adf176cf9",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "YC116",
+    "modality": "MR",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/YC-0_MR/nifti/YC116_MR.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/YC-0_MR/nifti/YC116_MR.nii",
+    "sha256": "dff0329b328d951a7c32e18fabe841a87e134a63427cf60006663034dfeae487",
+    "original_sha256": "dff0329b328d951a7c32e18fabe841a87e134a63427cf60006663034dfeae487",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "YC116",
+    "modality": "PET",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/YC-0_PET_5070/nifti/YC116_PiB_5070.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/YC-0_PET_5070/nifti/YC116_PiB_5070.nii",
+    "sha256": "013d2745bdaf1eecf6500c57095b40c26911a30556838de0c4dbf5a4e6162ba2",
+    "original_sha256": "013d2745bdaf1eecf6500c57095b40c26911a30556838de0c4dbf5a4e6162ba2",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "YC117",
+    "modality": "MR",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/YC-0_MR/nifti/YC117_MR.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/YC-0_MR/nifti/YC117_MR.nii",
+    "sha256": "17b744407dc17706b1a9f69bda253dc15a68a4f3d408068f46c3e2cd10d45366",
+    "original_sha256": "17b744407dc17706b1a9f69bda253dc15a68a4f3d408068f46c3e2cd10d45366",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "YC117",
+    "modality": "PET",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/YC-0_PET_5070/nifti/YC117_PiB_5070.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/YC-0_PET_5070/nifti/YC117_PiB_5070.nii",
+    "sha256": "df39b27116dbb93d2aed720307f328318048d4dbeb55a0c049ec85d1218109e5",
+    "original_sha256": "df39b27116dbb93d2aed720307f328318048d4dbeb55a0c049ec85d1218109e5",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "YC118",
+    "modality": "MR",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/YC-0_MR/nifti/YC118_MR.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/YC-0_MR/nifti/YC118_MR.nii",
+    "sha256": "eada5db16fe517e83bacf18038c363fba12b86d10a9bb53cfac5f4e64d66598d",
+    "original_sha256": "eada5db16fe517e83bacf18038c363fba12b86d10a9bb53cfac5f4e64d66598d",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "YC118",
+    "modality": "PET",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/YC-0_PET_5070/nifti/YC118_PiB_5070.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/YC-0_PET_5070/nifti/YC118_PiB_5070.nii",
+    "sha256": "0c41559055f8daa27f05955e5090fa78b433f23aa992b9eaa2feac96232f3564",
+    "original_sha256": "0c41559055f8daa27f05955e5090fa78b433f23aa992b9eaa2feac96232f3564",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "YC119",
+    "modality": "MR",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/YC-0_MR/nifti/YC119_MR.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/YC-0_MR/nifti/YC119_MR.nii",
+    "sha256": "818dbbb9f7245b936784ed3410849789909128b42179519ead13a93b5ae3efd8",
+    "original_sha256": "818dbbb9f7245b936784ed3410849789909128b42179519ead13a93b5ae3efd8",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "YC119",
+    "modality": "PET",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/YC-0_PET_5070/nifti/YC119_PiB_5070.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/YC-0_PET_5070/nifti/YC119_PiB_5070.nii",
+    "sha256": "507703727ca026ebbc8acd586865a178efea584e75cea43fc64725790f79cc6a",
+    "original_sha256": "507703727ca026ebbc8acd586865a178efea584e75cea43fc64725790f79cc6a",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "YC120",
+    "modality": "MR",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/YC-0_MR/nifti/YC120_MR.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/YC-0_MR/nifti/YC120_MR.nii",
+    "sha256": "bbdfc45c6a436fe02f7cf84b65c2928b401e4f50914258a6a2b2cbcb99df6c9f",
+    "original_sha256": "bbdfc45c6a436fe02f7cf84b65c2928b401e4f50914258a6a2b2cbcb99df6c9f",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "YC120",
+    "modality": "PET",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/YC-0_PET_5070/nifti/YC120_PiB_5070.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/YC-0_PET_5070/nifti/YC120_PiB_5070.nii",
+    "sha256": "4efd939793091f747058c71493d82da95c3f3be8402b4323438daabab53e57e5",
+    "original_sha256": "4efd939793091f747058c71493d82da95c3f3be8402b4323438daabab53e57e5",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "YC121",
+    "modality": "MR",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/YC-0_MR/nifti/YC121_MR.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/YC-0_MR/nifti/YC121_MR.nii",
+    "sha256": "e8aa35f8e073224939892f918ebda13dc39b49fb1564ffcf6d5a7224cfd593f2",
+    "original_sha256": "e8aa35f8e073224939892f918ebda13dc39b49fb1564ffcf6d5a7224cfd593f2",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "YC121",
+    "modality": "PET",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/YC-0_PET_5070/nifti/YC121_PiB_5070.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/YC-0_PET_5070/nifti/YC121_PiB_5070.nii",
+    "sha256": "964fce16ade5b91194c9471ef84e0bbcfc643d6277386f89d10b9fb9eb1dee0a",
+    "original_sha256": "964fce16ade5b91194c9471ef84e0bbcfc643d6277386f89d10b9fb9eb1dee0a",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "YC122",
+    "modality": "MR",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/YC-0_MR/nifti/YC122_MR.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/YC-0_MR/nifti/YC122_MR.nii",
+    "sha256": "305c1bc93b0e71bf46560539b808041404118dcd33833355f9aae3cf27fef0c7",
+    "original_sha256": "305c1bc93b0e71bf46560539b808041404118dcd33833355f9aae3cf27fef0c7",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "YC122",
+    "modality": "PET",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/YC-0_PET_5070/nifti/YC122_PiB_5070.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/YC-0_PET_5070/nifti/YC122_PiB_5070.nii",
+    "sha256": "942060524b631b8a7ea82fc052916d7e409be73d5e8beb89c11c4ea46a522e98",
+    "original_sha256": "942060524b631b8a7ea82fc052916d7e409be73d5e8beb89c11c4ea46a522e98",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "YC123",
+    "modality": "MR",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/YC-0_MR/nifti/YC123_MR.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/YC-0_MR/nifti/YC123_MR.nii",
+    "sha256": "cd97ae99a398b93374c1687fe6d20d8d2655d1bee104fe67fb0037ba6f5a8935",
+    "original_sha256": "cd97ae99a398b93374c1687fe6d20d8d2655d1bee104fe67fb0037ba6f5a8935",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "YC123",
+    "modality": "PET",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/YC-0_PET_5070/nifti/YC123_PiB_5070.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/YC-0_PET_5070/nifti/YC123_PiB_5070.nii",
+    "sha256": "cfc9e61202ece63078746437e9bb4a9a7b91d6d0cfe98067ac5b4a75d289cdad",
+    "original_sha256": "cfc9e61202ece63078746437e9bb4a9a7b91d6d0cfe98067ac5b4a75d289cdad",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "YC124",
+    "modality": "MR",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/YC-0_MR/nifti/YC124_MR.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/YC-0_MR/nifti/YC124_MR.nii",
+    "sha256": "bacce5811108323275dbb29f3f1133690257daa33643a276e590297ab7ae6738",
+    "original_sha256": "bacce5811108323275dbb29f3f1133690257daa33643a276e590297ab7ae6738",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "YC124",
+    "modality": "PET",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/YC-0_PET_5070/nifti/YC124_PiB_5070.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/YC-0_PET_5070/nifti/YC124_PiB_5070.nii",
+    "sha256": "5d880dac8caffe5c48740c5c20e2f4c2e3e90580d08c3f993b6c3fea054ad806",
+    "original_sha256": "5d880dac8caffe5c48740c5c20e2f4c2e3e90580d08c3f993b6c3fea054ad806",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "YC125",
+    "modality": "MR",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/YC-0_MR/nifti/YC125_MR.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/YC-0_MR/nifti/YC125_MR.nii",
+    "sha256": "ae044d6fafa9cd8bb940623c7fe60e01ec21a353c05ac9a226412124d5a454e8",
+    "original_sha256": "ae044d6fafa9cd8bb940623c7fe60e01ec21a353c05ac9a226412124d5a454e8",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "YC125",
+    "modality": "PET",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/YC-0_PET_5070/nifti/YC125_PiB_5070.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/YC-0_PET_5070/nifti/YC125_PiB_5070.nii",
+    "sha256": "f8282fc147cddb8f23f098ebc808f24771cfe93b2b2c0830b787059d283056db",
+    "original_sha256": "f8282fc147cddb8f23f098ebc808f24771cfe93b2b2c0830b787059d283056db",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "YC126",
+    "modality": "MR",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/YC-0_MR/nifti/YC126_MR.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/YC-0_MR/nifti/YC126_MR.nii",
+    "sha256": "79bddd728316ea8d69ced28f2517be4752d854da19ca2cb0e1a8a7e9e4cd9c1e",
+    "original_sha256": "79bddd728316ea8d69ced28f2517be4752d854da19ca2cb0e1a8a7e9e4cd9c1e",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "YC126",
+    "modality": "PET",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/YC-0_PET_5070/nifti/YC126_PiB_5070.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/YC-0_PET_5070/nifti/YC126_PiB_5070.nii",
+    "sha256": "0dce4371dde849f235122d23535cfdeb1b07764dc38185152a7fb36fafbc03aa",
+    "original_sha256": "0dce4371dde849f235122d23535cfdeb1b07764dc38185152a7fb36fafbc03aa",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "YC127",
+    "modality": "MR",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/YC-0_MR/nifti/YC127_MR.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/YC-0_MR/nifti/YC127_MR.nii",
+    "sha256": "2146deffaa57a2403a5231424ab9bb619dd26e939a69eebcaa1355b8034fc5f1",
+    "original_sha256": "2146deffaa57a2403a5231424ab9bb619dd26e939a69eebcaa1355b8034fc5f1",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "YC127",
+    "modality": "PET",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/YC-0_PET_5070/nifti/YC127_PiB_5070.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/YC-0_PET_5070/nifti/YC127_PiB_5070.nii",
+    "sha256": "dbe3de7779d1328016e9e5cb323b02cdd44ec5c8b391ad8f8623f37c3ccf91da",
+    "original_sha256": "dbe3de7779d1328016e9e5cb323b02cdd44ec5c8b391ad8f8623f37c3ccf91da",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "YC128",
+    "modality": "MR",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/YC-0_MR/nifti/YC128_MR.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/YC-0_MR/nifti/YC128_MR.nii",
+    "sha256": "8af8cb3358abb386d4c904e4dd71016f4d3058f4503cb655d4dbe5c9ccbfcaf7",
+    "original_sha256": "8af8cb3358abb386d4c904e4dd71016f4d3058f4503cb655d4dbe5c9ccbfcaf7",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "YC128",
+    "modality": "PET",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/YC-0_PET_5070/nifti/YC128_PiB_5070.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/YC-0_PET_5070/nifti/YC128_PiB_5070.nii",
+    "sha256": "6ac37c9c5fa046cbd3a5c5269abc1b91043a940d12108fcba3a84d72d97b3612",
+    "original_sha256": "6ac37c9c5fa046cbd3a5c5269abc1b91043a940d12108fcba3a84d72d97b3612",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "YC129",
+    "modality": "MR",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/YC-0_MR/nifti/YC129_MR.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/YC-0_MR/nifti/YC129_MR.nii",
+    "sha256": "ae631dbbd7b29b35dffa6bf2c61ccb65ff573f27c031b403cacda516b9538a70",
+    "original_sha256": "ae631dbbd7b29b35dffa6bf2c61ccb65ff573f27c031b403cacda516b9538a70",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "YC129",
+    "modality": "PET",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/YC-0_PET_5070/nifti/YC129_PiB_5070.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/YC-0_PET_5070/nifti/YC129_PiB_5070.nii",
+    "sha256": "0440b35c7f208889d6a9ab7763ea9c0e04b0ac7c6890510174ffa9cd169e3a35",
+    "original_sha256": "0440b35c7f208889d6a9ab7763ea9c0e04b0ac7c6890510174ffa9cd169e3a35",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "YC130",
+    "modality": "MR",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/YC-0_MR/nifti/YC130_MR.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/YC-0_MR/nifti/YC130_MR.nii",
+    "sha256": "a36984da10b1afa4e7edcc112d213a3bcd1d035d9c0a4e9cea9299572d156d25",
+    "original_sha256": "a36984da10b1afa4e7edcc112d213a3bcd1d035d9c0a4e9cea9299572d156d25",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "YC130",
+    "modality": "PET",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/YC-0_PET_5070/nifti/YC130_PiB_5070.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/YC-0_PET_5070/nifti/YC130_PiB_5070.nii",
+    "sha256": "dd513807bbb6943efc9d44427f87045f52ed8fd7144db4356674eb62c9c80c13",
+    "original_sha256": "dd513807bbb6943efc9d44427f87045f52ed8fd7144db4356674eb62c9c80c13",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "YC131",
+    "modality": "MR",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/YC-0_MR/nifti/YC131_MR.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/YC-0_MR/nifti/YC131_MR.nii",
+    "sha256": "fe2938cc834711bbebeed154a6d5794cb75de80ddf9c1d8534f7ef7d1bca4aa3",
+    "original_sha256": "fe2938cc834711bbebeed154a6d5794cb75de80ddf9c1d8534f7ef7d1bca4aa3",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "YC131",
+    "modality": "PET",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/YC-0_PET_5070/nifti/YC131_PiB_5070.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/YC-0_PET_5070/nifti/YC131_PiB_5070.nii",
+    "sha256": "b078ede52af62b585592aa6300a92e176dbbc8a587803d6d6cd2f9169c93af59",
+    "original_sha256": "b078ede52af62b585592aa6300a92e176dbbc8a587803d6d6cd2f9169c93af59",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "YC132",
+    "modality": "MR",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/YC-0_MR/nifti/YC132_MR.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/YC-0_MR/nifti/YC132_MR.nii",
+    "sha256": "e1f7b12f4f12cc8b88115d020793d554415a3af32fe53d0d4eb42b8a406239c0",
+    "original_sha256": "e1f7b12f4f12cc8b88115d020793d554415a3af32fe53d0d4eb42b8a406239c0",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "YC132",
+    "modality": "PET",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/YC-0_PET_5070/nifti/YC132_PiB_5070.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/YC-0_PET_5070/nifti/YC132_PiB_5070.nii",
+    "sha256": "104c5ed1a2a1b244027477a0ba201878f8d53aeac9f5728c6df4d52bb509fefe",
+    "original_sha256": "104c5ed1a2a1b244027477a0ba201878f8d53aeac9f5728c6df4d52bb509fefe",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "YC133",
+    "modality": "MR",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/YC-0_MR/nifti/YC133_MR.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/YC-0_MR/nifti/YC133_MR.nii",
+    "sha256": "c511867afb8f184608df7cba6f1704b7a1657d85cc94d7c2f0e89a7ddbf836ac",
+    "original_sha256": "c511867afb8f184608df7cba6f1704b7a1657d85cc94d7c2f0e89a7ddbf836ac",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "YC133",
+    "modality": "PET",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/YC-0_PET_5070/nifti/YC133_PiB_5070.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/YC-0_PET_5070/nifti/YC133_PiB_5070.nii",
+    "sha256": "ed5cbc56fd918571f1007f0e0f5530472ff28c542356896138cb08ee406bad98",
+    "original_sha256": "ed5cbc56fd918571f1007f0e0f5530472ff28c542356896138cb08ee406bad98",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "YC134",
+    "modality": "MR",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/YC-0_MR/nifti/YC134_MR.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/YC-0_MR/nifti/YC134_MR.nii",
+    "sha256": "2405ee0228d3e3b019570a5199c0da8a500c28df2ad002e413b316fedb28e038",
+    "original_sha256": "2405ee0228d3e3b019570a5199c0da8a500c28df2ad002e413b316fedb28e038",
+    "verification": "identical_to_original"
+  },
+  {
+    "subject": "YC134",
+    "modality": "PET",
+    "path": "<WORKSPACE>/outputs/full79_repaired_rerun/gaain/YC-0_PET_5070/nifti/YC134_PiB_5070.nii",
+    "resolved_path": "<HOME>/Documents/clode/gaain/YC-0_PET_5070/nifti/YC134_PiB_5070.nii",
+    "sha256": "cccd6ce9a9542c6ee4f96a1b942424cafdd75544825c204e2384361689498242",
+    "original_sha256": "cccd6ce9a9542c6ee4f96a1b942424cafdd75544825c204e2384361689498242",
+    "verification": "identical_to_original"
+  }
+]

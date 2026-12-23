@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite both the software and the article below."
+title: "Tissue-replacement atrophy phantom for amyloid PET Centiloid bias simulation"
+version: 1.0.0
+date-released: 2027-01-XX
+license: BSD-3-Clause
+repository-code: "https://github.com/masaya-suda/centiloid-atrophy-phantom"
+doi: 10.5281/zenodo.XXXXXXX
+authors:
+  - family-names: Suda
+    given-names: Masaya
+    orcid: "https://orcid.org/0009-0009-1979-609X"
+    affiliation: "Ibaraki Prefectural University of Health Sciences"
+keywords:
+  - amyloid PET
+  - Centiloid
+  - partial-volume effect
+  - brain atrophy
+  - digital phantom
+  - BrainWeb
+preferred-citation:
+  type: article
+  title: "Atrophy-related partial-volume bias in amyloid PET Centiloid quantification: a tissue-replacement digital phantom study across four tracers"
+  authors:
+    - family-names: Suda
+      given-names: Masaya
+      orcid: "https://orcid.org/0009-0009-1979-609X"
+    - family-names: Sohara
+      given-names: Koji
+    - family-names: Sekine
+      given-names: Tetsuro
+    - family-names: Nosaka
+      given-names: Hiroki
+    - family-names: Nakamura
+      given-names: Minami
+    - family-names: Matsuda
+      given-names: Hiroshi
+    - family-names: Kumita
+      given-names: Shinichiro
+  journal: "Annals of Nuclear Medicine"
+  year: 2027
+  status: submitted

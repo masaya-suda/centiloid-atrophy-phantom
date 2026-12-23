@@ -1,0 +1,16 @@
+pattern,ctx_loss,front,post,temp,other
+uniform,10,12.8,10.4,6.7,7.1
+uniform,15,18.6,15.6,10.8,11.0
+uniform,20,24.2,20.9,15.4,14.9
+posterior,10,7.2,22.7,6.7,1.9
+posterior,15,7.2,42.1,6.7,2.6
+posterior,20,7.2,61.3,6.7,3.6
+posteriorhalf,10,8.5,18.6,6.7,4.8
+posteriorhalf,15,12.6,28.9,8.7,7.5
+posteriorhalf,20,16.7,37.7,12.5,10.5
+concordant,10,15.0,12.4,6.7,0.0
+concordant,15,23.2,20.0,6.7,0.0
+concordant,20,31.2,27.9,6.7,0.0
+discordant,10,7.2,8.5,13.9,13.8
+discordant,15,7.2,8.5,29.4,25.3
+discordant,20,7.2,8.5,44.6,37.1

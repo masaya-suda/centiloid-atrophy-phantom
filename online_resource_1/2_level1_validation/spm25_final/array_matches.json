@@ -1,0 +1,58 @@
+[
+  {
+    "subject": "AD04",
+    "dicom_to_original_intensity_scale": 999.9653576455358,
+    "pearson_r": 0.9999999990967556,
+    "max_error_relative_to_max_original": 3.4671195442705985e-05,
+    "axis_mapping": "DICOM-converted j = 257 - original j; x and z unchanged"
+  },
+  {
+    "subject": "AD10",
+    "dicom_to_original_intensity_scale": 999.9638104851406,
+    "pearson_r": 0.9999999989932032,
+    "max_error_relative_to_max_original": 3.617161145390274e-05,
+    "axis_mapping": "DICOM-converted j = 257 - original j; x and z unchanged"
+  },
+  {
+    "subject": "AD23",
+    "dicom_to_original_intensity_scale": 999.9601452128902,
+    "pearson_r": 0.9999999987497551,
+    "max_error_relative_to_max_original": 3.640428577837986e-05,
+    "axis_mapping": "DICOM-converted j = 257 - original j; x and z unchanged"
+  },
+  {
+    "subject": "AD27",
+    "dicom_to_original_intensity_scale": 999.9599197891235,
+    "pearson_r": 0.9999999987741437,
+    "max_error_relative_to_max_original": 4.007373892187149e-05,
+    "axis_mapping": "DICOM-converted j = 257 - original j; x and z unchanged"
+  },
+  {
+    "subject": "AD35",
+    "dicom_to_original_intensity_scale": 999.9498807392837,
+    "pearson_r": 0.9999999978153555,
+    "max_error_relative_to_max_original": 5.017571560904299e-05,
+    "axis_mapping": "DICOM-converted j = 257 - original j; x and z unchanged"
+  },
+  {
+    "subject": "AD37",
+    "dicom_to_original_intensity_scale": 999.9626618659627,
+    "pearson_r": 0.9999999988891334,
+    "max_error_relative_to_max_original": 3.741759349032523e-05,
+    "axis_mapping": "DICOM-converted j = 257 - original j; x and z unchanged"
+  },
+  {
+    "subject": "AD41",
+    "dicom_to_original_intensity_scale": 999.9604122622701,
+    "pearson_r": 0.9999999986962081,
+    "max_error_relative_to_max_original": 3.9547747986071884e-05,
+    "axis_mapping": "DICOM-converted j = 257 - original j; x and z unchanged"
+  },
+  {
+    "subject": "AD45",
+    "dicom_to_original_intensity_scale": 999.9644706905308,
+    "pearson_r": 0.999999998947681,
+    "max_error_relative_to_max_original": 3.5515247128859316e-05,
+    "axis_mapping": "DICOM-converted j = 257 - original j; x and z unchanged"
+  }
+]

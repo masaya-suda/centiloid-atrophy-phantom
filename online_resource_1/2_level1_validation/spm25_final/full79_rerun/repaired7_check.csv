@@ -1,0 +1,8 @@
+subject,SUVR_new,SUVR_reference,delta_SUVR,abs_delta_SUVR,delta_percent,abs_delta_percent,exact_match_at_csv_precision
+AD10,2.1834,2.1834,0.0000,0.0000,0,0,True
+AD23,2.0386,2.0386,0.0000,0.0000,0,0,True
+AD27,2.2432,2.2432,0.0000,0.0000,0,0,True
+AD35,1.9226,1.9226,0.0000,0.0000,0,0,True
+AD37,1.9686,1.9686,0.0000,0.0000,0,0,True
+AD41,1.6268,1.6268,0.0000,0.0000,0,0,True
+AD45,2.0786,2.0786,0.0000,0.0000,0,0,True

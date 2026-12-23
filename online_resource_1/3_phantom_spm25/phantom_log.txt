@@ -1,0 +1,167 @@
+PILOT_START 2026/10/30 14:15:53
+MATLAB 25.2.0.3042426 (R2025b) Update 1 SPM SPM25
+
+
+------------------------------------------------------------------------
+30-Oct-2026 14:16:06 - Running job #1
+------------------------------------------------------------------------
+30-Oct-2026 14:16:06 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             14:16:06 - 30/10/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<HOME>/Documents/clode/phantom_spm/work/F0/mr.nii,1');"><HOME>/Documents/clode/phantom_spm/work/F0/mr.nii,1</a>
+Completed                               :          14:16:37 - 30/10/2026
+30-Oct-2026 14:16:39 - Done    'Normalise: Estimate & Write'
+30-Oct-2026 14:16:39 - Done
+
+F0 done  35 s
+
+SPM25: spm_check_registration                      14:16:40 - 30/10/2026
+========================================================================
+Display <a href="matlab:spm_image('display','<HOME>/Documents/clode/phantom_spm/work/F0/wmr.nii,1');"><HOME>/Documents/clode/phantom_spm/work/F0/wmr.nii,1</a>
+ (<a href="matlab:spm_check_registration('<HOME>/Documents/clode/phantom_spm/work/F0/wmr.nii,1','/Applications/spm/canonical/avg152T1.nii,1');">all</a>)  <a href="matlab:spm_image('display','/Applications/spm/canonical/avg152T1.nii,1');">/Applications/spm/canonical/avg152T1.nii,1</a>
+PILOT_END 2026/10/30 14:16:41
+FULL_START 2026/10/30 14:17:27
+F0 already in CSV - skipped
+
+
+------------------------------------------------------------------------
+30-Oct-2026 14:17:38 - Running job #1
+------------------------------------------------------------------------
+30-Oct-2026 14:17:38 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             14:17:38 - 30/10/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<HOME>/Documents/clode/phantom_spm/work/F1/mr.nii,1');"><HOME>/Documents/clode/phantom_spm/work/F1/mr.nii,1</a>
+Completed                               :          14:18:08 - 30/10/2026
+30-Oct-2026 14:18:09 - Done    'Normalise: Estimate & Write'
+30-Oct-2026 14:18:09 - Done
+
+F1 done  33 s
+
+
+------------------------------------------------------------------------
+30-Oct-2026 14:18:11 - Running job #1
+------------------------------------------------------------------------
+30-Oct-2026 14:18:11 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             14:18:11 - 30/10/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<HOME>/Documents/clode/phantom_spm/work/F2/mr.nii,1');"><HOME>/Documents/clode/phantom_spm/work/F2/mr.nii,1</a>
+Completed                               :          14:18:41 - 30/10/2026
+30-Oct-2026 14:18:42 - Done    'Normalise: Estimate & Write'
+30-Oct-2026 14:18:42 - Done
+
+F2 done  32 s
+
+
+------------------------------------------------------------------------
+30-Oct-2026 14:18:43 - Running job #1
+------------------------------------------------------------------------
+30-Oct-2026 14:18:43 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             14:18:43 - 30/10/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<HOME>/Documents/clode/phantom_spm/work/F3/mr.nii,1');"><HOME>/Documents/clode/phantom_spm/work/F3/mr.nii,1</a>
+Completed                               :          14:19:14 - 30/10/2026
+30-Oct-2026 14:19:15 - Done    'Normalise: Estimate & Write'
+30-Oct-2026 14:19:15 - Done
+
+F3 done  34 s
+
+
+------------------------------------------------------------------------
+30-Oct-2026 14:19:17 - Running job #1
+------------------------------------------------------------------------
+30-Oct-2026 14:19:17 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             14:19:17 - 30/10/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<HOME>/Documents/clode/phantom_spm/work/F4/mr.nii,1');"><HOME>/Documents/clode/phantom_spm/work/F4/mr.nii,1</a>
+Completed                               :          14:19:47 - 30/10/2026
+30-Oct-2026 14:19:49 - Done    'Normalise: Estimate & Write'
+30-Oct-2026 14:19:49 - Done
+
+F4 done  33 s
+
+
+------------------------------------------------------------------------
+30-Oct-2026 14:19:50 - Running job #1
+------------------------------------------------------------------------
+30-Oct-2026 14:19:50 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             14:19:50 - 30/10/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<HOME>/Documents/clode/phantom_spm/work/C10/mr.nii,1');"><HOME>/Documents/clode/phantom_spm/work/C10/mr.nii,1</a>
+Completed                               :          14:20:19 - 30/10/2026
+30-Oct-2026 14:20:20 - Done    'Normalise: Estimate & Write'
+30-Oct-2026 14:20:20 - Done
+
+C10 done  31 s
+
+
+------------------------------------------------------------------------
+30-Oct-2026 14:20:21 - Running job #1
+------------------------------------------------------------------------
+30-Oct-2026 14:20:21 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             14:20:21 - 30/10/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<HOME>/Documents/clode/phantom_spm/work/C15/mr.nii,1');"><HOME>/Documents/clode/phantom_spm/work/C15/mr.nii,1</a>
+Completed                               :          14:20:51 - 30/10/2026
+30-Oct-2026 14:20:53 - Done    'Normalise: Estimate & Write'
+30-Oct-2026 14:20:53 - Done
+
+C15 done  33 s
+
+
+------------------------------------------------------------------------
+30-Oct-2026 14:20:54 - Running job #1
+------------------------------------------------------------------------
+30-Oct-2026 14:20:54 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             14:20:54 - 30/10/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<HOME>/Documents/clode/phantom_spm/work/C20/mr.nii,1');"><HOME>/Documents/clode/phantom_spm/work/C20/mr.nii,1</a>
+Completed                               :          14:21:24 - 30/10/2026
+30-Oct-2026 14:21:25 - Done    'Normalise: Estimate & Write'
+30-Oct-2026 14:21:25 - Done
+
+C20 done  32 s
+
+
+------------------------------------------------------------------------
+30-Oct-2026 14:21:26 - Running job #1
+------------------------------------------------------------------------
+30-Oct-2026 14:21:26 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             14:21:26 - 30/10/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<HOME>/Documents/clode/phantom_spm/work/F4_V25/mr.nii,1');"><HOME>/Documents/clode/phantom_spm/work/F4_V25/mr.nii,1</a>
+Completed                               :          14:21:56 - 30/10/2026
+30-Oct-2026 14:21:57 - Done    'Normalise: Estimate & Write'
+30-Oct-2026 14:21:57 - Done
+
+F4_V25 done  32 s
+
+
+------------------------------------------------------------------------
+30-Oct-2026 14:21:59 - Running job #1
+------------------------------------------------------------------------
+30-Oct-2026 14:21:59 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             14:21:59 - 30/10/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<HOME>/Documents/clode/phantom_spm/work/F4_V50/mr.nii,1');"><HOME>/Documents/clode/phantom_spm/work/F4_V50/mr.nii,1</a>
+Completed                               :          14:22:31 - 30/10/2026
+30-Oct-2026 14:22:33 - Done    'Normalise: Estimate & Write'
+30-Oct-2026 14:22:33 - Done
+
+F4_V50 done  35 s
+
+SPM25: spm_check_registration                      14:22:33 - 30/10/2026
+========================================================================
+Display <a href="matlab:spm_image('display','<HOME>/Documents/clode/phantom_spm/work/C20/wmr.nii,1');"><HOME>/Documents/clode/phantom_spm/work/C20/wmr.nii,1</a>
+ (<a href="matlab:spm_check_registration('<HOME>/Documents/clode/phantom_spm/work/C20/wmr.nii,1','/Applications/spm/canonical/avg152T1.nii,1');">all</a>)  <a href="matlab:spm_image('display','/Applications/spm/canonical/avg152T1.nii,1');">/Applications/spm/canonical/avg152T1.nii,1</a>
+FULL_SUCCESS rows=90
+FULL_END 2026/10/30 14:22:35
