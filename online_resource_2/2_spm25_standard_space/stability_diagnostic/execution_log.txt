@@ -1,0 +1,490 @@
+START_JST 2026-11-05 15:46:38 +0900
+ENVIRONMENT MATLAB R2025b Update 1 + SPM25 (25.01.02)
+MATLAB 25.2.0.3042426 (R2025b) Update 1
+
+
+------------------------------------------------------------------------
+05-Nov-2026 15:46:50 - Running job #1
+------------------------------------------------------------------------
+05-Nov-2026 15:46:50 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             15:46:50 - 05/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<HOME>/Analysis/multi_anatomy/spm_stability/noise/ref_C20/mr.nii,1');"><HOME>/Analysis/multi_anatomy/spm_stability/noise/ref_C20/mr.nii,1</a>
+Completed                               :          15:47:24 - 05/11/2026
+05-Nov-2026 15:47:24 - Done    'Normalise: Estimate & Write'
+05-Nov-2026 15:47:24 - Done
+
+<HOME>/Analysis/multi_anatomy/spm_stability/noise/ref_C20 done 35 s
+
+
+------------------------------------------------------------------------
+05-Nov-2026 15:47:25 - Running job #1
+------------------------------------------------------------------------
+05-Nov-2026 15:47:25 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             15:47:25 - 05/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<HOME>/Analysis/multi_anatomy/spm_stability/noise/ref_F0/mr.nii,1');"><HOME>/Analysis/multi_anatomy/spm_stability/noise/ref_F0/mr.nii,1</a>
+Completed                               :          15:47:59 - 05/11/2026
+05-Nov-2026 15:47:59 - Done    'Normalise: Estimate & Write'
+05-Nov-2026 15:47:59 - Done
+
+<HOME>/Analysis/multi_anatomy/spm_stability/noise/ref_F0 done 35 s
+
+
+------------------------------------------------------------------------
+05-Nov-2026 15:48:00 - Running job #1
+------------------------------------------------------------------------
+05-Nov-2026 15:48:00 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             15:48:00 - 05/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<HOME>/Analysis/multi_anatomy/spm_stability/noise/ref_F2/mr.nii,1');"><HOME>/Analysis/multi_anatomy/spm_stability/noise/ref_F2/mr.nii,1</a>
+Completed                               :          15:48:31 - 05/11/2026
+05-Nov-2026 15:48:32 - Done    'Normalise: Estimate & Write'
+05-Nov-2026 15:48:32 - Done
+
+<HOME>/Analysis/multi_anatomy/spm_stability/noise/ref_F2 done 33 s
+
+
+------------------------------------------------------------------------
+05-Nov-2026 15:48:33 - Running job #1
+------------------------------------------------------------------------
+05-Nov-2026 15:48:33 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             15:48:33 - 05/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<HOME>/Analysis/multi_anatomy/spm_stability/noise/ref_F4/mr.nii,1');"><HOME>/Analysis/multi_anatomy/spm_stability/noise/ref_F4/mr.nii,1</a>
+Completed                               :          15:49:04 - 05/11/2026
+05-Nov-2026 15:49:04 - Done    'Normalise: Estimate & Write'
+05-Nov-2026 15:49:04 - Done
+
+<HOME>/Analysis/multi_anatomy/spm_stability/noise/ref_F4 done 33 s
+
+
+------------------------------------------------------------------------
+05-Nov-2026 15:49:05 - Running job #1
+------------------------------------------------------------------------
+05-Nov-2026 15:49:05 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             15:49:05 - 05/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<HOME>/Analysis/multi_anatomy/spm_stability/noise/s04_C20/mr.nii,1');"><HOME>/Analysis/multi_anatomy/spm_stability/noise/s04_C20/mr.nii,1</a>
+Completed                               :          15:49:34 - 05/11/2026
+05-Nov-2026 15:49:35 - Done    'Normalise: Estimate & Write'
+05-Nov-2026 15:49:35 - Done
+
+<HOME>/Analysis/multi_anatomy/spm_stability/noise/s04_C20 done 30 s
+
+
+------------------------------------------------------------------------
+05-Nov-2026 15:49:35 - Running job #1
+------------------------------------------------------------------------
+05-Nov-2026 15:49:35 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             15:49:35 - 05/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<HOME>/Analysis/multi_anatomy/spm_stability/noise/s04_F0/mr.nii,1');"><HOME>/Analysis/multi_anatomy/spm_stability/noise/s04_F0/mr.nii,1</a>
+Completed                               :          15:50:04 - 05/11/2026
+05-Nov-2026 15:50:04 - Done    'Normalise: Estimate & Write'
+05-Nov-2026 15:50:04 - Done
+
+<HOME>/Analysis/multi_anatomy/spm_stability/noise/s04_F0 done 29 s
+
+
+------------------------------------------------------------------------
+05-Nov-2026 15:50:05 - Running job #1
+------------------------------------------------------------------------
+05-Nov-2026 15:50:05 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             15:50:05 - 05/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<HOME>/Analysis/multi_anatomy/spm_stability/noise/s04_F2/mr.nii,1');"><HOME>/Analysis/multi_anatomy/spm_stability/noise/s04_F2/mr.nii,1</a>
+Completed                               :          15:50:36 - 05/11/2026
+05-Nov-2026 15:50:36 - Done    'Normalise: Estimate & Write'
+05-Nov-2026 15:50:36 - Done
+
+<HOME>/Analysis/multi_anatomy/spm_stability/noise/s04_F2 done 32 s
+
+
+------------------------------------------------------------------------
+05-Nov-2026 15:50:37 - Running job #1
+------------------------------------------------------------------------
+05-Nov-2026 15:50:37 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             15:50:37 - 05/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<HOME>/Analysis/multi_anatomy/spm_stability/noise/s04_F4/mr.nii,1');"><HOME>/Analysis/multi_anatomy/spm_stability/noise/s04_F4/mr.nii,1</a>
+Completed                               :          15:51:07 - 05/11/2026
+05-Nov-2026 15:51:08 - Done    'Normalise: Estimate & Write'
+05-Nov-2026 15:51:08 - Done
+
+<HOME>/Analysis/multi_anatomy/spm_stability/noise/s04_F4 done 31 s
+
+
+------------------------------------------------------------------------
+05-Nov-2026 15:51:08 - Running job #1
+------------------------------------------------------------------------
+05-Nov-2026 15:51:08 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             15:51:08 - 05/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<HOME>/Analysis/multi_anatomy/spm_stability/noise/s18_C20/mr.nii,1');"><HOME>/Analysis/multi_anatomy/spm_stability/noise/s18_C20/mr.nii,1</a>
+Completed                               :          15:51:37 - 05/11/2026
+05-Nov-2026 15:51:37 - Done    'Normalise: Estimate & Write'
+05-Nov-2026 15:51:37 - Done
+
+<HOME>/Analysis/multi_anatomy/spm_stability/noise/s18_C20 done 30 s
+
+
+------------------------------------------------------------------------
+05-Nov-2026 15:51:38 - Running job #1
+------------------------------------------------------------------------
+05-Nov-2026 15:51:38 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             15:51:38 - 05/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<HOME>/Analysis/multi_anatomy/spm_stability/noise/s18_F0/mr.nii,1');"><HOME>/Analysis/multi_anatomy/spm_stability/noise/s18_F0/mr.nii,1</a>
+Completed                               :          15:52:08 - 05/11/2026
+05-Nov-2026 15:52:09 - Done    'Normalise: Estimate & Write'
+05-Nov-2026 15:52:09 - Done
+
+<HOME>/Analysis/multi_anatomy/spm_stability/noise/s18_F0 done 31 s
+
+
+------------------------------------------------------------------------
+05-Nov-2026 15:52:09 - Running job #1
+------------------------------------------------------------------------
+05-Nov-2026 15:52:09 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             15:52:09 - 05/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<HOME>/Analysis/multi_anatomy/spm_stability/noise/s18_F2/mr.nii,1');"><HOME>/Analysis/multi_anatomy/spm_stability/noise/s18_F2/mr.nii,1</a>
+Completed                               :          15:52:39 - 05/11/2026
+05-Nov-2026 15:52:40 - Done    'Normalise: Estimate & Write'
+05-Nov-2026 15:52:40 - Done
+
+<HOME>/Analysis/multi_anatomy/spm_stability/noise/s18_F2 done 31 s
+
+
+------------------------------------------------------------------------
+05-Nov-2026 15:52:41 - Running job #1
+------------------------------------------------------------------------
+05-Nov-2026 15:52:41 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             15:52:41 - 05/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<HOME>/Analysis/multi_anatomy/spm_stability/noise/s18_F4/mr.nii,1');"><HOME>/Analysis/multi_anatomy/spm_stability/noise/s18_F4/mr.nii,1</a>
+Completed                               :          15:53:10 - 05/11/2026
+05-Nov-2026 15:53:10 - Done    'Normalise: Estimate & Write'
+05-Nov-2026 15:53:10 - Done
+
+<HOME>/Analysis/multi_anatomy/spm_stability/noise/s18_F4 done 31 s
+
+
+------------------------------------------------------------------------
+05-Nov-2026 15:53:11 - Running job #1
+------------------------------------------------------------------------
+05-Nov-2026 15:53:11 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             15:53:11 - 05/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<HOME>/Analysis/multi_anatomy/spm_stability/orig_repeat/s04_F0/mr.nii,1');"><HOME>/Analysis/multi_anatomy/spm_stability/orig_repeat/s04_F0/mr.nii,1</a>
+Completed                               :          15:53:43 - 05/11/2026
+05-Nov-2026 15:53:44 - Done    'Normalise: Estimate & Write'
+05-Nov-2026 15:53:44 - Done
+
+<HOME>/Analysis/multi_anatomy/spm_stability/orig_repeat/s04_F0 done 33 s
+
+
+------------------------------------------------------------------------
+05-Nov-2026 15:53:45 - Running job #1
+------------------------------------------------------------------------
+05-Nov-2026 15:53:45 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             15:53:45 - 05/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<HOME>/Analysis/multi_anatomy/spm_stability/orig_repeat/s04_F2/mr.nii,1');"><HOME>/Analysis/multi_anatomy/spm_stability/orig_repeat/s04_F2/mr.nii,1</a>
+Completed                               :          15:54:19 - 05/11/2026
+05-Nov-2026 15:54:19 - Done    'Normalise: Estimate & Write'
+05-Nov-2026 15:54:19 - Done
+
+<HOME>/Analysis/multi_anatomy/spm_stability/orig_repeat/s04_F2 done 35 s
+
+
+------------------------------------------------------------------------
+05-Nov-2026 15:54:20 - Running job #1
+------------------------------------------------------------------------
+05-Nov-2026 15:54:20 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             15:54:20 - 05/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<HOME>/Analysis/multi_anatomy/spm_stability/strip/ref_C20/mr.nii,1');"><HOME>/Analysis/multi_anatomy/spm_stability/strip/ref_C20/mr.nii,1</a>
+Completed                               :          15:54:53 - 05/11/2026
+05-Nov-2026 15:54:54 - Done    'Normalise: Estimate & Write'
+05-Nov-2026 15:54:54 - Done
+
+<HOME>/Analysis/multi_anatomy/spm_stability/strip/ref_C20 done 35 s
+
+
+------------------------------------------------------------------------
+05-Nov-2026 15:54:54 - Running job #1
+------------------------------------------------------------------------
+05-Nov-2026 15:54:54 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             15:54:54 - 05/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<HOME>/Analysis/multi_anatomy/spm_stability/strip/ref_F0/mr.nii,1');"><HOME>/Analysis/multi_anatomy/spm_stability/strip/ref_F0/mr.nii,1</a>
+Completed                               :          15:55:22 - 05/11/2026
+05-Nov-2026 15:55:22 - Done    'Normalise: Estimate & Write'
+05-Nov-2026 15:55:22 - Done
+
+<HOME>/Analysis/multi_anatomy/spm_stability/strip/ref_F0 done 29 s
+
+
+------------------------------------------------------------------------
+05-Nov-2026 15:55:23 - Running job #1
+------------------------------------------------------------------------
+05-Nov-2026 15:55:23 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             15:55:23 - 05/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<HOME>/Analysis/multi_anatomy/spm_stability/strip/ref_F2/mr.nii,1');"><HOME>/Analysis/multi_anatomy/spm_stability/strip/ref_F2/mr.nii,1</a>
+Completed                               :          15:55:52 - 05/11/2026
+05-Nov-2026 15:55:53 - Done    'Normalise: Estimate & Write'
+05-Nov-2026 15:55:53 - Done
+
+<HOME>/Analysis/multi_anatomy/spm_stability/strip/ref_F2 done 30 s
+
+
+------------------------------------------------------------------------
+05-Nov-2026 15:55:53 - Running job #1
+------------------------------------------------------------------------
+05-Nov-2026 15:55:53 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             15:55:53 - 05/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<HOME>/Analysis/multi_anatomy/spm_stability/strip/ref_F4/mr.nii,1');"><HOME>/Analysis/multi_anatomy/spm_stability/strip/ref_F4/mr.nii,1</a>
+Completed                               :          15:56:21 - 05/11/2026
+05-Nov-2026 15:56:22 - Done    'Normalise: Estimate & Write'
+05-Nov-2026 15:56:22 - Done
+
+<HOME>/Analysis/multi_anatomy/spm_stability/strip/ref_F4 done 29 s
+
+
+------------------------------------------------------------------------
+05-Nov-2026 15:56:22 - Running job #1
+------------------------------------------------------------------------
+05-Nov-2026 15:56:22 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             15:56:22 - 05/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<HOME>/Analysis/multi_anatomy/spm_stability/strip/s04_C20/mr.nii,1');"><HOME>/Analysis/multi_anatomy/spm_stability/strip/s04_C20/mr.nii,1</a>
+[警告: 行列は特異行列、特異行列に近い、または正しくスケーリングされていません。結果は不正確になる可能性があります。RCOND = NaN.] 
+[> <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('spm_preproc8', '/Applications/spm/spm_preproc8.m', 594)" style="font-weight:bold">spm_preproc8</a> (<a href="matlab: opentoline('/Applications/spm/spm_preproc8.m',594,0)">行 594</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('spm_preproc_run>run_seg_multi', '/Applications/spm/spm_preproc_run.m', 100)" style="font-weight:bold">spm_preproc_run>run_seg_multi</a> (<a href="matlab: opentoline('/Applications/spm/spm_preproc_run.m',100,0)">行 100</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('spm_preproc_run>run_job', '/Applications/spm/spm_preproc_run.m', 58)" style="font-weight:bold">spm_preproc_run>run_job</a> (<a href="matlab: opentoline('/Applications/spm/spm_preproc_run.m',58,0)">行 58</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('spm_preproc_run', '/Applications/spm/spm_preproc_run.m', 38)" style="font-weight:bold">spm_preproc_run</a> (<a href="matlab: opentoline('/Applications/spm/spm_preproc_run.m',38,0)">行 38</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('spm_run_norm>normalise', '/Applications/spm/config/spm_run_norm.m', 71)" style="font-weight:bold">spm_run_norm>normalise</a> (<a href="matlab: opentoline('/Applications/spm/config/spm_run_norm.m',71,0)">行 71</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('spm_run_norm', '/Applications/spm/config/spm_run_norm.m', 22)" style="font-weight:bold">spm_run_norm</a> (<a href="matlab: opentoline('/Applications/spm/config/spm_run_norm.m',22,0)">行 22</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('cfg_run_cm', '/Applications/spm/matlabbatch/private/cfg_run_cm.m', 29)" style="font-weight:bold">cfg_run_cm</a> (<a href="matlab: opentoline('/Applications/spm/matlabbatch/private/cfg_run_cm.m',29,0)">行 29</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('cfg_util>local_runcj', '/Applications/spm/matlabbatch/cfg_util.m', 1717)" style="font-weight:bold">cfg_util>local_runcj</a> (<a href="matlab: opentoline('/Applications/spm/matlabbatch/cfg_util.m',1717,0)">行 1717</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('cfg_util', '/Applications/spm/matlabbatch/cfg_util.m', 972)" style="font-weight:bold">cfg_util</a> (<a href="matlab: opentoline('/Applications/spm/matlabbatch/cfg_util.m',972,0)">行 972</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('spm_jobman>fill_run_job', '/Applications/spm/spm_jobman.m', 479)" style="font-weight:bold">spm_jobman>fill_run_job</a> (<a href="matlab: opentoline('/Applications/spm/spm_jobman.m',479,0)">行 479</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('spm_jobman', '/Applications/spm/spm_jobman.m', 257)" style="font-weight:bold">spm_jobman</a> (<a href="matlab: opentoline('/Applications/spm/spm_jobman.m',257,0)">行 257</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('spm_stability_test', '<HOME>/Analysis/multi_anatomy/spm_stability/spm_stability_test.m', 31)" style="font-weight:bold">spm_stability_test</a> (<a href="matlab: opentoline('<HOME>/Analysis/multi_anatomy/spm_stability/spm_stability_test.m',31,0)">行 31</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('run_stability_diagnostic', '<WORKSPACE>/work/run_stability_diagnostic.m', 10)" style="font-weight:bold">run_stability_diagnostic</a> (<a href="matlab: opentoline('<WORKSPACE>/work/run_stability_diagnostic.m',10,0)">行 10</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('run', '/Applications/MATLAB_R2025b.app/toolbox/matlab/lang/run.m', 112)" style="font-weight:bold">run</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2025b.app/toolbox/matlab/lang/run.m',112,0)">行 112</a>) 内
+] 
+[警告: 行列は特異行列、特異行列に近い、または正しくスケーリングされていません。結果は不正確になる可能性があります。RCOND = NaN.] 
+[> <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('spm_preproc8', '/Applications/spm/spm_preproc8.m', 594)" style="font-weight:bold">spm_preproc8</a> (<a href="matlab: opentoline('/Applications/spm/spm_preproc8.m',594,0)">行 594</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('spm_preproc_run>run_seg_multi', '/Applications/spm/spm_preproc_run.m', 100)" style="font-weight:bold">spm_preproc_run>run_seg_multi</a> (<a href="matlab: opentoline('/Applications/spm/spm_preproc_run.m',100,0)">行 100</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('spm_preproc_run>run_job', '/Applications/spm/spm_preproc_run.m', 58)" style="font-weight:bold">spm_preproc_run>run_job</a> (<a href="matlab: opentoline('/Applications/spm/spm_preproc_run.m',58,0)">行 58</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('spm_preproc_run', '/Applications/spm/spm_preproc_run.m', 38)" style="font-weight:bold">spm_preproc_run</a> (<a href="matlab: opentoline('/Applications/spm/spm_preproc_run.m',38,0)">行 38</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('spm_run_norm>normalise', '/Applications/spm/config/spm_run_norm.m', 71)" style="font-weight:bold">spm_run_norm>normalise</a> (<a href="matlab: opentoline('/Applications/spm/config/spm_run_norm.m',71,0)">行 71</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('spm_run_norm', '/Applications/spm/config/spm_run_norm.m', 22)" style="font-weight:bold">spm_run_norm</a> (<a href="matlab: opentoline('/Applications/spm/config/spm_run_norm.m',22,0)">行 22</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('cfg_run_cm', '/Applications/spm/matlabbatch/private/cfg_run_cm.m', 29)" style="font-weight:bold">cfg_run_cm</a> (<a href="matlab: opentoline('/Applications/spm/matlabbatch/private/cfg_run_cm.m',29,0)">行 29</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('cfg_util>local_runcj', '/Applications/spm/matlabbatch/cfg_util.m', 1717)" style="font-weight:bold">cfg_util>local_runcj</a> (<a href="matlab: opentoline('/Applications/spm/matlabbatch/cfg_util.m',1717,0)">行 1717</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('cfg_util', '/Applications/spm/matlabbatch/cfg_util.m', 972)" style="font-weight:bold">cfg_util</a> (<a href="matlab: opentoline('/Applications/spm/matlabbatch/cfg_util.m',972,0)">行 972</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('spm_jobman>fill_run_job', '/Applications/spm/spm_jobman.m', 479)" style="font-weight:bold">spm_jobman>fill_run_job</a> (<a href="matlab: opentoline('/Applications/spm/spm_jobman.m',479,0)">行 479</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('spm_jobman', '/Applications/spm/spm_jobman.m', 257)" style="font-weight:bold">spm_jobman</a> (<a href="matlab: opentoline('/Applications/spm/spm_jobman.m',257,0)">行 257</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('spm_stability_test', '<HOME>/Analysis/multi_anatomy/spm_stability/spm_stability_test.m', 31)" style="font-weight:bold">spm_stability_test</a> (<a href="matlab: opentoline('<HOME>/Analysis/multi_anatomy/spm_stability/spm_stability_test.m',31,0)">行 31</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('run_stability_diagnostic', '<WORKSPACE>/work/run_stability_diagnostic.m', 10)" style="font-weight:bold">run_stability_diagnostic</a> (<a href="matlab: opentoline('<WORKSPACE>/work/run_stability_diagnostic.m',10,0)">行 10</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('run', '/Applications/MATLAB_R2025b.app/toolbox/matlab/lang/run.m', 112)" style="font-weight:bold">run</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2025b.app/toolbox/matlab/lang/run.m',112,0)">行 112</a>) 内
+] 
+[警告: 行列は特異行列、特異行列に近い、または正しくスケーリングされていません。結果は不正確になる可能性があります。RCOND = NaN.] 
+[> <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('spm_preproc8', '/Applications/spm/spm_preproc8.m', 594)" style="font-weight:bold">spm_preproc8</a> (<a href="matlab: opentoline('/Applications/spm/spm_preproc8.m',594,0)">行 594</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('spm_preproc_run>run_seg_multi', '/Applications/spm/spm_preproc_run.m', 100)" style="font-weight:bold">spm_preproc_run>run_seg_multi</a> (<a href="matlab: opentoline('/Applications/spm/spm_preproc_run.m',100,0)">行 100</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('spm_preproc_run>run_job', '/Applications/spm/spm_preproc_run.m', 58)" style="font-weight:bold">spm_preproc_run>run_job</a> (<a href="matlab: opentoline('/Applications/spm/spm_preproc_run.m',58,0)">行 58</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('spm_preproc_run', '/Applications/spm/spm_preproc_run.m', 38)" style="font-weight:bold">spm_preproc_run</a> (<a href="matlab: opentoline('/Applications/spm/spm_preproc_run.m',38,0)">行 38</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('spm_run_norm>normalise', '/Applications/spm/config/spm_run_norm.m', 71)" style="font-weight:bold">spm_run_norm>normalise</a> (<a href="matlab: opentoline('/Applications/spm/config/spm_run_norm.m',71,0)">行 71</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('spm_run_norm', '/Applications/spm/config/spm_run_norm.m', 22)" style="font-weight:bold">spm_run_norm</a> (<a href="matlab: opentoline('/Applications/spm/config/spm_run_norm.m',22,0)">行 22</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('cfg_run_cm', '/Applications/spm/matlabbatch/private/cfg_run_cm.m', 29)" style="font-weight:bold">cfg_run_cm</a> (<a href="matlab: opentoline('/Applications/spm/matlabbatch/private/cfg_run_cm.m',29,0)">行 29</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('cfg_util>local_runcj', '/Applications/spm/matlabbatch/cfg_util.m', 1717)" style="font-weight:bold">cfg_util>local_runcj</a> (<a href="matlab: opentoline('/Applications/spm/matlabbatch/cfg_util.m',1717,0)">行 1717</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('cfg_util', '/Applications/spm/matlabbatch/cfg_util.m', 972)" style="font-weight:bold">cfg_util</a> (<a href="matlab: opentoline('/Applications/spm/matlabbatch/cfg_util.m',972,0)">行 972</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('spm_jobman>fill_run_job', '/Applications/spm/spm_jobman.m', 479)" style="font-weight:bold">spm_jobman>fill_run_job</a> (<a href="matlab: opentoline('/Applications/spm/spm_jobman.m',479,0)">行 479</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('spm_jobman', '/Applications/spm/spm_jobman.m', 257)" style="font-weight:bold">spm_jobman</a> (<a href="matlab: opentoline('/Applications/spm/spm_jobman.m',257,0)">行 257</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('spm_stability_test', '<HOME>/Analysis/multi_anatomy/spm_stability/spm_stability_test.m', 31)" style="font-weight:bold">spm_stability_test</a> (<a href="matlab: opentoline('<HOME>/Analysis/multi_anatomy/spm_stability/spm_stability_test.m',31,0)">行 31</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('run_stability_diagnostic', '<WORKSPACE>/work/run_stability_diagnostic.m', 10)" style="font-weight:bold">run_stability_diagnostic</a> (<a href="matlab: opentoline('<WORKSPACE>/work/run_stability_diagnostic.m',10,0)">行 10</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('run', '/Applications/MATLAB_R2025b.app/toolbox/matlab/lang/run.m', 112)" style="font-weight:bold">run</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2025b.app/toolbox/matlab/lang/run.m',112,0)">行 112</a>) 内
+] 
+[警告: 行列は特異行列、特異行列に近い、または正しくスケーリングされていません。結果は不正確になる可能性があります。RCOND = NaN.] 
+[> <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('spm_preproc8', '/Applications/spm/spm_preproc8.m', 594)" style="font-weight:bold">spm_preproc8</a> (<a href="matlab: opentoline('/Applications/spm/spm_preproc8.m',594,0)">行 594</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('spm_preproc_run>run_seg_multi', '/Applications/spm/spm_preproc_run.m', 100)" style="font-weight:bold">spm_preproc_run>run_seg_multi</a> (<a href="matlab: opentoline('/Applications/spm/spm_preproc_run.m',100,0)">行 100</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('spm_preproc_run>run_job', '/Applications/spm/spm_preproc_run.m', 58)" style="font-weight:bold">spm_preproc_run>run_job</a> (<a href="matlab: opentoline('/Applications/spm/spm_preproc_run.m',58,0)">行 58</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('spm_preproc_run', '/Applications/spm/spm_preproc_run.m', 38)" style="font-weight:bold">spm_preproc_run</a> (<a href="matlab: opentoline('/Applications/spm/spm_preproc_run.m',38,0)">行 38</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('spm_run_norm>normalise', '/Applications/spm/config/spm_run_norm.m', 71)" style="font-weight:bold">spm_run_norm>normalise</a> (<a href="matlab: opentoline('/Applications/spm/config/spm_run_norm.m',71,0)">行 71</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('spm_run_norm', '/Applications/spm/config/spm_run_norm.m', 22)" style="font-weight:bold">spm_run_norm</a> (<a href="matlab: opentoline('/Applications/spm/config/spm_run_norm.m',22,0)">行 22</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('cfg_run_cm', '/Applications/spm/matlabbatch/private/cfg_run_cm.m', 29)" style="font-weight:bold">cfg_run_cm</a> (<a href="matlab: opentoline('/Applications/spm/matlabbatch/private/cfg_run_cm.m',29,0)">行 29</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('cfg_util>local_runcj', '/Applications/spm/matlabbatch/cfg_util.m', 1717)" style="font-weight:bold">cfg_util>local_runcj</a> (<a href="matlab: opentoline('/Applications/spm/matlabbatch/cfg_util.m',1717,0)">行 1717</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('cfg_util', '/Applications/spm/matlabbatch/cfg_util.m', 972)" style="font-weight:bold">cfg_util</a> (<a href="matlab: opentoline('/Applications/spm/matlabbatch/cfg_util.m',972,0)">行 972</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('spm_jobman>fill_run_job', '/Applications/spm/spm_jobman.m', 479)" style="font-weight:bold">spm_jobman>fill_run_job</a> (<a href="matlab: opentoline('/Applications/spm/spm_jobman.m',479,0)">行 479</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('spm_jobman', '/Applications/spm/spm_jobman.m', 257)" style="font-weight:bold">spm_jobman</a> (<a href="matlab: opentoline('/Applications/spm/spm_jobman.m',257,0)">行 257</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('spm_stability_test', '<HOME>/Analysis/multi_anatomy/spm_stability/spm_stability_test.m', 31)" style="font-weight:bold">spm_stability_test</a> (<a href="matlab: opentoline('<HOME>/Analysis/multi_anatomy/spm_stability/spm_stability_test.m',31,0)">行 31</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('run_stability_diagnostic', '<WORKSPACE>/work/run_stability_diagnostic.m', 10)" style="font-weight:bold">run_stability_diagnostic</a> (<a href="matlab: opentoline('<WORKSPACE>/work/run_stability_diagnostic.m',10,0)">行 10</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('run', '/Applications/MATLAB_R2025b.app/toolbox/matlab/lang/run.m', 112)" style="font-weight:bold">run</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2025b.app/toolbox/matlab/lang/run.m',112,0)">行 112</a>) 内
+] 
+[警告: 行列は特異行列、特異行列に近い、または正しくスケーリングされていません。結果は不正確になる可能性があります。RCOND = NaN.] 
+[> <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('spm_preproc8', '/Applications/spm/spm_preproc8.m', 594)" style="font-weight:bold">spm_preproc8</a> (<a href="matlab: opentoline('/Applications/spm/spm_preproc8.m',594,0)">行 594</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('spm_preproc_run>run_seg_multi', '/Applications/spm/spm_preproc_run.m', 100)" style="font-weight:bold">spm_preproc_run>run_seg_multi</a> (<a href="matlab: opentoline('/Applications/spm/spm_preproc_run.m',100,0)">行 100</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('spm_preproc_run>run_job', '/Applications/spm/spm_preproc_run.m', 58)" style="font-weight:bold">spm_preproc_run>run_job</a> (<a href="matlab: opentoline('/Applications/spm/spm_preproc_run.m',58,0)">行 58</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('spm_preproc_run', '/Applications/spm/spm_preproc_run.m', 38)" style="font-weight:bold">spm_preproc_run</a> (<a href="matlab: opentoline('/Applications/spm/spm_preproc_run.m',38,0)">行 38</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('spm_run_norm>normalise', '/Applications/spm/config/spm_run_norm.m', 71)" style="font-weight:bold">spm_run_norm>normalise</a> (<a href="matlab: opentoline('/Applications/spm/config/spm_run_norm.m',71,0)">行 71</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('spm_run_norm', '/Applications/spm/config/spm_run_norm.m', 22)" style="font-weight:bold">spm_run_norm</a> (<a href="matlab: opentoline('/Applications/spm/config/spm_run_norm.m',22,0)">行 22</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('cfg_run_cm', '/Applications/spm/matlabbatch/private/cfg_run_cm.m', 29)" style="font-weight:bold">cfg_run_cm</a> (<a href="matlab: opentoline('/Applications/spm/matlabbatch/private/cfg_run_cm.m',29,0)">行 29</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('cfg_util>local_runcj', '/Applications/spm/matlabbatch/cfg_util.m', 1717)" style="font-weight:bold">cfg_util>local_runcj</a> (<a href="matlab: opentoline('/Applications/spm/matlabbatch/cfg_util.m',1717,0)">行 1717</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('cfg_util', '/Applications/spm/matlabbatch/cfg_util.m', 972)" style="font-weight:bold">cfg_util</a> (<a href="matlab: opentoline('/Applications/spm/matlabbatch/cfg_util.m',972,0)">行 972</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('spm_jobman>fill_run_job', '/Applications/spm/spm_jobman.m', 479)" style="font-weight:bold">spm_jobman>fill_run_job</a> (<a href="matlab: opentoline('/Applications/spm/spm_jobman.m',479,0)">行 479</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('spm_jobman', '/Applications/spm/spm_jobman.m', 257)" style="font-weight:bold">spm_jobman</a> (<a href="matlab: opentoline('/Applications/spm/spm_jobman.m',257,0)">行 257</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('spm_stability_test', '<HOME>/Analysis/multi_anatomy/spm_stability/spm_stability_test.m', 31)" style="font-weight:bold">spm_stability_test</a> (<a href="matlab: opentoline('<HOME>/Analysis/multi_anatomy/spm_stability/spm_stability_test.m',31,0)">行 31</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('run_stability_diagnostic', '<WORKSPACE>/work/run_stability_diagnostic.m', 10)" style="font-weight:bold">run_stability_diagnostic</a> (<a href="matlab: opentoline('<WORKSPACE>/work/run_stability_diagnostic.m',10,0)">行 10</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('run', '/Applications/MATLAB_R2025b.app/toolbox/matlab/lang/run.m', 112)" style="font-weight:bold">run</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2025b.app/toolbox/matlab/lang/run.m',112,0)">行 112</a>) 内
+] 
+[警告: 行列は特異行列、特異行列に近い、または正しくスケーリングされていません。結果は不正確になる可能性があります。RCOND = NaN.] 
+[> <a href="matlab:matlab.lang.internal.introspective.errorDocCallback('spm_preproc8', '/Applications/spm/spm_preproc8.m', 594)" style="font-weight:bold">spm_preproc8</a> (<a href="matlab: opentoline('/Applications/spm/spm_preproc8.m',594,0)">行 594</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('spm_preproc_run>run_seg_multi', '/Applications/spm/spm_preproc_run.m', 100)" style="font-weight:bold">spm_preproc_run>run_seg_multi</a> (<a href="matlab: opentoline('/Applications/spm/spm_preproc_run.m',100,0)">行 100</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('spm_preproc_run>run_job', '/Applications/spm/spm_preproc_run.m', 58)" style="font-weight:bold">spm_preproc_run>run_job</a> (<a href="matlab: opentoline('/Applications/spm/spm_preproc_run.m',58,0)">行 58</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('spm_preproc_run', '/Applications/spm/spm_preproc_run.m', 38)" style="font-weight:bold">spm_preproc_run</a> (<a href="matlab: opentoline('/Applications/spm/spm_preproc_run.m',38,0)">行 38</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('spm_run_norm>normalise', '/Applications/spm/config/spm_run_norm.m', 71)" style="font-weight:bold">spm_run_norm>normalise</a> (<a href="matlab: opentoline('/Applications/spm/config/spm_run_norm.m',71,0)">行 71</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('spm_run_norm', '/Applications/spm/config/spm_run_norm.m', 22)" style="font-weight:bold">spm_run_norm</a> (<a href="matlab: opentoline('/Applications/spm/config/spm_run_norm.m',22,0)">行 22</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('cfg_run_cm', '/Applications/spm/matlabbatch/private/cfg_run_cm.m', 29)" style="font-weight:bold">cfg_run_cm</a> (<a href="matlab: opentoline('/Applications/spm/matlabbatch/private/cfg_run_cm.m',29,0)">行 29</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('cfg_util>local_runcj', '/Applications/spm/matlabbatch/cfg_util.m', 1717)" style="font-weight:bold">cfg_util>local_runcj</a> (<a href="matlab: opentoline('/Applications/spm/matlabbatch/cfg_util.m',1717,0)">行 1717</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('cfg_util', '/Applications/spm/matlabbatch/cfg_util.m', 972)" style="font-weight:bold">cfg_util</a> (<a href="matlab: opentoline('/Applications/spm/matlabbatch/cfg_util.m',972,0)">行 972</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('spm_jobman>fill_run_job', '/Applications/spm/spm_jobman.m', 479)" style="font-weight:bold">spm_jobman>fill_run_job</a> (<a href="matlab: opentoline('/Applications/spm/spm_jobman.m',479,0)">行 479</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('spm_jobman', '/Applications/spm/spm_jobman.m', 257)" style="font-weight:bold">spm_jobman</a> (<a href="matlab: opentoline('/Applications/spm/spm_jobman.m',257,0)">行 257</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('spm_stability_test', '<HOME>/Analysis/multi_anatomy/spm_stability/spm_stability_test.m', 31)" style="font-weight:bold">spm_stability_test</a> (<a href="matlab: opentoline('<HOME>/Analysis/multi_anatomy/spm_stability/spm_stability_test.m',31,0)">行 31</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('run_stability_diagnostic', '<WORKSPACE>/work/run_stability_diagnostic.m', 10)" style="font-weight:bold">run_stability_diagnostic</a> (<a href="matlab: opentoline('<WORKSPACE>/work/run_stability_diagnostic.m',10,0)">行 10</a>) 内
+<a href="matlab:matlab.lang.internal.introspective.errorDocCallback('run', '/Applications/MATLAB_R2025b.app/toolbox/matlab/lang/run.m', 112)" style="font-weight:bold">run</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2025b.app/toolbox/matlab/lang/run.m',112,0)">行 112</a>) 内
+] 
+Completed                               :          15:57:15 - 05/11/2026
+05-Nov-2026 15:57:15 - Done    'Normalise: Estimate & Write'
+05-Nov-2026 15:57:15 - Done
+
+<HOME>/Analysis/multi_anatomy/spm_stability/strip/s04_C20 done 54 s
+
+
+------------------------------------------------------------------------
+05-Nov-2026 15:57:16 - Running job #1
+------------------------------------------------------------------------
+05-Nov-2026 15:57:16 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             15:57:16 - 05/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<HOME>/Analysis/multi_anatomy/spm_stability/strip/s04_F0/mr.nii,1');"><HOME>/Analysis/multi_anatomy/spm_stability/strip/s04_F0/mr.nii,1</a>
+Completed                               :          15:57:51 - 05/11/2026
+05-Nov-2026 15:57:52 - Done    'Normalise: Estimate & Write'
+05-Nov-2026 15:57:52 - Done
+
+<HOME>/Analysis/multi_anatomy/spm_stability/strip/s04_F0 done 37 s
+
+
+------------------------------------------------------------------------
+05-Nov-2026 15:57:52 - Running job #1
+------------------------------------------------------------------------
+05-Nov-2026 15:57:52 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             15:57:52 - 05/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<HOME>/Analysis/multi_anatomy/spm_stability/strip/s04_F2/mr.nii,1');"><HOME>/Analysis/multi_anatomy/spm_stability/strip/s04_F2/mr.nii,1</a>
+Completed                               :          15:58:22 - 05/11/2026
+05-Nov-2026 15:58:22 - Done    'Normalise: Estimate & Write'
+05-Nov-2026 15:58:22 - Done
+
+<HOME>/Analysis/multi_anatomy/spm_stability/strip/s04_F2 done 31 s
+
+
+------------------------------------------------------------------------
+05-Nov-2026 15:58:23 - Running job #1
+------------------------------------------------------------------------
+05-Nov-2026 15:58:23 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             15:58:23 - 05/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<HOME>/Analysis/multi_anatomy/spm_stability/strip/s04_F4/mr.nii,1');"><HOME>/Analysis/multi_anatomy/spm_stability/strip/s04_F4/mr.nii,1</a>
+Completed                               :          15:58:54 - 05/11/2026
+05-Nov-2026 15:58:55 - Done    'Normalise: Estimate & Write'
+05-Nov-2026 15:58:55 - Done
+
+<HOME>/Analysis/multi_anatomy/spm_stability/strip/s04_F4 done 32 s
+
+
+------------------------------------------------------------------------
+05-Nov-2026 15:58:55 - Running job #1
+------------------------------------------------------------------------
+05-Nov-2026 15:58:55 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             15:58:55 - 05/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<HOME>/Analysis/multi_anatomy/spm_stability/strip/s18_C20/mr.nii,1');"><HOME>/Analysis/multi_anatomy/spm_stability/strip/s18_C20/mr.nii,1</a>
+Completed                               :          15:59:28 - 05/11/2026
+05-Nov-2026 15:59:28 - Done    'Normalise: Estimate & Write'
+05-Nov-2026 15:59:28 - Done
+
+<HOME>/Analysis/multi_anatomy/spm_stability/strip/s18_C20 done 33 s
+
+
+------------------------------------------------------------------------
+05-Nov-2026 15:59:29 - Running job #1
+------------------------------------------------------------------------
+05-Nov-2026 15:59:29 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             15:59:29 - 05/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<HOME>/Analysis/multi_anatomy/spm_stability/strip/s18_F0/mr.nii,1');"><HOME>/Analysis/multi_anatomy/spm_stability/strip/s18_F0/mr.nii,1</a>
+Completed                               :          16:00:05 - 05/11/2026
+05-Nov-2026 16:00:05 - Done    'Normalise: Estimate & Write'
+05-Nov-2026 16:00:05 - Done
+
+<HOME>/Analysis/multi_anatomy/spm_stability/strip/s18_F0 done 37 s
+
+
+------------------------------------------------------------------------
+05-Nov-2026 16:00:06 - Running job #1
+------------------------------------------------------------------------
+05-Nov-2026 16:00:06 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             16:00:06 - 05/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<HOME>/Analysis/multi_anatomy/spm_stability/strip/s18_F2/mr.nii,1');"><HOME>/Analysis/multi_anatomy/spm_stability/strip/s18_F2/mr.nii,1</a>
+Completed                               :          16:00:43 - 05/11/2026
+05-Nov-2026 16:00:44 - Done    'Normalise: Estimate & Write'
+05-Nov-2026 16:00:44 - Done
+
+<HOME>/Analysis/multi_anatomy/spm_stability/strip/s18_F2 done 38 s
+
+
+------------------------------------------------------------------------
+05-Nov-2026 16:00:44 - Running job #1
+------------------------------------------------------------------------
+05-Nov-2026 16:00:44 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             16:00:44 - 05/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<HOME>/Analysis/multi_anatomy/spm_stability/strip/s18_F4/mr.nii,1');"><HOME>/Analysis/multi_anatomy/spm_stability/strip/s18_F4/mr.nii,1</a>
+Completed                               :          16:01:20 - 05/11/2026
+05-Nov-2026 16:01:20 - Done    'Normalise: Estimate & Write'
+05-Nov-2026 16:01:20 - Done
+
+<HOME>/Analysis/multi_anatomy/spm_stability/strip/s18_F4 done 37 s
+END_JST 2026-11-05 16:01:20 +0900 STATUS COMPLETED

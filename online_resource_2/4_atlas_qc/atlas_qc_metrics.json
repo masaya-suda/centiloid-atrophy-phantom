@@ -1,0 +1,132 @@
+{
+ "ref": {
+  "CTX": {
+   "GM": 0.589,
+   "WM": 0.33,
+   "CSF": 0.082,
+   "outside": 0.0,
+   "mL": 225.2
+  },
+  "WC": {
+   "GM": 0.698,
+   "WM": 0.271,
+   "CSF": 0.031,
+   "outside": 0.0,
+   "mL": 96.2
+  },
+  "regions_GM_mL": {
+   "right_hippocampus": 4.4,
+   "left_hippocampus": 4.2,
+   "right_amygdala": 1.39,
+   "left_amygdala": 1.42,
+   "entorhinal": 4.08,
+   "temporal_association": 110.69,
+   "posterior_association": 82.21,
+   "frontal_association": 133.67
+  }
+ },
+ "s04": {
+  "CTX": {
+   "GM": 0.628,
+   "WM": 0.29,
+   "CSF": 0.082,
+   "outside": 0.0,
+   "mL": 241.2
+  },
+  "WC": {
+   "GM": 0.577,
+   "WM": 0.39,
+   "CSF": 0.033,
+   "outside": 0.0,
+   "mL": 91.3
+  },
+  "regions_GM_mL": {
+   "right_hippocampus": 4.27,
+   "left_hippocampus": 4.56,
+   "right_amygdala": 1.43,
+   "left_amygdala": 1.48,
+   "entorhinal": 4.91,
+   "temporal_association": 124.16,
+   "posterior_association": 85.28,
+   "frontal_association": 154.04
+  }
+ },
+ "s05": {
+  "CTX": {
+   "GM": 0.637,
+   "WM": 0.264,
+   "CSF": 0.099,
+   "outside": 0.0,
+   "mL": 228.2
+  },
+  "WC": {
+   "GM": 0.618,
+   "WM": 0.32,
+   "CSF": 0.062,
+   "outside": 0.0,
+   "mL": 98.5
+  },
+  "regions_GM_mL": {
+   "right_hippocampus": 4.73,
+   "left_hippocampus": 4.75,
+   "right_amygdala": 1.61,
+   "left_amygdala": 1.71,
+   "entorhinal": 5.45,
+   "temporal_association": 120.16,
+   "posterior_association": 82.66,
+   "frontal_association": 159.38
+  }
+ },
+ "s06": {
+  "CTX": {
+   "GM": 0.612,
+   "WM": 0.315,
+   "CSF": 0.074,
+   "outside": 0.0,
+   "mL": 229.4
+  },
+  "WC": {
+   "GM": 0.596,
+   "WM": 0.368,
+   "CSF": 0.036,
+   "outside": 0.0,
+   "mL": 89.3
+  },
+  "regions_GM_mL": {
+   "right_hippocampus": 3.97,
+   "left_hippocampus": 4.6,
+   "right_amygdala": 1.43,
+   "left_amygdala": 1.55,
+   "entorhinal": 4.47,
+   "temporal_association": 111.92,
+   "posterior_association": 71.41,
+   "frontal_association": 136.96
+  }
+ },
+ "s18": {
+  "CTX": {
+   "GM": 0.685,
+   "WM": 0.259,
+   "CSF": 0.056,
+   "outside": 0.0,
+   "mL": 221.4
+  },
+  "WC": {
+   "GM": 0.688,
+   "WM": 0.281,
+   "CSF": 0.031,
+   "outside": 0.0,
+   "mL": 91.9
+  },
+  "regions_GM_mL": {
+   "right_hippocampus": 4.49,
+   "left_hippocampus": 4.88,
+   "right_amygdala": 1.61,
+   "left_amygdala": 1.67,
+   "entorhinal": 5.46,
+   "temporal_association": 126.85,
+   "posterior_association": 86.62,
+   "frontal_association": 163.81
+  }
+ }
+}

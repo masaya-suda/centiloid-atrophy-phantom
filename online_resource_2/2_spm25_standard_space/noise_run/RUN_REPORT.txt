@@ -1,0 +1,94 @@
+ノイズ付きMRIによる5解剖・50条件の本解析：実行報告
+環境：MATLAB R2025b Update 1 + SPM25 (25.01.02)
+MATLAB実バージョン：25.2.0.3042426 (R2025b) Update 1
+
+開始：2026-11-05 16:16:08 +0900
+終了：2026-11-05 16:42:47 +0900
+所要時間：0:26:39
+状態：COMPLETED
+解析エラー：なし
+psc2/Print error：0/0件
+
+起動済みMATLABから以下を1回実行：
+phantom_spm25_anat({'ref','s04','s05','s06','s18'})
+既存の解析CSV・workがないことを確認して開始し、完了済み条件のスキップは0件。
+解析スクリプトは前回版とバイト一致。解析条件・入力・前回の結果は変更していない。
+
+入力検査：
+inputs.sha256の140件（ノイズ付きMRI 50個、refの成分90個）は全件一致。
+s04〜s18の成分360個は既存の照合結果に基づいて使用した。この実行では成分の照合を独立に繰り返していない。
+今回使用したMRI50個、成分450個、スクリプト、マスク2個、inputs.sha256の計504ファイルの実行前後SHA-256一致：True。
+
+CSV検査（ヘッダーを除く）：
+anatomy rows duplicate missing NaN/Inf n_ctx n_wc 処理秒数概算
+ref 90 0 0 0 [29328.0] [14940.0] 362
+s04 90 0 0 0 [29328.0] [14940.0] 325
+s05 90 0 0 0 [29328.0] [14940.0] 305
+s06 90 0 0 0 [29328.0] [14940.0] 309
+s18 90 0 0 0 [29328.0] [14940.0] 287
+処理秒数概算はログに丸めて記録された各解剖10条件の秒数の合計。
+各90組（10条件×FWHM 4/6/8×cer/cbl/wm）の存在・一意性と有限値、各CSV内のn_ctx/n_wc一定性と正値を検査した。詳細はRUN_validation.jsonを参照。
+
+CSVの保存先：
+<HOME>/Analysis/multi_anatomy/spm_noise/ref/phantom_SPM25_components.csv
+<HOME>/Analysis/multi_anatomy/spm_noise/s04/phantom_SPM25_components.csv
+<HOME>/Analysis/multi_anatomy/spm_noise/s05/phantom_SPM25_components.csv
+<HOME>/Analysis/multi_anatomy/spm_noise/s06/phantom_SPM25_components.csv
+<HOME>/Analysis/multi_anatomy/spm_noise/s18/phantom_SPM25_components.csv
+
+入力ごとの処理時間（ログの丸め秒数）：
+ref F0 47 s
+ref F1 34 s
+ref F2 35 s
+ref F3 37 s
+ref F4 34 s
+ref C10 36 s
+ref C15 35 s
+ref C20 34 s
+ref F4_V25 35 s
+ref F4_V50 35 s
+s04 F0 32 s
+s04 F1 34 s
+s04 F2 33 s
+s04 F3 36 s
+s04 F4 33 s
+s04 C10 34 s
+s04 C15 35 s
+s04 C20 29 s
+s04 F4_V25 30 s
+s04 F4_V50 29 s
+s05 F0 30 s
+s05 F1 30 s
+s05 F2 31 s
+s05 F3 30 s
+s05 F4 31 s
+s05 C10 31 s
+s05 C15 31 s
+s05 C20 31 s
+s05 F4_V25 30 s
+s05 F4_V50 30 s
+s06 F0 31 s
+s06 F1 31 s
+s06 F2 31 s
+s06 F3 31 s
+s06 F4 31 s
+s06 C10 30 s
+s06 C15 31 s
+s06 C20 32 s
+s06 F4_V25 31 s
+s06 F4_V50 30 s
+s18 F0 30 s
+s18 F1 29 s
+s18 F2 29 s
+s18 F3 29 s
+s18 F4 28 s
+s18 C10 28 s
+s18 C15 29 s
+s18 C20 28 s
+s18 F4_V25 29 s
+s18 F4_V50 28 s
+
+記録：noise_analysis_log.txt（全文ログ）、run_status.json、RUN_validation.json、RUN_sha256_before.json、RUN_sha256_after.json。
+画像QC、相関計算、正規化の安定性評価、ノイズの効果の評価は今回実施していない。これらの評価は本実行とは別の工程で行う。
+数値検査の通過を画像QCの合格や安定性の証明とは扱わない。
+スリープ抑止を解析中に併用し、完了後に停止。既存データの上書きなし。

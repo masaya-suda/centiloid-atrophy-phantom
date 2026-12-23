@@ -1,0 +1,79 @@
+正規化安定性の診断実行：実行報告
+環境：MATLAB R2025b Update 1 + SPM25 (25.01.02)
+MATLAB実バージョン：25.2.0.3042426 (R2025b) Update 1
+
+開始：2026-11-05 15:46:38 +0900
+終了：2026-11-05 16:01:20 +0900
+所要時間：0:14:42
+状態：COMPLETED
+解析エラー：なし
+psc2/Print error：0/0件
+
+inputs.sha256は実行前に26/26一致。
+Normalise: Estimate & Writeのeoptions/woptionsはphantom_spm25_anat.mと一致。
+既存のmr.nii・wmr.niiがないことを確認してから、起動済みMATLABよりspm_stability_testを1回実行。スクリプトや解析条件は変更していない。
+
+wmr.nii：期待26個、生成26個、欠損・空ファイル0個。
+内訳：strip 12、noise 12、orig_repeat 2。
+Normalise完了ログ：26件。入力ごとの完了ログ：26件。
+入力26個＋スクリプト＋SHA一覧の計28ファイルの実行前後ハッシュ一致：True。
+既存データ・入力・以前の解析結果の上書きなし。
+
+入力ごとの処理時間（ログの丸め秒数）：
+noise/ref_C20 35 s
+noise/ref_F0 35 s
+noise/ref_F2 33 s
+noise/ref_F4 33 s
+noise/s04_C20 30 s
+noise/s04_F0 29 s
+noise/s04_F2 32 s
+noise/s04_F4 31 s
+noise/s18_C20 30 s
+noise/s18_F0 31 s
+noise/s18_F2 31 s
+noise/s18_F4 31 s
+orig_repeat/s04_F0 33 s
+orig_repeat/s04_F2 35 s
+strip/ref_C20 35 s
+strip/ref_F0 29 s
+strip/ref_F2 30 s
+strip/ref_F4 29 s
+strip/s04_C20 54 s
+strip/s04_F0 37 s
+strip/s04_F2 31 s
+strip/s04_F4 32 s
+strip/s18_C20 33 s
+strip/s18_F0 37 s
+strip/s18_F2 38 s
+strip/s18_F4 37 s
+
+生成ファイル（パス・バイト数）：
+<HOME>/Analysis/multi_anatomy/spm_stability/noise/ref_C20/wmr.nii 3610868 bytes
+<HOME>/Analysis/multi_anatomy/spm_stability/noise/ref_F0/wmr.nii 3610868 bytes
+<HOME>/Analysis/multi_anatomy/spm_stability/noise/ref_F2/wmr.nii 3610868 bytes
+<HOME>/Analysis/multi_anatomy/spm_stability/noise/ref_F4/wmr.nii 3610868 bytes
+<HOME>/Analysis/multi_anatomy/spm_stability/noise/s04_C20/wmr.nii 3610868 bytes
+<HOME>/Analysis/multi_anatomy/spm_stability/noise/s04_F0/wmr.nii 3610868 bytes
+<HOME>/Analysis/multi_anatomy/spm_stability/noise/s04_F2/wmr.nii 3610868 bytes
+<HOME>/Analysis/multi_anatomy/spm_stability/noise/s04_F4/wmr.nii 3610868 bytes
+<HOME>/Analysis/multi_anatomy/spm_stability/noise/s18_C20/wmr.nii 3610868 bytes
+<HOME>/Analysis/multi_anatomy/spm_stability/noise/s18_F0/wmr.nii 3610868 bytes
+<HOME>/Analysis/multi_anatomy/spm_stability/noise/s18_F2/wmr.nii 3610868 bytes
+<HOME>/Analysis/multi_anatomy/spm_stability/noise/s18_F4/wmr.nii 3610868 bytes
+<HOME>/Analysis/multi_anatomy/spm_stability/orig_repeat/s04_F0/wmr.nii 3610868 bytes
+<HOME>/Analysis/multi_anatomy/spm_stability/orig_repeat/s04_F2/wmr.nii 3610868 bytes
+<HOME>/Analysis/multi_anatomy/spm_stability/strip/ref_C20/wmr.nii 3610868 bytes
+<HOME>/Analysis/multi_anatomy/spm_stability/strip/ref_F0/wmr.nii 3610868 bytes
+<HOME>/Analysis/multi_anatomy/spm_stability/strip/ref_F2/wmr.nii 3610868 bytes
+<HOME>/Analysis/multi_anatomy/spm_stability/strip/ref_F4/wmr.nii 3610868 bytes
+<HOME>/Analysis/multi_anatomy/spm_stability/strip/s04_C20/wmr.nii 3610868 bytes
+<HOME>/Analysis/multi_anatomy/spm_stability/strip/s04_F0/wmr.nii 3610868 bytes
+<HOME>/Analysis/multi_anatomy/spm_stability/strip/s04_F2/wmr.nii 3610868 bytes
+<HOME>/Analysis/multi_anatomy/spm_stability/strip/s04_F4/wmr.nii 3610868 bytes
+<HOME>/Analysis/multi_anatomy/spm_stability/strip/s18_C20/wmr.nii 3610868 bytes
+<HOME>/Analysis/multi_anatomy/spm_stability/strip/s18_F0/wmr.nii 3610868 bytes
+<HOME>/Analysis/multi_anatomy/spm_stability/strip/s18_F2/wmr.nii 3610868 bytes
+<HOME>/Analysis/multi_anatomy/spm_stability/strip/s18_F4/wmr.nii 3610868 bytes
+
+記録：execution_log.txt（全文）、stability_log.txt（入力ごとの完了記録）、run_status.json。
+相関計算・画像評価・原因推定は実施していない。解析評価は本実行とは別の工程で行う。スリープ抑止を併用し、終了後停止した。

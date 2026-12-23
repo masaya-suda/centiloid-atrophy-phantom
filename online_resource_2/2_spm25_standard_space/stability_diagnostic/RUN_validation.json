@@ -1,0 +1,130 @@
+{
+  "environment": "MATLAB R2025b Update 1 + SPM25 (25.01.02)",
+  "run_status": {
+    "environment": "MATLAB R2025b Update 1 + SPM25 (25.01.02)",
+    "start_jst": "2026-11-05 15:46:38 +0900",
+    "status": "COMPLETED",
+    "end_jst": "2026-11-05 16:01:20 +0900"
+  },
+  "expected_wmr": 26,
+  "actual_wmr": 26,
+  "missing_or_empty": [],
+  "unexpected_wmr": [],
+  "variant_counts": {
+    "strip": 12,
+    "noise": 12,
+    "orig_repeat": 2
+  },
+  "normalise_done_count": 26,
+  "completed_log_entries": 26,
+  "integrity_records": 28,
+  "input_changes": [],
+  "psc2_count": 0,
+  "print_error_count": 0,
+  "outputs": [
+    {
+      "path": "<HOME>/Analysis/multi_anatomy/spm_stability/noise/ref_C20/wmr.nii",
+      "bytes": 3610868
+    },
+    {
+      "path": "<HOME>/Analysis/multi_anatomy/spm_stability/noise/ref_F0/wmr.nii",
+      "bytes": 3610868
+    },
+    {
+      "path": "<HOME>/Analysis/multi_anatomy/spm_stability/noise/ref_F2/wmr.nii",
+      "bytes": 3610868
+    },
+    {
+      "path": "<HOME>/Analysis/multi_anatomy/spm_stability/noise/ref_F4/wmr.nii",
+      "bytes": 3610868
+    },
+    {
+      "path": "<HOME>/Analysis/multi_anatomy/spm_stability/noise/s04_C20/wmr.nii",
+      "bytes": 3610868
+    },
+    {
+      "path": "<HOME>/Analysis/multi_anatomy/spm_stability/noise/s04_F0/wmr.nii",
+      "bytes": 3610868
+    },
+    {
+      "path": "<HOME>/Analysis/multi_anatomy/spm_stability/noise/s04_F2/wmr.nii",
+      "bytes": 3610868
+    },
+    {
+      "path": "<HOME>/Analysis/multi_anatomy/spm_stability/noise/s04_F4/wmr.nii",
+      "bytes": 3610868
+    },
+    {
+      "path": "<HOME>/Analysis/multi_anatomy/spm_stability/noise/s18_C20/wmr.nii",
+      "bytes": 3610868
+    },
+    {
+      "path": "<HOME>/Analysis/multi_anatomy/spm_stability/noise/s18_F0/wmr.nii",
+      "bytes": 3610868
+    },
+    {
+      "path": "<HOME>/Analysis/multi_anatomy/spm_stability/noise/s18_F2/wmr.nii",
+      "bytes": 3610868
+    },
+    {
+      "path": "<HOME>/Analysis/multi_anatomy/spm_stability/noise/s18_F4/wmr.nii",
+      "bytes": 3610868
+    },
+    {
+      "path": "<HOME>/Analysis/multi_anatomy/spm_stability/orig_repeat/s04_F0/wmr.nii",
+      "bytes": 3610868
+    },
+    {
+      "path": "<HOME>/Analysis/multi_anatomy/spm_stability/orig_repeat/s04_F2/wmr.nii",
+      "bytes": 3610868
+    },
+    {
+      "path": "<HOME>/Analysis/multi_anatomy/spm_stability/strip/ref_C20/wmr.nii",
+      "bytes": 3610868
+    },
+    {
+      "path": "<HOME>/Analysis/multi_anatomy/spm_stability/strip/ref_F0/wmr.nii",
+      "bytes": 3610868
+    },
+    {
+      "path": "<HOME>/Analysis/multi_anatomy/spm_stability/strip/ref_F2/wmr.nii",
+      "bytes": 3610868
+    },
+    {
+      "path": "<HOME>/Analysis/multi_anatomy/spm_stability/strip/ref_F4/wmr.nii",
+      "bytes": 3610868
+    },
+    {
+      "path": "<HOME>/Analysis/multi_anatomy/spm_stability/strip/s04_C20/wmr.nii",
+      "bytes": 3610868
+    },
+    {
+      "path": "<HOME>/Analysis/multi_anatomy/spm_stability/strip/s04_F0/wmr.nii",
+      "bytes": 3610868
+    },
+    {
+      "path": "<HOME>/Analysis/multi_anatomy/spm_stability/strip/s04_F2/wmr.nii",
+      "bytes": 3610868
+    },
+    {
+      "path": "<HOME>/Analysis/multi_anatomy/spm_stability/strip/s04_F4/wmr.nii",
+      "bytes": 3610868
+    },
+    {
+      "path": "<HOME>/Analysis/multi_anatomy/spm_stability/strip/s18_C20/wmr.nii",
+      "bytes": 3610868
+    },
+    {
+      "path": "<HOME>/Analysis/multi_anatomy/spm_stability/strip/s18_F0/wmr.nii",
+      "bytes": 3610868
+    },
+    {
+      "path": "<HOME>/Analysis/multi_anatomy/spm_stability/strip/s18_F2/wmr.nii",
+      "bytes": 3610868
+    },
+    {
+      "path": "<HOME>/Analysis/multi_anatomy/spm_stability/strip/s18_F4/wmr.nii",
+      "bytes": 3610868
+    }
+  ]
+}

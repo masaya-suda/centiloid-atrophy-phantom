@@ -1,0 +1,633 @@
+[
+ {
+  "name": "F0",
+  "targets": {},
+  "ctx_GM_loss_target": 0.0,
+  "ventricle_CSF_increase_target": 0.0,
+  "iterations": 1,
+  "max_target_error": 0.0,
+  "cortical_scale": {
+   "entorhinal": 0.0,
+   "temporal_association": 0.0,
+   "posterior_association": 0.0,
+   "frontal_association": 0.0
+  },
+  "subcortical_peel_depth_mm": {
+   "right_hippocampus": 0.0,
+   "left_hippocampus": 0.0,
+   "right_amygdala": 0.0,
+   "left_amygdala": 0.0
+  },
+  "ventricle_shell_mm": 0.0,
+  "ctx_field_thinning": 0.0,
+  "achieved_GM_loss": {
+   "right_hippocampus": 9.816753887559315e-08,
+   "left_hippocampus": -5.300125627272223e-08,
+   "right_amygdala": 6.635937688237448e-08,
+   "left_amygdala": 4.867169112188208e-08,
+   "entorhinal": -5.992864249293461e-08,
+   "temporal_association": 1.4271739234850145e-08,
+   "posterior_association": -4.9307675498155845e-08,
+   "frontal_association": 2.013325550720424e-08
+  },
+  "sum_error_max": 1.1920928955078125e-07,
+  "min_fraction": 0.0,
+  "max_fraction": 1.0,
+  "GM_increase_voxels": 0,
+  "WM_increase_voxels": 0,
+  "extracranial_max_change": 0.0,
+  "cerebellum_WC_GM_WM_CSF_ml": [
+   52.69707024502372,
+   35.56791305541992,
+   3.0392906816155
+  ],
+  "total_ml": {
+   "GM": 933.257132699416,
+   "WM": 645.7947387695312,
+   "CSF": 442.5971842051824
+  },
+  "ventricle_mask_CSF_ml": 27.83064421294001,
+  "ventricle_plus3mm_CSF_ml": 36.5526273518778,
+  "CTX_fixed_GM_WM_CSF_ml": [
+   151.55888114071448,
+   69.84640502929688,
+   19.797219296961142
+  ]
+ },
+ {
+  "name": "F1",
+  "targets": {
+   "right_hippocampus": 0.0394,
+   "left_hippocampus": 0.0394,
+   "right_amygdala": 0.03,
+   "left_amygdala": 0.03,
+   "entorhinal": 0.1,
+   "temporal_association": 0.02,
+   "posterior_association": 0.015,
+   "frontal_association": 0.01
+  },
+  "ctx_GM_loss_target": 0.0,
+  "ventricle_CSF_increase_target": 0.0,
+  "iterations": 1,
+  "max_target_error": 9.816753897967656e-08,
+  "cortical_scale": {
+   "entorhinal": 0.1419825500128351,
+   "temporal_association": 0.10083825860982086,
+   "posterior_association": 0.0557558315293495,
+   "frontal_association": 0.04514220132014447
+  },
+  "subcortical_peel_depth_mm": {
+   "right_hippocampus": 1.1319210854454922,
+   "left_hippocampus": 1.022926139710381,
+   "right_amygdala": 1.0470247325463964,
+   "left_amygdala": 1.1554564383524526
+  },
+  "ventricle_shell_mm": 0.0,
+  "ctx_field_thinning": 0.0,
+  "achieved_GM_loss": {
+   "right_hippocampus": 0.03940009816753898,
+   "left_hippocampus": 0.03939994699874383,
+   "right_amygdala": 0.03000006635937691,
+   "left_amygdala": 0.030000048671691038,
+   "entorhinal": 0.0999999440746997,
+   "temporal_association": 0.020000011352312774,
+   "posterior_association": 0.014999956644241474,
+   "frontal_association": 0.010000014028685111
+  },
+  "sum_error_max": 1.1920928955078125e-07,
+  "min_fraction": 0.0,
+  "max_fraction": 1.0,
+  "GM_increase_voxels": 0,
+  "WM_increase_voxels": 0,
+  "extracranial_max_change": 0.0,
+  "cerebellum_WC_GM_WM_CSF_ml": [
+   52.69707024502372,
+   35.56791305541992,
+   3.0392906816155
+  ],
+  "total_ml": {
+   "GM": 923.1741594065957,
+   "WM": 645.7947387695312,
+   "CSF": 452.6801574980028
+  },
+  "ventricle_mask_CSF_ml": 27.926116927213094,
+  "ventricle_plus3mm_CSF_ml": 36.90192300943849,
+  "CTX_fixed_GM_WM_CSF_ml": [
+   150.25329211816197,
+   69.84640502929688,
+   21.102808319513642
+  ]
+ },
+ {
+  "name": "F2",
+  "targets": {
+   "right_hippocampus": 0.0788,
+   "left_hippocampus": 0.0788,
+   "right_amygdala": 0.06,
+   "left_amygdala": 0.06,
+   "entorhinal": 0.15,
+   "temporal_association": 0.05,
+   "posterior_association": 0.04,
+   "frontal_association": 0.025
+  },
+  "ctx_GM_loss_target": 0.0,
+  "ventricle_CSF_increase_target": 0.0,
+  "iterations": 1,
+  "max_target_error": 9.816753897273767e-08,
+  "cortical_scale": {
+   "entorhinal": 0.1978371843134285,
+   "temporal_association": 0.20666971993101585,
+   "posterior_association": 0.14861863194438507,
+   "frontal_association": 0.11277876553807038
+  },
+  "subcortical_peel_depth_mm": {
+   "right_hippocampus": 1.4597247994699831,
+   "left_hippocampus": 1.3748676464000953,
+   "right_amygdala": 1.3263123182666097,
+   "left_amygdala": 1.4707856458252224
+  },
+  "ventricle_shell_mm": 0.0,
+  "ctx_field_thinning": 0.0,
+  "achieved_GM_loss": {
+   "right_hippocampus": 0.07880009816753897,
+   "left_hippocampus": 0.07879994699874393,
+   "right_amygdala": 0.060000066359376825,
+   "left_amygdala": 0.060000048671691064,
+   "entorhinal": 0.14999992911699578,
+   "temporal_association": 0.049999998318001615,
+   "posterior_association": 0.03999995248481425,
+   "frontal_association": 0.02500002397415413
+  },
+  "sum_error_max": 1.1920928955078125e-07,
+  "min_fraction": 0.0,
+  "max_fraction": 1.0,
+  "GM_increase_voxels": 0,
+  "WM_increase_voxels": 0,
+  "extracranial_max_change": 0.0,
+  "cerebellum_WC_GM_WM_CSF_ml": [
+   52.69707024502372,
+   35.56791305541992,
+   3.0392906816155
+  ],
+  "total_ml": {
+   "GM": 909.1536883036301,
+   "WM": 645.7947387695312,
+   "CSF": 466.70062860096823
+  },
+  "ventricle_mask_CSF_ml": 27.926116927213094,
+  "ventricle_plus3mm_CSF_ml": 37.26211757461773,
+  "CTX_fixed_GM_WM_CSF_ml": [
+   148.36051277698874,
+   69.84640502929688,
+   22.995587660686866
+  ]
+ },
+ {
+  "name": "F3",
+  "targets": {
+   "right_hippocampus": 0.1182,
+   "left_hippocampus": 0.1182,
+   "right_amygdala": 0.09,
+   "left_amygdala": 0.09,
+   "entorhinal": 0.2,
+   "temporal_association": 0.08,
+   "posterior_association": 0.07,
+   "frontal_association": 0.045
+  },
+  "ctx_GM_loss_target": 0.0,
+  "ventricle_CSF_increase_target": 0.0,
+  "iterations": 1,
+  "max_target_error": 9.816753884783758e-08,
+  "cortical_scale": {
+   "entorhinal": 0.24074905512195538,
+   "temporal_association": 0.25148184881163876,
+   "posterior_association": 0.22917365779597776,
+   "frontal_association": 0.18707886793290956
+  },
+  "subcortical_peel_depth_mm": {
+   "right_hippocampus": 1.6561671600067345,
+   "left_hippocampus": 1.5924266486592211,
+   "right_amygdala": 1.5252557036384582,
+   "left_amygdala": 1.6682236314028005
+  },
+  "ventricle_shell_mm": 0.0,
+  "ctx_field_thinning": 0.0,
+  "achieved_GM_loss": {
+   "right_hippocampus": 0.11820009816753885,
+   "left_hippocampus": 0.11819994699874381,
+   "right_amygdala": 0.09000006635937696,
+   "left_amygdala": 0.09000004867169098,
+   "entorhinal": 0.19999994776343466,
+   "temporal_association": 0.08000005011438216,
+   "posterior_association": 0.06999995203434672,
+   "frontal_association": 0.04500000624579181
+  },
+  "sum_error_max": 1.1920928955078125e-07,
+  "min_fraction": 0.0,
+  "max_fraction": 1.0,
+  "GM_increase_voxels": 0,
+  "WM_increase_voxels": 0,
+  "extracranial_max_change": 0.0,
+  "cerebellum_WC_GM_WM_CSF_ml": [
+   52.69707024502372,
+   35.56791305541992,
+   3.0392906816155
+  ],
+  "total_ml": {
+   "GM": 894.4408446259743,
+   "WM": 645.7947387695312,
+   "CSF": 481.41347227862406
+  },
+  "ventricle_mask_CSF_ml": 27.926116927213094,
+  "ventricle_plus3mm_CSF_ml": 37.607445415020834,
+  "CTX_fixed_GM_WM_CSF_ml": [
+   146.06742419824477,
+   69.84640502929688,
+   25.28867623943086
+  ]
+ },
+ {
+  "name": "F4",
+  "targets": {
+   "right_hippocampus": 0.1576,
+   "left_hippocampus": 0.1576,
+   "right_amygdala": 0.12,
+   "left_amygdala": 0.12,
+   "entorhinal": 0.25,
+   "temporal_association": 0.11,
+   "posterior_association": 0.1,
+   "frontal_association": 0.07
+  },
+  "ctx_GM_loss_target": 0.0,
+  "ventricle_CSF_increase_target": 0.0,
+  "iterations": 1,
+  "max_target_error": 9.816753884783758e-08,
+  "cortical_scale": {
+   "entorhinal": 0.28005629584819086,
+   "temporal_association": 0.2835722082044437,
+   "posterior_association": 0.2715413970338055,
+   "frontal_association": 0.23020778203307857
+  },
+  "subcortical_peel_depth_mm": {
+   "right_hippocampus": 1.8297636365521601,
+   "left_hippocampus": 1.7833216746900553,
+   "right_amygdala": 1.6872980483831972,
+   "left_amygdala": 1.8408381663967281
+  },
+  "ventricle_shell_mm": 0.0,
+  "ctx_field_thinning": 0.0,
+  "achieved_GM_loss": {
+   "right_hippocampus": 0.15760009816753884,
+   "left_hippocampus": 0.1575999469987439,
+   "right_amygdala": 0.12000006635937699,
+   "left_amygdala": 0.12000004867169112,
+   "entorhinal": 0.24999994247705049,
+   "temporal_association": 0.11000000290568945,
+   "posterior_association": 0.09999991686327836,
+   "frontal_association": 0.07000003352837181
+  },
+  "sum_error_max": 1.1920928955078125e-07,
+  "min_fraction": 0.0,
+  "max_fraction": 1.0,
+  "GM_increase_voxels": 0,
+  "WM_increase_voxels": 0,
+  "extracranial_max_change": 0.0,
+  "cerebellum_WC_GM_WM_CSF_ml": [
+   52.69707024502372,
+   35.56791305541992,
+   3.0392906816155
+  ],
+  "total_ml": {
+   "GM": 879.760919182362,
+   "WM": 645.7947387695312,
+   "CSF": 496.0933977222365
+  },
+  "ventricle_mask_CSF_ml": 27.926116927213094,
+  "ventricle_plus3mm_CSF_ml": 37.95309160578132,
+  "CTX_fixed_GM_WM_CSF_ml": [
+   143.5838098434446,
+   69.84640502929688,
+   27.77229059423099
+  ]
+ },
+ {
+  "name": "C10",
+  "targets": {
+   "right_hippocampus": 0.1576,
+   "left_hippocampus": 0.1576,
+   "right_amygdala": 0.12,
+   "left_amygdala": 0.12,
+   "entorhinal": 0.25,
+   "temporal_association": 0.11,
+   "posterior_association": 0.1,
+   "frontal_association": 0.07
+  },
+  "ctx_GM_loss_target": 0.1,
+  "ventricle_CSF_increase_target": 0.0,
+  "iterations": 1,
+  "max_target_error": 0.021162907361022276,
+  "cortical_scale": {
+   "entorhinal": 0.28005629584819086,
+   "temporal_association": 0.2835722082044437,
+   "posterior_association": 0.2715413970338055,
+   "frontal_association": 0.23020778203307857
+  },
+  "subcortical_peel_depth_mm": {
+   "right_hippocampus": 1.8297636365521601,
+   "left_hippocampus": 1.7833216746900553,
+   "right_amygdala": 1.6872980483831972,
+   "left_amygdala": 1.8408381663967281
+  },
+  "ventricle_shell_mm": 0.0,
+  "ctx_field_thinning": 0.31314547360002504,
+  "achieved_GM_loss": {
+   "right_hippocampus": 0.15760009816753884,
+   "left_hippocampus": 0.1575999469987439,
+   "right_amygdala": 0.12000006635937699,
+   "left_amygdala": 0.12000004867169112,
+   "entorhinal": 0.24999994247705049,
+   "temporal_association": 0.11287563131157996,
+   "posterior_association": 0.11199598241725994,
+   "frontal_association": 0.09116290736102228
+  },
+  "sum_error_max": 1.1920928955078125e-07,
+  "min_fraction": 0.0,
+  "max_fraction": 1.0,
+  "GM_increase_voxels": 0,
+  "WM_increase_voxels": 0,
+  "extracranial_max_change": 0.0,
+  "cerebellum_WC_GM_WM_CSF_ml": [
+   52.69707024502372,
+   35.56791305541992,
+   3.0392906816155
+  ],
+  "total_ml": {
+   "GM": 871.5317652055516,
+   "WM": 645.7947387695312,
+   "CSF": 504.3225516990469
+  },
+  "ventricle_mask_CSF_ml": 27.926116927213094,
+  "ventricle_plus3mm_CSF_ml": 38.11120950033255,
+  "CTX_fixed_GM_WM_CSF_ml": [
+   136.40298361173177,
+   69.84640502929688,
+   34.95311682594387
+  ]
+ },
+ {
+  "name": "C15",
+  "targets": {
+   "right_hippocampus": 0.1576,
+   "left_hippocampus": 0.1576,
+   "right_amygdala": 0.12,
+   "left_amygdala": 0.12,
+   "entorhinal": 0.25,
+   "temporal_association": 0.11,
+   "posterior_association": 0.1,
+   "frontal_association": 0.07
+  },
+  "ctx_GM_loss_target": 0.15,
+  "ventricle_CSF_increase_target": 0.0,
+  "iterations": 1,
+  "max_target_error": 0.04139628174293081,
+  "cortical_scale": {
+   "entorhinal": 0.28005629584819086,
+   "temporal_association": 0.2835722082044437,
+   "posterior_association": 0.2715413970338055,
+   "frontal_association": 0.23020778203307857
+  },
+  "subcortical_peel_depth_mm": {
+   "right_hippocampus": 1.8297636365521601,
+   "left_hippocampus": 1.7833216746900553,
+   "right_amygdala": 1.6872980483831972,
+   "left_amygdala": 1.8408381663967281
+  },
+  "ventricle_shell_mm": 0.0,
+  "ctx_field_thinning": 0.37005765736116686,
+  "achieved_GM_loss": {
+   "right_hippocampus": 0.15760009816753884,
+   "left_hippocampus": 0.1575999469987439,
+   "right_amygdala": 0.12000006635937699,
+   "left_amygdala": 0.12000004867169112,
+   "entorhinal": 0.24999994247705049,
+   "temporal_association": 0.12082666107494722,
+   "posterior_association": 0.13437534681529806,
+   "frontal_association": 0.11139628174293081
+  },
+  "sum_error_max": 1.1920928955078125e-07,
+  "min_fraction": 0.0,
+  "max_fraction": 1.0,
+  "GM_increase_voxels": 0,
+  "WM_increase_voxels": 0,
+  "extracranial_max_change": 0.0,
+  "cerebellum_WC_GM_WM_CSF_ml": [
+   52.69707024502372,
+   35.56791305541992,
+   3.0392906816155
+  ],
+  "total_ml": {
+   "GM": 863.2062762655489,
+   "WM": 645.7947387695312,
+   "CSF": 512.6480406390496
+  },
+  "ventricle_mask_CSF_ml": 27.926116927213094,
+  "ventricle_plus3mm_CSF_ml": 38.24784992966485,
+  "CTX_fixed_GM_WM_CSF_ml": [
+   128.8250426825556,
+   69.84640502929688,
+   42.53105775512004
+  ]
+ },
+ {
+  "name": "C20",
+  "targets": {
+   "right_hippocampus": 0.1576,
+   "left_hippocampus": 0.1576,
+   "right_amygdala": 0.12,
+   "left_amygdala": 0.12,
+   "entorhinal": 0.25,
+   "temporal_association": 0.11,
+   "posterior_association": 0.1,
+   "frontal_association": 0.07
+  },
+  "ctx_GM_loss_target": 0.2,
+  "ventricle_CSF_increase_target": 0.0,
+  "iterations": 1,
+  "max_target_error": 0.060955549905669704,
+  "cortical_scale": {
+   "entorhinal": 0.28005629584819086,
+   "temporal_association": 0.2835722082044437,
+   "posterior_association": 0.2715413970338055,
+   "frontal_association": 0.23020778203307857
+  },
+  "subcortical_peel_depth_mm": {
+   "right_hippocampus": 1.8297636365521601,
+   "left_hippocampus": 1.7833216746900553,
+   "right_amygdala": 1.6872980483831972,
+   "left_amygdala": 1.8408381663967281
+  },
+  "ventricle_shell_mm": 0.0,
+  "ctx_field_thinning": 0.41881541907819153,
+  "achieved_GM_loss": {
+   "right_hippocampus": 0.15760009816753884,
+   "left_hippocampus": 0.1575999469987439,
+   "right_amygdala": 0.12000006635937699,
+   "left_amygdala": 0.12000004867169112,
+   "entorhinal": 0.24999994247705049,
+   "temporal_association": 0.129786557273051,
+   "posterior_association": 0.1573080266107838,
+   "frontal_association": 0.1309555499056697
+  },
+  "sum_error_max": 1.1920928955078125e-07,
+  "min_fraction": 0.0,
+  "max_fraction": 1.0,
+  "GM_increase_voxels": 0,
+  "WM_increase_voxels": 0,
+  "extracranial_max_change": 0.0,
+  "cerebellum_WC_GM_WM_CSF_ml": [
+   52.69707024502372,
+   35.56791305541992,
+   3.0392906816155
+  ],
+  "total_ml": {
+   "GM": 854.7554114524314,
+   "WM": 645.7947387695312,
+   "CSF": 521.098905452167
+  },
+  "ventricle_mask_CSF_ml": 27.926116927213094,
+  "ventricle_plus3mm_CSF_ml": 38.363585764447194,
+  "CTX_fixed_GM_WM_CSF_ml": [
+   121.24709529971733,
+   69.84640502929688,
+   50.1090051379583
+  ]
+ },
+ {
+  "name": "F4_V25",
+  "targets": {
+   "right_hippocampus": 0.1576,
+   "left_hippocampus": 0.1576,
+   "right_amygdala": 0.12,
+   "left_amygdala": 0.12,
+   "entorhinal": 0.25,
+   "temporal_association": 0.11,
+   "posterior_association": 0.1,
+   "frontal_association": 0.07
+  },
+  "ctx_GM_loss_target": 0.0,
+  "ventricle_CSF_increase_target": 0.25,
+  "iterations": 1,
+  "max_target_error": 9.816753884783758e-08,
+  "cortical_scale": {
+   "entorhinal": 0.28005629584819086,
+   "temporal_association": 0.2835722082044437,
+   "posterior_association": 0.2715413970338055,
+   "frontal_association": 0.23020778203307857
+  },
+  "subcortical_peel_depth_mm": {
+   "right_hippocampus": 1.8297636365521601,
+   "left_hippocampus": 1.7833216746900553,
+   "right_amygdala": 1.6872980483831972,
+   "left_amygdala": 1.8408381663967281
+  },
+  "ventricle_shell_mm": 2.0965051223618536,
+  "ctx_field_thinning": 0.0,
+  "achieved_GM_loss": {
+   "right_hippocampus": 0.15760009816753884,
+   "left_hippocampus": 0.1575999469987439,
+   "right_amygdala": 0.12000006635937699,
+   "left_amygdala": 0.12000004867169112,
+   "entorhinal": 0.24999994247705049,
+   "temporal_association": 0.11000000290568945,
+   "posterior_association": 0.09999991686327836,
+   "frontal_association": 0.07000003352837181
+  },
+  "sum_error_max": 1.1920928955078125e-07,
+  "min_fraction": 0.0,
+  "max_fraction": 1.0,
+  "GM_increase_voxels": 0,
+  "WM_increase_voxels": 0,
+  "extracranial_max_change": 0.0,
+  "cerebellum_WC_GM_WM_CSF_ml": [
+   52.69707024502372,
+   35.56791093005349,
+   3.0392906816155
+  ],
+  "total_ml": {
+   "GM": 879.760919182362,
+   "WM": 638.8370797915519,
+   "CSF": 503.05105887412253
+  },
+  "ventricle_mask_CSF_ml": 27.926116927213094,
+  "ventricle_plus3mm_CSF_ml": 44.91075275766736,
+  "CTX_fixed_GM_WM_CSF_ml": [
+   143.5838098434446,
+   69.84365870987693,
+   27.77503245121766
+  ]
+ },
+ {
+  "name": "F4_V50",
+  "targets": {
+   "right_hippocampus": 0.1576,
+   "left_hippocampus": 0.1576,
+   "right_amygdala": 0.12,
+   "left_amygdala": 0.12,
+   "entorhinal": 0.25,
+   "temporal_association": 0.11,
+   "posterior_association": 0.1,
+   "frontal_association": 0.07
+  },
+  "ctx_GM_loss_target": 0.0,
+  "ventricle_CSF_increase_target": 0.5,
+  "iterations": 1,
+  "max_target_error": 9.816753884783758e-08,
+  "cortical_scale": {
+   "entorhinal": 0.28005629584819086,
+   "temporal_association": 0.2835722082044437,
+   "posterior_association": 0.2715413970338055,
+   "frontal_association": 0.23020778203307857
+  },
+  "subcortical_peel_depth_mm": {
+   "right_hippocampus": 1.8297636365521601,
+   "left_hippocampus": 1.7833216746900553,
+   "right_amygdala": 1.6872980483831972,
+   "left_amygdala": 1.8408381663967281
+  },
+  "ventricle_shell_mm": 2.805839936420047,
+  "ctx_field_thinning": 0.0,
+  "achieved_GM_loss": {
+   "right_hippocampus": 0.15760009816753884,
+   "left_hippocampus": 0.1575999469987439,
+   "right_amygdala": 0.12000006635937699,
+   "left_amygdala": 0.12000004867169112,
+   "entorhinal": 0.24999994247705049,
+   "temporal_association": 0.11000000290568945,
+   "posterior_association": 0.09999991686327836,
+   "frontal_association": 0.07000003352837181
+  },
+  "sum_error_max": 1.1920928955078125e-07,
+  "min_fraction": 0.0,
+  "max_fraction": 1.0,
+  "GM_increase_voxels": 0,
+  "WM_increase_voxels": 0,
+  "extracranial_max_change": 0.0,
+  "cerebellum_WC_GM_WM_CSF_ml": [
+   52.69707024502372,
+   35.56791093005349,
+   3.0392906816155
+  ],
+  "total_ml": {
+   "GM": 879.760919182362,
+   "WM": 631.879418639666,
+   "CSF": 510.00872002600846
+  },
+  "ventricle_mask_CSF_ml": 27.926116927213094,
+  "ventricle_plus3mm_CSF_ml": 51.33220800588471,
+  "CTX_fixed_GM_WM_CSF_ml": [
+   143.5838098434446,
+   69.83825128863036,
+   27.780439872464246
+  ]
+ }
+]

@@ -1,0 +1,124 @@
+{
+  "environment": "MATLAB R2025b Update 1 + SPM25 (25.01.02)",
+  "run_status": {
+    "environment": "MATLAB R2025b Update 1 + SPM25 (25.01.02)",
+    "start_jst": "2026-11-05 16:16:08 +0900",
+    "status": "COMPLETED",
+    "anatomies": [
+      "ref",
+      "s04",
+      "s05",
+      "s06",
+      "s18"
+    ],
+    "end_jst": "2026-11-05 16:42:47 +0900"
+  },
+  "csv_checks": [
+    {
+      "anatomy": "ref",
+      "csv": "<HOME>/Analysis/multi_anatomy/spm_noise/ref/phantom_SPM25_components.csv",
+      "rows": 90,
+      "duplicate_keys": 0,
+      "missing_keys": [],
+      "unexpected_keys": [],
+      "nonfinite_rows": 0,
+      "n_ctx_values": [
+        29328.0
+      ],
+      "n_wc_values": [
+        14940.0
+      ],
+      "counts_constant": true,
+      "counts_positive": true,
+      "numeric_checks_pass": true
+    },
+    {
+      "anatomy": "s04",
+      "csv": "<HOME>/Analysis/multi_anatomy/spm_noise/s04/phantom_SPM25_components.csv",
+      "rows": 90,
+      "duplicate_keys": 0,
+      "missing_keys": [],
+      "unexpected_keys": [],
+      "nonfinite_rows": 0,
+      "n_ctx_values": [
+        29328.0
+      ],
+      "n_wc_values": [
+        14940.0
+      ],
+      "counts_constant": true,
+      "counts_positive": true,
+      "numeric_checks_pass": true
+    },
+    {
+      "anatomy": "s05",
+      "csv": "<HOME>/Analysis/multi_anatomy/spm_noise/s05/phantom_SPM25_components.csv",
+      "rows": 90,
+      "duplicate_keys": 0,
+      "missing_keys": [],
+      "unexpected_keys": [],
+      "nonfinite_rows": 0,
+      "n_ctx_values": [
+        29328.0
+      ],
+      "n_wc_values": [
+        14940.0
+      ],
+      "counts_constant": true,
+      "counts_positive": true,
+      "numeric_checks_pass": true
+    },
+    {
+      "anatomy": "s06",
+      "csv": "<HOME>/Analysis/multi_anatomy/spm_noise/s06/phantom_SPM25_components.csv",
+      "rows": 90,
+      "duplicate_keys": 0,
+      "missing_keys": [],
+      "unexpected_keys": [],
+      "nonfinite_rows": 0,
+      "n_ctx_values": [
+        29328.0
+      ],
+      "n_wc_values": [
+        14940.0
+      ],
+      "counts_constant": true,
+      "counts_positive": true,
+      "numeric_checks_pass": true
+    },
+    {
+      "anatomy": "s18",
+      "csv": "<HOME>/Analysis/multi_anatomy/spm_noise/s18/phantom_SPM25_components.csv",
+      "rows": 90,
+      "duplicate_keys": 0,
+      "missing_keys": [],
+      "unexpected_keys": [],
+      "nonfinite_rows": 0,
+      "n_ctx_values": [
+        29328.0
+      ],
+      "n_wc_values": [
+        14940.0
+      ],
+      "counts_constant": true,
+      "counts_positive": true,
+      "numeric_checks_pass": true
+    }
+  ],
+  "conditions_completed": 50,
+  "normalise_done_count": 50,
+  "anatomy_processing_seconds_rounded_sum": {
+    "ref": 362,
+    "s04": 325,
+    "s05": 305,
+    "s06": 309,
+    "s18": 287
+  },
+  "input_hash_records": 504,
+  "input_changes": [],
+  "print_error_count": 0,
+  "psc2_count": 0,
+  "skipped_conditions": 0,
+  "image_QC_performed": false,
+  "stability_evaluation_performed": false
+}

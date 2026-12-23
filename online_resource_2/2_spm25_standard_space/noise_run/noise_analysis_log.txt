@@ -1,0 +1,754 @@
+START_JST 2026-11-05 16:16:08 +0900
+ENVIRONMENT MATLAB R2025b Update 1 + SPM25 (25.01.02)
+MATLAB 25.2.0.3042426 (R2025b) Update 1
+
+
+------------------------------------------------------------------------
+05-Nov-2026 16:16:22 - Running job #1
+------------------------------------------------------------------------
+05-Nov-2026 16:16:22 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             16:16:22 - 05/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<HOME>/Analysis/multi_anatomy/spm_noise/ref/work/F0/mr.nii,1');"><HOME>/Analysis/multi_anatomy/spm_noise/ref/work/F0/mr.nii,1</a>
+Completed                               :          16:17:04 - 05/11/2026
+05-Nov-2026 16:17:07 - Done    'Normalise: Estimate & Write'
+05-Nov-2026 16:17:07 - Done
+
+ref F0 done  47 s
+
+
+------------------------------------------------------------------------
+05-Nov-2026 16:17:09 - Running job #1
+------------------------------------------------------------------------
+05-Nov-2026 16:17:09 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             16:17:09 - 05/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<HOME>/Analysis/multi_anatomy/spm_noise/ref/work/F1/mr.nii,1');"><HOME>/Analysis/multi_anatomy/spm_noise/ref/work/F1/mr.nii,1</a>
+Completed                               :          16:17:39 - 05/11/2026
+05-Nov-2026 16:17:41 - Done    'Normalise: Estimate & Write'
+05-Nov-2026 16:17:41 - Done
+
+ref F1 done  34 s
+
+
+------------------------------------------------------------------------
+05-Nov-2026 16:17:43 - Running job #1
+------------------------------------------------------------------------
+05-Nov-2026 16:17:43 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             16:17:43 - 05/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<HOME>/Analysis/multi_anatomy/spm_noise/ref/work/F2/mr.nii,1');"><HOME>/Analysis/multi_anatomy/spm_noise/ref/work/F2/mr.nii,1</a>
+Completed                               :          16:18:14 - 05/11/2026
+05-Nov-2026 16:18:16 - Done    'Normalise: Estimate & Write'
+05-Nov-2026 16:18:16 - Done
+
+ref F2 done  35 s
+
+
+------------------------------------------------------------------------
+05-Nov-2026 16:18:18 - Running job #1
+------------------------------------------------------------------------
+05-Nov-2026 16:18:18 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             16:18:18 - 05/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<HOME>/Analysis/multi_anatomy/spm_noise/ref/work/F3/mr.nii,1');"><HOME>/Analysis/multi_anatomy/spm_noise/ref/work/F3/mr.nii,1</a>
+Completed                               :          16:18:51 - 05/11/2026
+05-Nov-2026 16:18:53 - Done    'Normalise: Estimate & Write'
+05-Nov-2026 16:18:53 - Done
+
+ref F3 done  37 s
+
+
+------------------------------------------------------------------------
+05-Nov-2026 16:18:55 - Running job #1
+------------------------------------------------------------------------
+05-Nov-2026 16:18:55 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             16:18:55 - 05/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<HOME>/Analysis/multi_anatomy/spm_noise/ref/work/F4/mr.nii,1');"><HOME>/Analysis/multi_anatomy/spm_noise/ref/work/F4/mr.nii,1</a>
+Completed                               :          16:19:26 - 05/11/2026
+05-Nov-2026 16:19:28 - Done    'Normalise: Estimate & Write'
+05-Nov-2026 16:19:28 - Done
+
+ref F4 done  34 s
+
+
+------------------------------------------------------------------------
+05-Nov-2026 16:19:29 - Running job #1
+------------------------------------------------------------------------
+05-Nov-2026 16:19:29 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             16:19:29 - 05/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<HOME>/Analysis/multi_anatomy/spm_noise/ref/work/C10/mr.nii,1');"><HOME>/Analysis/multi_anatomy/spm_noise/ref/work/C10/mr.nii,1</a>
+Completed                               :          16:20:01 - 05/11/2026
+05-Nov-2026 16:20:04 - Done    'Normalise: Estimate & Write'
+05-Nov-2026 16:20:04 - Done
+
+ref C10 done  36 s
+
+
+------------------------------------------------------------------------
+05-Nov-2026 16:20:05 - Running job #1
+------------------------------------------------------------------------
+05-Nov-2026 16:20:05 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             16:20:05 - 05/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<HOME>/Analysis/multi_anatomy/spm_noise/ref/work/C15/mr.nii,1');"><HOME>/Analysis/multi_anatomy/spm_noise/ref/work/C15/mr.nii,1</a>
+Completed                               :          16:20:37 - 05/11/2026
+05-Nov-2026 16:20:38 - Done    'Normalise: Estimate & Write'
+05-Nov-2026 16:20:38 - Done
+
+ref C15 done  35 s
+
+
+------------------------------------------------------------------------
+05-Nov-2026 16:20:40 - Running job #1
+------------------------------------------------------------------------
+05-Nov-2026 16:20:40 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             16:20:40 - 05/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<HOME>/Analysis/multi_anatomy/spm_noise/ref/work/C20/mr.nii,1');"><HOME>/Analysis/multi_anatomy/spm_noise/ref/work/C20/mr.nii,1</a>
+Completed                               :          16:21:11 - 05/11/2026
+05-Nov-2026 16:21:12 - Done    'Normalise: Estimate & Write'
+05-Nov-2026 16:21:12 - Done
+
+ref C20 done  34 s
+
+
+------------------------------------------------------------------------
+05-Nov-2026 16:21:14 - Running job #1
+------------------------------------------------------------------------
+05-Nov-2026 16:21:14 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             16:21:14 - 05/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<HOME>/Analysis/multi_anatomy/spm_noise/ref/work/F4_V25/mr.nii,1');"><HOME>/Analysis/multi_anatomy/spm_noise/ref/work/F4_V25/mr.nii,1</a>
+Completed                               :          16:21:46 - 05/11/2026
+05-Nov-2026 16:21:47 - Done    'Normalise: Estimate & Write'
+05-Nov-2026 16:21:47 - Done
+
+ref F4_V25 done  35 s
+
+
+------------------------------------------------------------------------
+05-Nov-2026 16:21:49 - Running job #1
+------------------------------------------------------------------------
+05-Nov-2026 16:21:49 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             16:21:49 - 05/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<HOME>/Analysis/multi_anatomy/spm_noise/ref/work/F4_V50/mr.nii,1');"><HOME>/Analysis/multi_anatomy/spm_noise/ref/work/F4_V50/mr.nii,1</a>
+Completed                               :          16:22:20 - 05/11/2026
+05-Nov-2026 16:22:22 - Done    'Normalise: Estimate & Write'
+05-Nov-2026 16:22:22 - Done
+
+ref F4_V50 done  35 s
+
+
+------------------------------------------------------------------------
+05-Nov-2026 16:22:24 - Running job #1
+------------------------------------------------------------------------
+05-Nov-2026 16:22:24 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             16:22:24 - 05/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<HOME>/Analysis/multi_anatomy/spm_noise/s04/work/F0/mr.nii,1');"><HOME>/Analysis/multi_anatomy/spm_noise/s04/work/F0/mr.nii,1</a>
+Completed                               :          16:22:52 - 05/11/2026
+05-Nov-2026 16:22:54 - Done    'Normalise: Estimate & Write'
+05-Nov-2026 16:22:54 - Done
+
+s04 F0 done  32 s
+
+
+------------------------------------------------------------------------
+05-Nov-2026 16:22:55 - Running job #1
+------------------------------------------------------------------------
+05-Nov-2026 16:22:55 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             16:22:55 - 05/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<HOME>/Analysis/multi_anatomy/spm_noise/s04/work/F1/mr.nii,1');"><HOME>/Analysis/multi_anatomy/spm_noise/s04/work/F1/mr.nii,1</a>
+Completed                               :          16:23:26 - 05/11/2026
+05-Nov-2026 16:23:27 - Done    'Normalise: Estimate & Write'
+05-Nov-2026 16:23:27 - Done
+
+s04 F1 done  34 s
+
+
+------------------------------------------------------------------------
+05-Nov-2026 16:23:29 - Running job #1
+------------------------------------------------------------------------
+05-Nov-2026 16:23:29 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             16:23:29 - 05/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<HOME>/Analysis/multi_anatomy/spm_noise/s04/work/F2/mr.nii,1');"><HOME>/Analysis/multi_anatomy/spm_noise/s04/work/F2/mr.nii,1</a>
+Completed                               :          16:23:59 - 05/11/2026
+05-Nov-2026 16:24:01 - Done    'Normalise: Estimate & Write'
+05-Nov-2026 16:24:01 - Done
+
+s04 F2 done  33 s
+
+
+------------------------------------------------------------------------
+05-Nov-2026 16:24:02 - Running job #1
+------------------------------------------------------------------------
+05-Nov-2026 16:24:02 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             16:24:02 - 05/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<HOME>/Analysis/multi_anatomy/spm_noise/s04/work/F3/mr.nii,1');"><HOME>/Analysis/multi_anatomy/spm_noise/s04/work/F3/mr.nii,1</a>
+Completed                               :          16:24:35 - 05/11/2026
+05-Nov-2026 16:24:36 - Done    'Normalise: Estimate & Write'
+05-Nov-2026 16:24:36 - Done
+
+s04 F3 done  36 s
+
+
+------------------------------------------------------------------------
+05-Nov-2026 16:24:38 - Running job #1
+------------------------------------------------------------------------
+05-Nov-2026 16:24:38 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             16:24:38 - 05/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<HOME>/Analysis/multi_anatomy/spm_noise/s04/work/F4/mr.nii,1');"><HOME>/Analysis/multi_anatomy/spm_noise/s04/work/F4/mr.nii,1</a>
+Completed                               :          16:25:08 - 05/11/2026
+05-Nov-2026 16:25:10 - Done    'Normalise: Estimate & Write'
+05-Nov-2026 16:25:10 - Done
+
+s04 F4 done  33 s
+
+
+------------------------------------------------------------------------
+05-Nov-2026 16:25:11 - Running job #1
+------------------------------------------------------------------------
+05-Nov-2026 16:25:11 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             16:25:11 - 05/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<HOME>/Analysis/multi_anatomy/spm_noise/s04/work/C10/mr.nii,1');"><HOME>/Analysis/multi_anatomy/spm_noise/s04/work/C10/mr.nii,1</a>
+Completed                               :          16:25:42 - 05/11/2026
+05-Nov-2026 16:25:43 - Done    'Normalise: Estimate & Write'
+05-Nov-2026 16:25:43 - Done
+
+s04 C10 done  34 s
+
+
+------------------------------------------------------------------------
+05-Nov-2026 16:25:45 - Running job #1
+------------------------------------------------------------------------
+05-Nov-2026 16:25:45 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             16:25:45 - 05/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<HOME>/Analysis/multi_anatomy/spm_noise/s04/work/C15/mr.nii,1');"><HOME>/Analysis/multi_anatomy/spm_noise/s04/work/C15/mr.nii,1</a>
+Completed                               :          16:26:17 - 05/11/2026
+05-Nov-2026 16:26:19 - Done    'Normalise: Estimate & Write'
+05-Nov-2026 16:26:19 - Done
+
+s04 C15 done  35 s
+
+
+------------------------------------------------------------------------
+05-Nov-2026 16:26:20 - Running job #1
+------------------------------------------------------------------------
+05-Nov-2026 16:26:20 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             16:26:20 - 05/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<HOME>/Analysis/multi_anatomy/spm_noise/s04/work/C20/mr.nii,1');"><HOME>/Analysis/multi_anatomy/spm_noise/s04/work/C20/mr.nii,1</a>
+Completed                               :          16:26:46 - 05/11/2026
+05-Nov-2026 16:26:48 - Done    'Normalise: Estimate & Write'
+05-Nov-2026 16:26:48 - Done
+
+s04 C20 done  29 s
+
+
+------------------------------------------------------------------------
+05-Nov-2026 16:26:49 - Running job #1
+------------------------------------------------------------------------
+05-Nov-2026 16:26:49 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             16:26:49 - 05/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<HOME>/Analysis/multi_anatomy/spm_noise/s04/work/F4_V25/mr.nii,1');"><HOME>/Analysis/multi_anatomy/spm_noise/s04/work/F4_V25/mr.nii,1</a>
+Completed                               :          16:27:17 - 05/11/2026
+05-Nov-2026 16:27:18 - Done    'Normalise: Estimate & Write'
+05-Nov-2026 16:27:18 - Done
+
+s04 F4_V25 done  30 s
+
+
+------------------------------------------------------------------------
+05-Nov-2026 16:27:19 - Running job #1
+------------------------------------------------------------------------
+05-Nov-2026 16:27:19 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             16:27:19 - 05/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<HOME>/Analysis/multi_anatomy/spm_noise/s04/work/F4_V50/mr.nii,1');"><HOME>/Analysis/multi_anatomy/spm_noise/s04/work/F4_V50/mr.nii,1</a>
+Completed                               :          16:27:45 - 05/11/2026
+05-Nov-2026 16:27:46 - Done    'Normalise: Estimate & Write'
+05-Nov-2026 16:27:46 - Done
+
+s04 F4_V50 done  29 s
+
+
+------------------------------------------------------------------------
+05-Nov-2026 16:27:48 - Running job #1
+------------------------------------------------------------------------
+05-Nov-2026 16:27:48 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             16:27:48 - 05/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<HOME>/Analysis/multi_anatomy/spm_noise/s05/work/F0/mr.nii,1');"><HOME>/Analysis/multi_anatomy/spm_noise/s05/work/F0/mr.nii,1</a>
+Completed                               :          16:28:16 - 05/11/2026
+05-Nov-2026 16:28:17 - Done    'Normalise: Estimate & Write'
+05-Nov-2026 16:28:17 - Done
+
+s05 F0 done  30 s
+
+
+------------------------------------------------------------------------
+05-Nov-2026 16:28:18 - Running job #1
+------------------------------------------------------------------------
+05-Nov-2026 16:28:18 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             16:28:18 - 05/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<HOME>/Analysis/multi_anatomy/spm_noise/s05/work/F1/mr.nii,1');"><HOME>/Analysis/multi_anatomy/spm_noise/s05/work/F1/mr.nii,1</a>
+Completed                               :          16:28:46 - 05/11/2026
+05-Nov-2026 16:28:47 - Done    'Normalise: Estimate & Write'
+05-Nov-2026 16:28:47 - Done
+
+s05 F1 done  30 s
+
+
+------------------------------------------------------------------------
+05-Nov-2026 16:28:49 - Running job #1
+------------------------------------------------------------------------
+05-Nov-2026 16:28:49 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             16:28:49 - 05/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<HOME>/Analysis/multi_anatomy/spm_noise/s05/work/F2/mr.nii,1');"><HOME>/Analysis/multi_anatomy/spm_noise/s05/work/F2/mr.nii,1</a>
+Completed                               :          16:29:16 - 05/11/2026
+05-Nov-2026 16:29:18 - Done    'Normalise: Estimate & Write'
+05-Nov-2026 16:29:18 - Done
+
+s05 F2 done  31 s
+
+
+------------------------------------------------------------------------
+05-Nov-2026 16:29:19 - Running job #1
+------------------------------------------------------------------------
+05-Nov-2026 16:29:19 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             16:29:19 - 05/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<HOME>/Analysis/multi_anatomy/spm_noise/s05/work/F3/mr.nii,1');"><HOME>/Analysis/multi_anatomy/spm_noise/s05/work/F3/mr.nii,1</a>
+Completed                               :          16:29:46 - 05/11/2026
+05-Nov-2026 16:29:47 - Done    'Normalise: Estimate & Write'
+05-Nov-2026 16:29:48 - Done
+
+s05 F3 done  30 s
+
+
+------------------------------------------------------------------------
+05-Nov-2026 16:29:49 - Running job #1
+------------------------------------------------------------------------
+05-Nov-2026 16:29:49 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             16:29:49 - 05/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<HOME>/Analysis/multi_anatomy/spm_noise/s05/work/F4/mr.nii,1');"><HOME>/Analysis/multi_anatomy/spm_noise/s05/work/F4/mr.nii,1</a>
+Completed                               :          16:30:17 - 05/11/2026
+05-Nov-2026 16:30:18 - Done    'Normalise: Estimate & Write'
+05-Nov-2026 16:30:18 - Done
+
+s05 F4 done  31 s
+
+
+------------------------------------------------------------------------
+05-Nov-2026 16:30:20 - Running job #1
+------------------------------------------------------------------------
+05-Nov-2026 16:30:20 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             16:30:20 - 05/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<HOME>/Analysis/multi_anatomy/spm_noise/s05/work/C10/mr.nii,1');"><HOME>/Analysis/multi_anatomy/spm_noise/s05/work/C10/mr.nii,1</a>
+Completed                               :          16:30:48 - 05/11/2026
+05-Nov-2026 16:30:49 - Done    'Normalise: Estimate & Write'
+05-Nov-2026 16:30:49 - Done
+
+s05 C10 done  31 s
+
+
+------------------------------------------------------------------------
+05-Nov-2026 16:30:50 - Running job #1
+------------------------------------------------------------------------
+05-Nov-2026 16:30:50 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             16:30:50 - 05/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<HOME>/Analysis/multi_anatomy/spm_noise/s05/work/C15/mr.nii,1');"><HOME>/Analysis/multi_anatomy/spm_noise/s05/work/C15/mr.nii,1</a>
+Completed                               :          16:31:19 - 05/11/2026
+05-Nov-2026 16:31:20 - Done    'Normalise: Estimate & Write'
+05-Nov-2026 16:31:20 - Done
+
+s05 C15 done  31 s
+
+
+------------------------------------------------------------------------
+05-Nov-2026 16:31:21 - Running job #1
+------------------------------------------------------------------------
+05-Nov-2026 16:31:21 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             16:31:21 - 05/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<HOME>/Analysis/multi_anatomy/spm_noise/s05/work/C20/mr.nii,1');"><HOME>/Analysis/multi_anatomy/spm_noise/s05/work/C20/mr.nii,1</a>
+Completed                               :          16:31:49 - 05/11/2026
+05-Nov-2026 16:31:51 - Done    'Normalise: Estimate & Write'
+05-Nov-2026 16:31:51 - Done
+
+s05 C20 done  31 s
+
+
+------------------------------------------------------------------------
+05-Nov-2026 16:31:52 - Running job #1
+------------------------------------------------------------------------
+05-Nov-2026 16:31:52 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             16:31:52 - 05/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<HOME>/Analysis/multi_anatomy/spm_noise/s05/work/F4_V25/mr.nii,1');"><HOME>/Analysis/multi_anatomy/spm_noise/s05/work/F4_V25/mr.nii,1</a>
+Completed                               :          16:32:19 - 05/11/2026
+05-Nov-2026 16:32:21 - Done    'Normalise: Estimate & Write'
+05-Nov-2026 16:32:21 - Done
+
+s05 F4_V25 done  30 s
+
+
+------------------------------------------------------------------------
+05-Nov-2026 16:32:22 - Running job #1
+------------------------------------------------------------------------
+05-Nov-2026 16:32:22 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             16:32:22 - 05/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<HOME>/Analysis/multi_anatomy/spm_noise/s05/work/F4_V50/mr.nii,1');"><HOME>/Analysis/multi_anatomy/spm_noise/s05/work/F4_V50/mr.nii,1</a>
+Completed                               :          16:32:50 - 05/11/2026
+05-Nov-2026 16:32:51 - Done    'Normalise: Estimate & Write'
+05-Nov-2026 16:32:51 - Done
+
+s05 F4_V50 done  30 s
+
+
+------------------------------------------------------------------------
+05-Nov-2026 16:32:53 - Running job #1
+------------------------------------------------------------------------
+05-Nov-2026 16:32:53 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             16:32:53 - 05/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<HOME>/Analysis/multi_anatomy/spm_noise/s06/work/F0/mr.nii,1');"><HOME>/Analysis/multi_anatomy/spm_noise/s06/work/F0/mr.nii,1</a>
+Completed                               :          16:33:22 - 05/11/2026
+05-Nov-2026 16:33:23 - Done    'Normalise: Estimate & Write'
+05-Nov-2026 16:33:23 - Done
+
+s06 F0 done  31 s
+
+
+------------------------------------------------------------------------
+05-Nov-2026 16:33:24 - Running job #1
+------------------------------------------------------------------------
+05-Nov-2026 16:33:24 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             16:33:24 - 05/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<HOME>/Analysis/multi_anatomy/spm_noise/s06/work/F1/mr.nii,1');"><HOME>/Analysis/multi_anatomy/spm_noise/s06/work/F1/mr.nii,1</a>
+Completed                               :          16:33:52 - 05/11/2026
+05-Nov-2026 16:33:54 - Done    'Normalise: Estimate & Write'
+05-Nov-2026 16:33:54 - Done
+
+s06 F1 done  31 s
+
+
+------------------------------------------------------------------------
+05-Nov-2026 16:33:55 - Running job #1
+------------------------------------------------------------------------
+05-Nov-2026 16:33:55 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             16:33:55 - 05/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<HOME>/Analysis/multi_anatomy/spm_noise/s06/work/F2/mr.nii,1');"><HOME>/Analysis/multi_anatomy/spm_noise/s06/work/F2/mr.nii,1</a>
+Completed                               :          16:34:23 - 05/11/2026
+05-Nov-2026 16:34:24 - Done    'Normalise: Estimate & Write'
+05-Nov-2026 16:34:24 - Done
+
+s06 F2 done  31 s
+
+
+------------------------------------------------------------------------
+05-Nov-2026 16:34:26 - Running job #1
+------------------------------------------------------------------------
+05-Nov-2026 16:34:26 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             16:34:26 - 05/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<HOME>/Analysis/multi_anatomy/spm_noise/s06/work/F3/mr.nii,1');"><HOME>/Analysis/multi_anatomy/spm_noise/s06/work/F3/mr.nii,1</a>
+Completed                               :          16:34:54 - 05/11/2026
+05-Nov-2026 16:34:55 - Done    'Normalise: Estimate & Write'
+05-Nov-2026 16:34:55 - Done
+
+s06 F3 done  31 s
+
+
+------------------------------------------------------------------------
+05-Nov-2026 16:34:57 - Running job #1
+------------------------------------------------------------------------
+05-Nov-2026 16:34:57 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             16:34:57 - 05/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<HOME>/Analysis/multi_anatomy/spm_noise/s06/work/F4/mr.nii,1');"><HOME>/Analysis/multi_anatomy/spm_noise/s06/work/F4/mr.nii,1</a>
+Completed                               :          16:35:25 - 05/11/2026
+05-Nov-2026 16:35:26 - Done    'Normalise: Estimate & Write'
+05-Nov-2026 16:35:26 - Done
+
+s06 F4 done  31 s
+
+
+------------------------------------------------------------------------
+05-Nov-2026 16:35:28 - Running job #1
+------------------------------------------------------------------------
+05-Nov-2026 16:35:28 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             16:35:28 - 05/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<HOME>/Analysis/multi_anatomy/spm_noise/s06/work/C10/mr.nii,1');"><HOME>/Analysis/multi_anatomy/spm_noise/s06/work/C10/mr.nii,1</a>
+Completed                               :          16:35:55 - 05/11/2026
+05-Nov-2026 16:35:56 - Done    'Normalise: Estimate & Write'
+05-Nov-2026 16:35:56 - Done
+
+s06 C10 done  30 s
+
+
+------------------------------------------------------------------------
+05-Nov-2026 16:35:57 - Running job #1
+------------------------------------------------------------------------
+05-Nov-2026 16:35:57 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             16:35:57 - 05/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<HOME>/Analysis/multi_anatomy/spm_noise/s06/work/C15/mr.nii,1');"><HOME>/Analysis/multi_anatomy/spm_noise/s06/work/C15/mr.nii,1</a>
+Completed                               :          16:36:25 - 05/11/2026
+05-Nov-2026 16:36:27 - Done    'Normalise: Estimate & Write'
+05-Nov-2026 16:36:27 - Done
+
+s06 C15 done  31 s
+
+
+------------------------------------------------------------------------
+05-Nov-2026 16:36:28 - Running job #1
+------------------------------------------------------------------------
+05-Nov-2026 16:36:28 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             16:36:28 - 05/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<HOME>/Analysis/multi_anatomy/spm_noise/s06/work/C20/mr.nii,1');"><HOME>/Analysis/multi_anatomy/spm_noise/s06/work/C20/mr.nii,1</a>
+Completed                               :          16:36:58 - 05/11/2026
+05-Nov-2026 16:36:59 - Done    'Normalise: Estimate & Write'
+05-Nov-2026 16:36:59 - Done
+
+s06 C20 done  32 s
+
+
+------------------------------------------------------------------------
+05-Nov-2026 16:37:00 - Running job #1
+------------------------------------------------------------------------
+05-Nov-2026 16:37:00 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             16:37:00 - 05/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<HOME>/Analysis/multi_anatomy/spm_noise/s06/work/F4_V25/mr.nii,1');"><HOME>/Analysis/multi_anatomy/spm_noise/s06/work/F4_V25/mr.nii,1</a>
+Completed                               :          16:37:29 - 05/11/2026
+05-Nov-2026 16:37:30 - Done    'Normalise: Estimate & Write'
+05-Nov-2026 16:37:30 - Done
+
+s06 F4_V25 done  31 s
+
+
+------------------------------------------------------------------------
+05-Nov-2026 16:37:31 - Running job #1
+------------------------------------------------------------------------
+05-Nov-2026 16:37:31 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             16:37:31 - 05/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<HOME>/Analysis/multi_anatomy/spm_noise/s06/work/F4_V50/mr.nii,1');"><HOME>/Analysis/multi_anatomy/spm_noise/s06/work/F4_V50/mr.nii,1</a>
+Completed                               :          16:37:59 - 05/11/2026
+05-Nov-2026 16:38:00 - Done    'Normalise: Estimate & Write'
+05-Nov-2026 16:38:00 - Done
+
+s06 F4_V50 done  30 s
+
+
+------------------------------------------------------------------------
+05-Nov-2026 16:38:01 - Running job #1
+------------------------------------------------------------------------
+05-Nov-2026 16:38:01 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             16:38:01 - 05/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<HOME>/Analysis/multi_anatomy/spm_noise/s18/work/F0/mr.nii,1');"><HOME>/Analysis/multi_anatomy/spm_noise/s18/work/F0/mr.nii,1</a>
+Completed                               :          16:38:29 - 05/11/2026
+05-Nov-2026 16:38:30 - Done    'Normalise: Estimate & Write'
+05-Nov-2026 16:38:30 - Done
+
+s18 F0 done  30 s
+
+
+------------------------------------------------------------------------
+05-Nov-2026 16:38:31 - Running job #1
+------------------------------------------------------------------------
+05-Nov-2026 16:38:31 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             16:38:31 - 05/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<HOME>/Analysis/multi_anatomy/spm_noise/s18/work/F1/mr.nii,1');"><HOME>/Analysis/multi_anatomy/spm_noise/s18/work/F1/mr.nii,1</a>
+Completed                               :          16:38:57 - 05/11/2026
+05-Nov-2026 16:38:58 - Done    'Normalise: Estimate & Write'
+05-Nov-2026 16:38:58 - Done
+
+s18 F1 done  29 s
+
+
+------------------------------------------------------------------------
+05-Nov-2026 16:38:59 - Running job #1
+------------------------------------------------------------------------
+05-Nov-2026 16:38:59 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             16:38:59 - 05/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<HOME>/Analysis/multi_anatomy/spm_noise/s18/work/F2/mr.nii,1');"><HOME>/Analysis/multi_anatomy/spm_noise/s18/work/F2/mr.nii,1</a>
+Completed                               :          16:39:26 - 05/11/2026
+05-Nov-2026 16:39:27 - Done    'Normalise: Estimate & Write'
+05-Nov-2026 16:39:27 - Done
+
+s18 F2 done  29 s
+
+
+------------------------------------------------------------------------
+05-Nov-2026 16:39:29 - Running job #1
+------------------------------------------------------------------------
+05-Nov-2026 16:39:29 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             16:39:29 - 05/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<HOME>/Analysis/multi_anatomy/spm_noise/s18/work/F3/mr.nii,1');"><HOME>/Analysis/multi_anatomy/spm_noise/s18/work/F3/mr.nii,1</a>
+Completed                               :          16:39:55 - 05/11/2026
+05-Nov-2026 16:39:56 - Done    'Normalise: Estimate & Write'
+05-Nov-2026 16:39:56 - Done
+
+s18 F3 done  29 s
+
+
+------------------------------------------------------------------------
+05-Nov-2026 16:39:58 - Running job #1
+------------------------------------------------------------------------
+05-Nov-2026 16:39:58 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             16:39:58 - 05/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<HOME>/Analysis/multi_anatomy/spm_noise/s18/work/F4/mr.nii,1');"><HOME>/Analysis/multi_anatomy/spm_noise/s18/work/F4/mr.nii,1</a>
+Completed                               :          16:40:24 - 05/11/2026
+05-Nov-2026 16:40:25 - Done    'Normalise: Estimate & Write'
+05-Nov-2026 16:40:25 - Done
+
+s18 F4 done  28 s
+
+
+------------------------------------------------------------------------
+05-Nov-2026 16:40:26 - Running job #1
+------------------------------------------------------------------------
+05-Nov-2026 16:40:26 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             16:40:26 - 05/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<HOME>/Analysis/multi_anatomy/spm_noise/s18/work/C10/mr.nii,1');"><HOME>/Analysis/multi_anatomy/spm_noise/s18/work/C10/mr.nii,1</a>
+Completed                               :          16:40:51 - 05/11/2026
+05-Nov-2026 16:40:52 - Done    'Normalise: Estimate & Write'
+05-Nov-2026 16:40:52 - Done
+
+s18 C10 done  28 s
+
+
+------------------------------------------------------------------------
+05-Nov-2026 16:40:54 - Running job #1
+------------------------------------------------------------------------
+05-Nov-2026 16:40:54 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             16:40:54 - 05/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<HOME>/Analysis/multi_anatomy/spm_noise/s18/work/C15/mr.nii,1');"><HOME>/Analysis/multi_anatomy/spm_noise/s18/work/C15/mr.nii,1</a>
+Completed                               :          16:41:21 - 05/11/2026
+05-Nov-2026 16:41:22 - Done    'Normalise: Estimate & Write'
+05-Nov-2026 16:41:22 - Done
+
+s18 C15 done  29 s
+
+
+------------------------------------------------------------------------
+05-Nov-2026 16:41:23 - Running job #1
+------------------------------------------------------------------------
+05-Nov-2026 16:41:23 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             16:41:23 - 05/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<HOME>/Analysis/multi_anatomy/spm_noise/s18/work/C20/mr.nii,1');"><HOME>/Analysis/multi_anatomy/spm_noise/s18/work/C20/mr.nii,1</a>
+Completed                               :          16:41:49 - 05/11/2026
+05-Nov-2026 16:41:50 - Done    'Normalise: Estimate & Write'
+05-Nov-2026 16:41:50 - Done
+
+s18 C20 done  28 s
+
+
+------------------------------------------------------------------------
+05-Nov-2026 16:41:52 - Running job #1
+------------------------------------------------------------------------
+05-Nov-2026 16:41:52 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             16:41:52 - 05/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<HOME>/Analysis/multi_anatomy/spm_noise/s18/work/F4_V25/mr.nii,1');"><HOME>/Analysis/multi_anatomy/spm_noise/s18/work/F4_V25/mr.nii,1</a>
+Completed                               :          16:42:18 - 05/11/2026
+05-Nov-2026 16:42:19 - Done    'Normalise: Estimate & Write'
+05-Nov-2026 16:42:19 - Done
+
+s18 F4_V25 done  29 s
+
+
+------------------------------------------------------------------------
+05-Nov-2026 16:42:20 - Running job #1
+------------------------------------------------------------------------
+05-Nov-2026 16:42:20 - Running 'Normalise: Estimate & Write'
+
+SPM25: spm_preproc_run                             16:42:20 - 05/11/2026
+========================================================================
+Segment <a href="matlab:spm_image('display','<HOME>/Analysis/multi_anatomy/spm_noise/s18/work/F4_V50/mr.nii,1');"><HOME>/Analysis/multi_anatomy/spm_noise/s18/work/F4_V50/mr.nii,1</a>
+Completed                               :          16:42:45 - 05/11/2026
+05-Nov-2026 16:42:47 - Done    'Normalise: Estimate & Write'
+05-Nov-2026 16:42:47 - Done
+
+s18 F4_V50 done  28 s
+END_JST 2026-11-05 16:42:47 +0900 STATUS COMPLETED
