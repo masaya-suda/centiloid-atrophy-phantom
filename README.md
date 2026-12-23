@@ -52,7 +52,7 @@ heterogeneity scripts were set from the group-level tables in `revision_R1/clini
 | BrainWeb normal anatomical models (fuzzy tissue models; baseline and subjects 04, 05, 06, 18) | https://brainweb.bic.mni.mcgill.ca |
 | GAAIN Centiloid Level-1 PiB images and standard VOIs (`voi_ctx_2mm.nii`, `voi_WhlCbl_2mm.nii`) | https://www.gaain.org/centiloid-project |
 | Neuromorphometrics labels (distributed with SPM) | SPM; subject to the Neuromorphometrics licence |
-| Baseline phantom inputs (tissue fractions, 8 regional GM supports, native CTX/WC weights, ventricle mask; 12 MB) | Zenodo data record (DOI to be added), CC BY-NC 4.0; set `PHANTOM_DIR` to it for `revision_R1/heterogeneity` |
+| Baseline phantom inputs (tissue fractions, 8 regional GM supports, native CTX/WC weights, ventricle mask; 12 MB) | Zenodo data record https://doi.org/10.5281/zenodo.25551016, CC BY-NC 4.0; set `PHANTOM_DIR` to it for `revision_R1/heterogeneity` |
 | Other generated phantom NIfTI files | reproducible with the scripts |
 | Clinical PET and MRI data | not shareable (see below) |
 
@@ -80,7 +80,7 @@ Third-party data and atlases keep their own licences and are not redistributed h
 
 ## Citation
 
-See `CITATION.cff`. Please cite the article and the archived software release (Zenodo DOI to be added).
+See `CITATION.cff`. Please cite the article and the archived software release (https://doi.org/10.5281/zenodo.25550838).
 
 ## Contact
 
