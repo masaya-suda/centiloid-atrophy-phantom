@@ -31,11 +31,17 @@ the Online Resources submitted with the manuscript except for the README header.
 | `heterogeneity/run_het.py` | `het_components.json` (included) | regenerated phantoms (about 1–2 h) |
 | `heterogeneity/analyze_het.py` | `heterogeneity_slopes.csv`, `heterogeneity_regional_GM_loss.csv` | `het_components.json` (seconds) |
 | `heterogeneity/sensitivity_other_weight.py` | `heterogeneity_other_weight_sensitivity.csv` | `het_components.json` (seconds) |
+| `heterogeneity/run_other049.py` | `het_components_other049.json` (included) | regenerated phantoms (about 4 min) |
+| `heterogeneity/analyze_other049.py` | slopes with the other-cortex thinning weight 0.49 (printed) | `het_components.json`, `het_components_other049.json` (seconds) |
+| `figures/make_fig1_annals_R1.py`, `figures/make_figs_annals_R1.py` | revised Figs. 1–3 | phantom NIfTI files (Fig. 1); published result tables (Figs. 2–3) |
 | `clinical/regional_uptake_90min.py`, `clinical/thickness_by_amyloid.py` | group-level tables in `clinical/` | clinical data (not distributed) |
 
 The regional uptake weights (frontal 0.93, posterior 0.92, temporal 0.78, medial temporal 0.23, other 0.55) and the
 posterior-predominant thinning weights (posterior 1.0, temporal 0.40, frontal 0.26, other 0.30) used by the
 heterogeneity scripts were set from the group-level tables in `revision_R1/clinical/`, as described in the manuscript.
+The other-cortex thinning weight is the mean of the sensorimotor (0.34) and insula (0.24) ratios; occipital cortex,
+which lies largely outside CTX, was not included. `run_other049.py` repeats the posterior-predominant patterns with
+this weight set to 0.49 (occipital included).
 
 ## Requirements
 
