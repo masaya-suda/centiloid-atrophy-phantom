@@ -1,0 +1,8 @@
+,estimate,ci_lo,ci_hi
+ICC2_1,0.629,0.124,0.759
+ICC3_1,0.859,0.5,0.923
+mean_wkappa,0.649,0.157,0.77
+kendall_W,0.924,0.667,0.97
+rater_TS-rater_HM,0.455,0.051,0.625
+rater_TS-rater_KS,0.691,0.197,0.825
+rater_HM-rater_KS,0.8,0.222,0.902

@@ -1,0 +1,15 @@
+condition,side,rater_TS,rater_HM,rater_KS
+F0,right,0,0,0
+F0,left,0,0,0
+F1,right,1,0,0
+F1,left,1,0,0
+F2,right,2,1,1
+F2,left,2,1,1
+F3,right,3,1,2
+F3,left,3,2,2
+F4,right,3,1,2
+F4,left,3,2,2
+F4_V50,right,3,1,2
+F4_V50,left,3,2,2
+C20,right,3,1,2
+C20,left,3,2,2
