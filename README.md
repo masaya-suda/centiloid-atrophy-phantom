@@ -34,6 +34,7 @@ the Online Resources submitted with the manuscript except for the README header.
 | `heterogeneity/run_other049.py` | `het_components_other049.json` (included) | regenerated phantoms (about 4 min) |
 | `heterogeneity/analyze_other049.py` | slopes with the other-cortex thinning weight 0.49 (printed) | `het_components.json`, `het_components_other049.json` (seconds) |
 | `figures/make_fig1_annals_R1.py`, `figures/make_figs_annals_R1.py` | revised Figs. 1–3 | phantom NIfTI files (Fig. 1); published result tables (Figs. 2–3) |
+| `mta/mta_agreement.py` | `mta/mta_agreement.csv` (ICC, weighted κ, Kendall's W with bootstrap CIs) | `mta/mta_scores.csv`: blinded visual MTA scores of three raters (seconds) |
 | `clinical/regional_uptake_90min.py`, `clinical/thickness_by_amyloid.py` | group-level tables in `clinical/` | clinical data (not distributed) |
 
 The regional uptake weights (frontal 0.93, posterior 0.92, temporal 0.78, medial temporal 0.23, other 0.55) and the
@@ -75,9 +76,10 @@ python anatomy_precision.py
 python linearity_residuals.py
 python cerebellar_gm_loss.py
 cd heterogeneity && python analyze_het.py
+cd ../mta && python mta_agreement.py
 ```
 
-These four scripts read only files that are in this repository and reproduce the CSV files in `revision_R1/results/`.
+These five scripts read only files that are in this repository and reproduce the CSV files in `revision_R1/results/` and `revision_R1/mta/`.
 
 ## Licence
 
