@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite both the software and the article below."
 title: "Tissue-replacement atrophy phantom for amyloid PET Centiloid bias simulation"
-version: 1.0.0
-date-released: 2026-12-23
+version: 1.1.0
+date-released: 2026-12-29
 license: BSD-3-Clause
 repository-code: "https://github.com/masaya-suda/centiloid-atrophy-phantom"
 authors:
